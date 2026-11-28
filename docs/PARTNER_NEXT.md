@@ -83,3 +83,16 @@ Send the user the printed verdict lines and sentences exactly as the scripts pri
 
 ## What the user does meanwhile
 Nothing is needed. She reviews each pushed result, and afterwards makes the figures, app cases and poster.
+
+## Last step: the reveal figure (2026-11-28)
+Only your computer has the RHUH-GBM images, the label fields and `results/confirm/maps/`, so `51_` can run only there. It reads results; it does not rerun anything. From a clean, pulled tree:
+
+```bash
+git pull
+python scripts/51_reveal_figure.py
+python scripts/51_reveal_figure.py --which failure
+python scripts/51_reveal_figure.py --which best
+git add results/figures_reveal && git commit -m "Reveal figures (51_)" && git push
+```
+
+Check that each run prints its patient and slice. Do not commit any `.nii.gz` file.

@@ -82,10 +82,27 @@ export function heroSvg(results: ResultsDoc): string {
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Coverage at the guideline margin's volume">${g.join("")}</svg></figure>`;
 }
 
+/** The second pre-registered hypothesis (E1), one line per test cohort; never changes the verdict. */
+export function h2Html(results: ResultsDoc): string {
+  const h2 = results.h2_final_model;
+  if (!h2) return "";
+  const rows = Object.entries(h2.by_cohort).map(([cohort, r]) => {
+    const d = r.delta_pr_auc_vs_C0;
+    return `<tr><th scope="row">${cohort}</th><td>${r.n_evaluable}</td><td>${fmt(d.mean)}</td>
+      <td>${fmt(d.ci_low)} to ${fmt(d.ci_high)}</td><td>${r.outcome}</td></tr>`;
+  });
+  const sentences = Object.values(h2.by_cohort).map((r) => `<p>${r.sentence}</p>`).join("");
+  return `<section class="h2"><h3>Second hypothesis: the final model, ${h2.model}</h3>
+    <p class="note">${h2.note} Built on LUMIERE only and frozen before either test cohort was opened.</p>
+    ${sentences}
+    <table><tr><th>Test cohort</th><th>Patients</th><th>Δ PR-AUC vs distance</th><th>95% CI</th><th>Outcome</th></tr>${rows.join("")}</table>
+  </section>`;
+}
+
 export function renderResults(results: ResultsDoc): void {
   const el = document.getElementById("results-body")!;
   const verdict = results.validation
     ? `<p class="verdict"><strong>${results.validation.outcome}.</strong> ${results.validation.sentence}</p>`
     : "<p class='pending'>The verdict appears here after the one confirmatory run on RHUH-GBM.</p>";
-  el.innerHTML = verdict + forestSvg(results) + heroSvg(results);
+  el.innerHTML = verdict + forestSvg(results) + heroSvg(results) + h2Html(results);
 }

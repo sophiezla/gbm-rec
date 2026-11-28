@@ -72,6 +72,16 @@ export interface ResultsDoc {
     hero_coverage_margin15: Record<string, number>;
     coverage_denominator: string;
   };
+  h2_final_model?: {
+    model: string;
+    note: string;
+    by_cohort: Record<string, {
+      n_evaluable: number;
+      outcome: string;
+      sentence: string;
+      delta_pr_auc_vs_C0: Interval;
+    }>;
+  };
 }
 
 async function getJson<T>(url: string): Promise<T> {
