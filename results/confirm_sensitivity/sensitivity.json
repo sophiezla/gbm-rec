@@ -1,0 +1,49 @@
+{
+  "challenger": "C1",
+  "arms": {
+    "unscreened": {
+      "n_scored": 40,
+      "n_evaluable": 40,
+      "delta_pr_auc_vs_C0": {
+        "n": 40,
+        "mean": -0.003231990063804437,
+        "ci_low": -0.017281539925306913,
+        "ci_high": 0.008341656090102512
+      }
+    },
+    "original_recipe": {
+      "n_scored": 26,
+      "n_evaluable": 26,
+      "delta_pr_auc_vs_C0": {
+        "n": 26,
+        "mean": -0.0025441169750054205,
+        "ci_low": -0.019172301866909422,
+        "ci_high": 0.009720472840213473
+      }
+    },
+    "alt_cavity": {
+      "n_scored": 26,
+      "n_evaluable": 26,
+      "delta_pr_auc_vs_C0": {
+        "n": 26,
+        "mean": -0.006065154674982908,
+        "ci_low": -0.033133403728288956,
+        "ci_high": 0.0065736396830510255
+      }
+    },
+    "enh_necrosis": {
+      "n_scored": 26,
+      "n_evaluable": 26,
+      "delta_pr_auc_vs_C0": {
+        "n": 26,
+        "mean": -0.005146941083326818,
+        "ci_low": -0.03238854775828623,
+        "ci_high": 0.011606955353963281
+      }
+    }
+  },
+  "not_run": {
+    "C1_plus_ADC": "exploratory; first in the plan's cut order",
+    "no_secondary": "RHUH-GBM publishes no per-patient secondary-facility flag (deviation V8)"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "opened_at": "2026-11-28T21:51:18Z",
+  "git": {
+    "commit": "be37fec03ee58500b39a4e5cbfde89bd93da4471",
+    "branch": "main",
+    "dirty": false,
+    "dirty_files": [],
+    "remote": "https://github.com/sophiezla/gbm-rec.git"
+  },
+  "subjects": [
+    "alt_cavity",
+    "enh_necrosis",
+    "original_recipe",
+    "unscreened"
+  ],
+  "note": "sensitivity arms of the completed primary"
+}
