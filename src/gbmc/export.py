@@ -25,6 +25,9 @@ FIXED_LABEL = ("Research visualization of a pre-registered method comparison on 
 #: Plan Step 5.4: brain <= 60k faces, other layers <= 20k.
 FACE_BUDGET = {"brain": 60_000}
 DEFAULT_FACE_BUDGET = 20_000
+#: Per-model top-ranked regions (comparison shapes): coarser, so a case with eight of them
+#: stays under CASE_BYTES_LIMIT (D10, 2026-11-28).
+MODEL_FACE_BUDGET = 12_000
 #: Plan Step 5.4: about 5 MB per case; the export fails above it.
 CASE_BYTES_LIMIT = 5 * 1024 * 1024
 

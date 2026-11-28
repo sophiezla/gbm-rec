@@ -1,6 +1,9 @@
 # Where Does Glioblastoma Come Back? Can MRI-based models beat distance?
 
-> **Status (2026-11-16): Phase 1 done on LUMIERE (development data).** The tournament rules were locked before scoring (D6). All eight candidates were scored on the same 7 folds, and the rule named **C1** as the challenger (`results/tournament/`). Next: refit and hash the models, the power table, then the OSF pre-registration before the one RHUH-GBM test. Current state: [`PROJECT_STATUS.md`](PROJECT_STATUS.md). The plan is [`docs/plan/final_plan.md`](docs/plan/final_plan.md).
+> **Status (2026-11-28): the pre-registered tests are done** (registration https://osf.io/2yuqn/).
+> - **Primary, RHUH-GBM (26 evaluable patients):** the challenger C1 vs distance is −0.0032 PR-AUC (95% BCa CI −0.0219 to +0.0126). Outcome: bounded null. The champion, by the verdict rule, is C0 (distance). At the 15 mm guideline margin's volume, C1 captures 75.7% of recurrence outside the target, against 75.0% for distance.
+> - **H2, the final model E1 (distance + gradient boosting):** bounded null on RHUH-GBM. On MU-Glioma-Post (31 evaluable) it adds +0.0096 PR-AUC (95% CI +0.0042 to +0.0169) over distance.
+> - Details: `results/confirm/`, `results/mu_confirm/`, `PROJECT_STATUS.md`.
 >
 > *Research visualization of a pre-registered method comparison on public data. Not a treatment prediction.*
 

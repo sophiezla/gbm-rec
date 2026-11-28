@@ -2,7 +2,20 @@
 
 _Last updated: 2026-11-28_
 
-## Latest (2026-11-28): the three one-time runs are done
+## Latest (2026-11-28, later): reviewed and finishing on the Mac
+- **Review.** The partner's runs follow the rules: V10, V11 and D21 are each decided before any score of their cohort. Each of `30_`, `31_` and `32_` ran once from a clean commit (no resumed attempts).
+- **Done here:**
+  - figures (`50_`, 20 files);
+  - the app export, with a fix to the per-model layers, model layers capped at 12k faces (D10), and H2 in `results.json`;
+  - the README status;
+  - the `41_` audit, which passes.
+- **Left:**
+  - `51_` (the reveal figure, which needs the RHUH-GBM images) on the partner's computer;
+  - building the app (Node.js);
+  - the poster and the report;
+  - optionally an H2 figure.
+
+## Earlier (2026-11-28): the three one-time runs are done
 All three ran once each on Jack's M4 Mac, each on the partner's go, from a clean tree. The scripts' results were committed and pushed straight after each run. Map images (`*.nii.gz`) and run logs are git-ignored and stay on this Mac. The verdict sentences below are copied exactly as the scripts printed them.
 
 - **`30_confirm.py`** (RHUH-GBM, 26 evaluable; commit `be37fec`; `DONE.json` 2026-11-28T21:39:59Z; log `logs/confirm_20261128T213522Z.log`):

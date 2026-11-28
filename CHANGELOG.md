@@ -3,6 +3,12 @@
 ## [Unreleased: Phase 1 start, not committed]
 
 ### Added
+- 2026-11-28: finishing after the partner's runs (reviewed: V10, V11 and D21 follow the rules; every one-time run ran once, from a clean commit):
+  - **Figures:** `results/figures/` drawn by `50_` from results/ only (20 files). The prediction-vs-reality figure (`51_`) needs the RHUH-GBM images, which are on the partner's computer.
+  - **Bug fixed in `40_`:** the per-model app layers indexed a 3D mask with flat indices. That code first ran once the held-out maps existed; it now uses `top.flat`.
+  - **App export:** model layers are capped at 12k faces (D10), so every hero case is under 5 MB. `app/public/results.json` now carries H2 for both cohorts.
+  - **README:** status rewritten with the verdict as the rule assigns it.
+  - **Known:** the `run.manifest.json` of `30_`, `31_` and `32_` says `dirty: true`. The only dirty item is each run's own new output folder (the manifest starts after `OPENED.json` is written). The code state at each run is the clean commit recorded in its `OPENED.json`: `ddf0469`, `be37fec` and `d71b901`.
 - 2026-11-28: the three one-time runs, each once, on the partner's go, results committed by the runbook's commands and pushed after each:
   - `30_` (`be37fec`): primary "Bounded null. Champion: C0." (C1 vs C0 on 26 RHUH-GBM patients: Δ -0.0032, CI [-0.0219, +0.0126], MDE 0.04); H2a (E1) "Bounded null".
   - `31_` (`d71b901`): four sensitivity arms, all CIs containing 0; `no_secondary` and `C1_plus_ADC` not run.

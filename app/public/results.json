@@ -1,6 +1,6 @@
 {
   "label": "Research visualization of a pre-registered method comparison on public data. Not a treatment prediction.",
-  "status": "pending",
+  "status": "validation",
   "order": [
     "C0",
     "C0T",
@@ -10,5 +10,148 @@
     "C2",
     "C5",
     "C6"
-  ]
+  ],
+  "development": {
+    "cohort": "LUMIERE",
+    "challenger": "C1",
+    "delta_pr_auc_vs_C0": {
+      "C0": null,
+      "C0T": {
+        "n": 53,
+        "mean": 0.0005894242929259348,
+        "ci_low": -0.0011898614814165574,
+        "ci_high": 0.0019214606517652026
+      },
+      "C4": {
+        "n": 53,
+        "mean": -0.018080920143587195,
+        "ci_low": -0.03528529316408707,
+        "ci_high": -0.004806022581982675
+      },
+      "C1": {
+        "n": 53,
+        "mean": -0.0028660972146438398,
+        "ci_low": -0.007868438409184372,
+        "ci_high": 0.0012991491993505412
+      },
+      "C3": {
+        "n": 53,
+        "mean": -0.003952658330622389,
+        "ci_low": -0.01004760531838129,
+        "ci_high": 0.00016107863304924008
+      },
+      "C2": {
+        "n": 53,
+        "mean": 0.0002738175421280963,
+        "ci_low": -0.004265666557663362,
+        "ci_high": 0.004044034065425987
+      },
+      "C5": {
+        "n": 53,
+        "mean": -0.017642920034361027,
+        "ci_low": -0.03118152824801001,
+        "ci_high": -0.004161701445618907
+      },
+      "C6": {
+        "n": 53,
+        "mean": 0.0020251736826850868,
+        "ci_low": -0.00315482980867044,
+        "ci_high": 0.008512753319374282
+      }
+    }
+  },
+  "validation": {
+    "cohort": "RHUH-GBM",
+    "n_evaluable": 26,
+    "challenger": "C1",
+    "champion": "C0",
+    "outcome": "Bounded null",
+    "sentence": "On an independent cohort, the best challenger from an eight-model tournament adds less than 0.0126 PR-AUC over distance, and at the volume of the 15 mm guideline margin captures 75.7% of recurrence against 75.0% for distance; distance remains the best available predictor.",
+    "delta_pr_auc_vs_C0": {
+      "C0": null,
+      "C0T": {
+        "n": 26,
+        "mean": -0.0033628109276384014,
+        "ci_low": -0.02743063105139374,
+        "ci_high": 0.004490978426728911,
+        "p": 0.722
+      },
+      "C4": {
+        "n": 26,
+        "mean": -0.0737853658972846,
+        "ci_low": -0.12213712101276553,
+        "ci_high": -0.040283944131197305,
+        "p": 0.0
+      },
+      "C1": {
+        "n": 26,
+        "mean": -0.003233585759055889,
+        "ci_low": -0.02188384765165056,
+        "ci_high": 0.01257501516503101,
+        "p": 0.69
+      },
+      "C3": {
+        "n": 26,
+        "mean": -0.00852527862378439,
+        "ci_low": -0.02812309012785837,
+        "ci_high": 0.0006318212911913851,
+        "p": 0.172
+      },
+      "C2": {
+        "n": 26,
+        "mean": -0.007495794717101933,
+        "ci_low": -0.02593204115631221,
+        "ci_high": 0.0020933730814237613,
+        "p": 0.252
+      },
+      "C5": {
+        "n": 26,
+        "mean": -0.05494232621101684,
+        "ci_low": -0.08794773736164645,
+        "ci_high": -0.0255502915754743,
+        "p": 0.0
+      },
+      "C6": {
+        "n": 26,
+        "mean": -0.007398213420268145,
+        "ci_low": -0.024350689039266567,
+        "ci_high": 0.005935108766198169,
+        "p": 0.406
+      }
+    },
+    "hero_coverage_margin15": {
+      "C0T": 0.7313538901964342,
+      "C0": 0.7503960949287447,
+      "C1": 0.7566475759699282
+    },
+    "coverage_denominator": "recurrence outside the target"
+  },
+  "h2_final_model": {
+    "model": "E1 (rank average of C0 and C2)",
+    "note": "Second pre-registered hypothesis; never changes the verdict above.",
+    "by_cohort": {
+      "RHUH-GBM": {
+        "n_evaluable": 26,
+        "outcome": "Bounded null",
+        "sentence": "On RHUH-GBM, the final model adds less than 0.0093 PR-AUC over distance; distance holds.",
+        "delta_pr_auc_vs_C0": {
+          "n": 26,
+          "mean": 0.00028166420065108347,
+          "ci_low": -0.016399435534436832,
+          "ci_high": 0.009293579705938106
+        }
+      },
+      "MU-Glioma-Post": {
+        "n_evaluable": 31,
+        "outcome": "Final model wins",
+        "sentence": "On MU-Glioma-Post, the final model adds +0.0096 PR-AUC (95% CI [+0.0042, +0.0169]) over distance from the treatment target.",
+        "delta_pr_auc_vs_C0": {
+          "n": 31,
+          "mean": 0.009598458908618327,
+          "ci_low": 0.004219696846681375,
+          "ci_high": 0.016894876756600116
+        }
+      }
+    }
+  }
 }

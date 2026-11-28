@@ -38,8 +38,8 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 | 1 Tournament on LUMIERE | 1–2 | All candidates scored on identical folds; challenger named by rule; weights hashed | **Done.** Tournament run 2026-11-16 (challenger C1, rule 7); release models hashed (`results/release/model_hashes.json`) |
 | 2 Freeze + OSF | 2 | OSF timestamp precedes the RHUH-GBM download date | **Done.** OSF posted 2026-11-20T16:42:57Z (https://osf.io/2yuqn/); downloads recorded 2026-11-24T20:43:38Z |
 | 3 RHUH-GBM cohort lock | 3 | Cohort locked; CONSORT committed; achieved MDE recorded; no model score computed | **Done 2026-11-25.** 26 of 40 evaluable (`results/rhuh_lock/`); MDE recorded; no score. MU-Glioma-Post also locked: 31 of 44 |
-| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | **Runs done 2026-11-28** (`30_`, `31_`, `32_`); verdict sentences filled. Figures and the `41_` audit not done yet |
-| 5 App | 2–7 | Runs offline; five-person usability check passed | Not started |
+| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | **Done 2026-11-28.** `30_`, `31_` and `32_` each ran once on the partner's computer (V9), from clean commits; the run-once markers show no resumed attempt. Figures are drawn from results/ by `50_` (20 files). The `41_` audit passes on the README, the pre-registration, the report and the app text. Still missing: the prediction-vs-reality figure (`51_`), which needs the RHUH-GBM images on the partner's computer |
+| 5 App | 2–7 | Runs offline; five-person usability check passed | Case export and `results.json` regenerated with the final results, including H2 (2026-11-28). Not built or viewed here: Node.js is missing on the Mac. No usability check with others (V2) |
 | 6 Communication | 6–8 | Poster final; report drafted; expert review; mock judging; booth kit | Not started |
 
 ## Phase 0 Checklist

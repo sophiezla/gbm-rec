@@ -227,7 +227,7 @@ Date: (set at commit)
 Status: Proposed
 
 Decision:
-`gbmc.export.surface` raises the marching-cubes step size until a layer fits its face budget (brain ≤ 60k, others ≤ 20k; plan Step 5.4). Taubin smoothing follows.
+`gbmc.export.surface` raises the marching-cubes step size until a layer fits its face budget (brain ≤ 60k, others ≤ 20k; plan Step 5.4). Taubin smoothing follows. Update 2026-11-28: each model's top-ranked region (`model_*` layers) gets ≤ 12k faces (`export.MODEL_FACE_BUDGET`), so a case with eight of them stays under the 5 MB case budget. Patient-038 was 5.3 MB and is now 4.05 MB. Display only; no number changes.
 
 Reason:
 trimesh's decimation needs `fast_simplification`, which is not in the lock and would be a new dependency.

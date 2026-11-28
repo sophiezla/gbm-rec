@@ -110,6 +110,18 @@ def results_summary() -> dict:
             "hero_coverage_margin15": {c: confirm["candidates"][c]["coverage_margin15"]["mean"]
                                        for c in ("C0T", "C0", confirm["challenger"])},
             "coverage_denominator": "recurrence outside the target"}
+    # H2 (D19): the frozen final model E1, tested once on each cohort, apart from the verdict.
+    mu = read("mu_confirm/confirm.json")
+    h2 = {name: res["H2"] for name, res in (("RHUH-GBM", confirm), ("MU-Glioma-Post", mu))
+          if res and "H2" in res}
+    if h2:
+        doc["h2_final_model"] = {
+            "model": "E1 (rank average of C0 and C2)",
+            "note": "Second pre-registered hypothesis; never changes the verdict above.",
+            "by_cohort": {c: {"n_evaluable": r["n_evaluable"], "outcome": r["outcome"],
+                              "sentence": r["sentence"],
+                              "delta_pr_auc_vs_C0": r["pr_auc"]["delta_vs_C0"]}
+                          for c, r in h2.items()}}
     return doc
 
 
@@ -164,12 +176,15 @@ def export_case(patient: str) -> dict:
                 scores = z[name]
                 n = int(matched["margin15"])
                 top = np.zeros(shape, bool)
-                top[np.flatnonzero(evaluate)[np.argsort(-scores, kind="stable")[:n]]] = True
+                # flat indices into the 3D grid (the feature cache is in C order)
+                top.flat[np.flatnonzero(evaluate)[np.argsort(-scores, kind="stable")[:n]]] = True
                 layers[f"model_{name}"] = ("model_prediction", top)
 
     files = []
     for key, (role, mask) in layers.items():
-        budget = export.FACE_BUDGET.get(key, export.DEFAULT_FACE_BUDGET)
+        default = (export.MODEL_FACE_BUDGET if key.startswith("model_")
+                   else export.DEFAULT_FACE_BUDGET)
+        budget = export.FACE_BUDGET.get(key, default)
         mesh = export.surface(mask, ref, budget)
         if mesh is None:
             continue
