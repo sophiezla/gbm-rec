@@ -1,0 +1,343 @@
+{
+  "PatientID_0003": {
+    "ventricles": {
+      "ventricle_volume_mm3": 28102.0,
+      "n_components": 1,
+      "csf_threshold": 256.409,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34623
+  },
+  "PatientID_0010": {
+    "ventricles": {
+      "ventricle_volume_mm3": 19536.0,
+      "n_components": 1,
+      "csf_threshold": 370.7121,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 27950
+  },
+  "PatientID_0021": {
+    "ventricles": {
+      "ventricle_volume_mm3": 16754.0,
+      "n_components": 5,
+      "csf_threshold": 191.7151,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 33795
+  },
+  "PatientID_0030": {
+    "ventricles": {
+      "ventricle_volume_mm3": 40504.0,
+      "n_components": 8,
+      "csf_threshold": 227.268,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34201
+  },
+  "PatientID_0032": {
+    "ventricles": {
+      "ventricle_volume_mm3": 10217.0,
+      "n_components": 1,
+      "csf_threshold": 171.1112,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34102
+  },
+  "PatientID_0036": {
+    "ventricles": {
+      "ventricle_volume_mm3": 11675.0,
+      "n_components": 2,
+      "csf_threshold": 168.6873,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 15328
+  },
+  "PatientID_0037": {
+    "ventricles": {
+      "ventricle_volume_mm3": 64433.0,
+      "n_components": 4,
+      "csf_threshold": 159.6044,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 43714
+  },
+  "PatientID_0038": {
+    "ventricles": {
+      "ventricle_volume_mm3": 25825.0,
+      "n_components": 2,
+      "csf_threshold": 229.7811,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 28269
+  },
+  "PatientID_0039": {
+    "ventricles": {
+      "ventricle_volume_mm3": 13007.0,
+      "n_components": 3,
+      "csf_threshold": 188.2839,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 18682
+  },
+  "PatientID_0067": {
+    "ventricles": {
+      "ventricle_volume_mm3": 23304.0,
+      "n_components": 2,
+      "csf_threshold": 144.2758,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 25857
+  },
+  "PatientID_0069": {
+    "ventricles": {
+      "ventricle_volume_mm3": 33228.0,
+      "n_components": 5,
+      "csf_threshold": 144.2154,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 38204
+  },
+  "PatientID_0072": {
+    "ventricles": {
+      "ventricle_volume_mm3": 13525.0,
+      "n_components": 2,
+      "csf_threshold": 238.2918,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 41035
+  },
+  "PatientID_0081": {
+    "ventricles": {
+      "ventricle_volume_mm3": 16275.0,
+      "n_components": 3,
+      "csf_threshold": 246.8512,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 39994
+  },
+  "PatientID_0083": {
+    "ventricles": {
+      "ventricle_volume_mm3": 28110.0,
+      "n_components": 2,
+      "csf_threshold": 248.4173,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 28383
+  },
+  "PatientID_0084": {
+    "ventricles": {
+      "ventricle_volume_mm3": 39020.0,
+      "n_components": 3,
+      "csf_threshold": 278.0903,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 43961
+  },
+  "PatientID_0085": {
+    "ventricles": {
+      "ventricle_volume_mm3": 10921.0,
+      "n_components": 4,
+      "csf_threshold": 166.9952,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 39395
+  },
+  "PatientID_0089": {
+    "ventricles": {
+      "ventricle_volume_mm3": 14037.0,
+      "n_components": 2,
+      "csf_threshold": 179.5984,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 24793
+  },
+  "PatientID_0090": {
+    "ventricles": {
+      "ventricle_volume_mm3": 41540.0,
+      "n_components": 3,
+      "csf_threshold": 157.8273,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 50221
+  },
+  "PatientID_0093": {
+    "ventricles": {
+      "ventricle_volume_mm3": 19597.0,
+      "n_components": 2,
+      "csf_threshold": 122.085,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 42712
+  },
+  "PatientID_0095": {
+    "ventricles": {
+      "ventricle_volume_mm3": 50066.0,
+      "n_components": 4,
+      "csf_threshold": 103.9121,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 37241
+  },
+  "PatientID_0103": {
+    "ventricles": {
+      "ventricle_volume_mm3": 22284.0,
+      "n_components": 7,
+      "csf_threshold": 192.0392,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 37457
+  },
+  "PatientID_0110": {
+    "ventricles": {
+      "ventricle_volume_mm3": 24951.0,
+      "n_components": 2,
+      "csf_threshold": 157.998,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 21489
+  },
+  "PatientID_0118": {
+    "ventricles": {
+      "ventricle_volume_mm3": 17863.0,
+      "n_components": 2,
+      "csf_threshold": 212.0478,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 30542
+  },
+  "PatientID_0135": {
+    "ventricles": {
+      "ventricle_volume_mm3": 15172.0,
+      "n_components": 4,
+      "csf_threshold": 237.2567,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 37919
+  },
+  "PatientID_0150": {
+    "ventricles": {
+      "ventricle_volume_mm3": 39872.0,
+      "n_components": 3,
+      "csf_threshold": 164.6498,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 40003
+  },
+  "PatientID_0157": {
+    "ventricles": {
+      "ventricle_volume_mm3": 17353.0,
+      "n_components": 4,
+      "csf_threshold": 131.8152,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34696
+  },
+  "PatientID_0164": {
+    "ventricles": {
+      "ventricle_volume_mm3": 29806.0,
+      "n_components": 5,
+      "csf_threshold": 254.7905,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 38335
+  },
+  "PatientID_0169": {
+    "ventricles": {
+      "ventricle_volume_mm3": 40948.0,
+      "n_components": 6,
+      "csf_threshold": 133.2828,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 37132
+  },
+  "PatientID_0170": {
+    "ventricles": {
+      "ventricle_volume_mm3": 26025.0,
+      "n_components": 4,
+      "csf_threshold": 122.6176,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 45598
+  },
+  "PatientID_0254": {
+    "ventricles": {
+      "ventricle_volume_mm3": 20621.0,
+      "n_components": 6,
+      "csf_threshold": 192.5746,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34813
+  },
+  "PatientID_0274": {
+    "ventricles": {
+      "ventricle_volume_mm3": 29756.0,
+      "n_components": 3,
+      "csf_threshold": 122.8095,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 45169
+  }
+}

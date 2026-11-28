@@ -1,0 +1,2708 @@
+{
+  "argv": [
+    "scripts/32_mu_confirm.py"
+  ],
+  "command": "32_mu_confirm.py",
+  "duration_s": 0.081,
+  "environment": {
+    "in_project_venv": true,
+    "machine": "arm64",
+    "packages": [
+      "ImageIO==2.37.4",
+      "PyYAML==6.0.3",
+      "Pygments==2.21.0",
+      "colorama==0.4.6",
+      "contourpy==1.3.3",
+      "coverage==7.15.4",
+      "cycler==0.12.1",
+      "fonttools==4.63.0",
+      "gbmc==0.1.0",
+      "gbmc==0.1.0",
+      "iniconfig==2.3.0",
+      "joblib==1.5.3",
+      "kiwisolver==1.5.0",
+      "lazy-loader==0.6",
+      "lightgbm==4.7.0",
+      "matplotlib==3.11.1",
+      "narwhals==2.24.0",
+      "networkx==3.7",
+      "nibabel==5.4.2",
+      "numpy==2.5.2",
+      "packaging==26.3",
+      "pandas==3.0.5",
+      "pillow==12.3.0",
+      "pluggy==1.6.0",
+      "pyparsing==3.3.2",
+      "pytest-cov==7.1.0",
+      "pytest==9.1.1",
+      "python-dateutil==2.9.0.post0",
+      "ruff==0.16.3",
+      "scikit-image==0.26.0",
+      "scikit-learn==1.9.0",
+      "scipy==1.18.0",
+      "setuptools==84.0.0",
+      "simpleitk==2.5.6",
+      "six==1.17.0",
+      "threadpoolctl==3.6.0",
+      "tifffile==2026.9.20",
+      "tqdm==4.70.0",
+      "trimesh==5.1.0",
+      "tzdata==2026.3",
+      "wheel==0.48.0"
+    ],
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.14 (main, Aug  5 2026, 15:33:38) [Clang 22.1.3 ]",
+    "python_executable": "/Users/jackxu/gbm-rec/.venv/bin/python",
+    "pythonhashseed": null
+  },
+  "git": {
+    "branch": "main",
+    "commit": "d71b901dca8d01f945bb14217d072bf6f7ad5124",
+    "dirty": true,
+    "dirty_files": [
+      "?? results/mu_confirm/"
+    ],
+    "remote": "https://github.com/sophiezla/gbm-rec.git"
+  },
+  "inputs": [
+    {
+      "bytes": 8137,
+      "path": "/Users/jackxu/gbm-rec/config.yaml",
+      "sha256": "fd4def96b5a2bbec0ef23064ffed4144e1b23c76aff340fabc3cab8cb7f9cb54"
+    },
+    {
+      "bytes": 982,
+      "path": "/Users/jackxu/gbm-rec/results/release/model_hashes.json",
+      "sha256": "3eb59f29e3ebbd7471f1e89cfbb4f45374f198ad966aecde100d1eeec707f61b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/mu_confirm/OPENED.json",
+      "sha256": "81b84293f9f50eb7d0150d74495abb2a16ed21a154c90e82d69b33dfbf246c66"
+    },
+    {
+      "path": "results/mu_confirm/confirm.json",
+      "sha256": "55e2122d716a08be98ca75a85c0ab9b93fede87c01cfb8f67a85adf9a0a0222e"
+    },
+    {
+      "path": "results/mu_confirm/feature_qc.json",
+      "sha256": "7c6cdd5e53b26eeffc2a2c9a1dbaa0a3896e11691a3b167a85093620656ee425"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0T_map.nii.gz",
+      "sha256": "5d8d42c46e1b0541e4a4fa8e07fc85f583ae5bf02bf67e99d291bce521f23b27"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0T_top100ml.nii.gz",
+      "sha256": "434e95039a55449919bd3dc191e56a2551d9b993718020176c1a9c13b1fc6cb8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0T_top50ml.nii.gz",
+      "sha256": "d2788b72b9e50b2344ea6513a0a2fd52425fea0463f403b009fa2cfbbb1e749f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0_map.nii.gz",
+      "sha256": "b91349a302aec9e80f6d87a034b082b88664398d69cc142a164b15a1ca3aaf2e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0_top100ml.nii.gz",
+      "sha256": "5a3b3eb9575fc132ce1f1916dfa3a4a14d289440475a2674d1c484a1ab98a42f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C0_top50ml.nii.gz",
+      "sha256": "02a9e64dd3ac5175d16e33944d565497331b417733960d157712b095886935c8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C1_map.nii.gz",
+      "sha256": "c4038303a9d8c341a0920ebdf99f00e7f11a1329885a512f984f819b618f0742"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C1_top100ml.nii.gz",
+      "sha256": "6fb7c97a5583f1ee46e09349d058cab0636489ae278f5d97b10cec6a4f675054"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C1_top50ml.nii.gz",
+      "sha256": "423b8136998fe8bf113ce883d2cab74191cbe5682e64c812094e5246be6ff7fc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C2_map.nii.gz",
+      "sha256": "443516e24c9125c21f3ddaa40e67048c8fe9670c831cd09e42c457b7f762dccf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C2_top100ml.nii.gz",
+      "sha256": "aeac10c2c12540039873e6dca25032e0d881b3a29e6baa74d2c24f1b471faa82"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C2_top50ml.nii.gz",
+      "sha256": "1fc615a758de81ccdd346746831df150447b0c6d845d3c623d32cd15687f8a27"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C3_map.nii.gz",
+      "sha256": "d0f71bcf7f6064a2bd228a81c57e511c8d6d00cc3523047b7e488adc3dd89bf1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C3_top100ml.nii.gz",
+      "sha256": "428810582db09fe3d08c46e443ade3bc0aff385fff75a7960f68026b70629c3f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C3_top50ml.nii.gz",
+      "sha256": "1e82905bc75e4cbedfa0aaeac23160bf50a0fee680eafe02c618b762d96db31a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C4_map.nii.gz",
+      "sha256": "b8b526ef9fdfb5326079f842a7626b3beabb9dfe321a124eaed2f8282fe1408c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C4_top100ml.nii.gz",
+      "sha256": "e40a91422e362694516a8236e1454670e999b5268851679007cd7368f455222c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/C4_top50ml.nii.gz",
+      "sha256": "8749269b26270b30927a4a5c6da602126fae2bcb432255414924e3c6aa123ae2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/E1_map.nii.gz",
+      "sha256": "10ec231691ff6cbd1158cf98c2d421b9c010098e5d0e2fd676d8ab1fa37694e3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/E1_top100ml.nii.gz",
+      "sha256": "a643ad8320f934618ab91b59acf9cd59c1f536430b87f2092408bd1da8df4598"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0003/E1_top50ml.nii.gz",
+      "sha256": "eda5ef642a5886dbff9db5567278a0a71a56e623647a6f873c11141aa9a2251b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0T_map.nii.gz",
+      "sha256": "81a90d6fda31f2a030f84478e1976ea19f95580baa79ecadf31a0a19e71ea494"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0T_top100ml.nii.gz",
+      "sha256": "2cd091fbd32f7b39fd0149f98ccb7b9b69516ddd160fa8d8bb3d2cf8e425d9df"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0T_top50ml.nii.gz",
+      "sha256": "c50052ed2bc55f8027d71a448c51db7bfbd6ec59a90d3a7349de0c519f269d2b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0_map.nii.gz",
+      "sha256": "b96b9211f9ae076d04070a630c6b465bd587bb9550e06195019e399aed9c8b08"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0_top100ml.nii.gz",
+      "sha256": "95987712d0a2c9440fedaabff98813523d8dbde5cc49a733b26565b630096be8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C0_top50ml.nii.gz",
+      "sha256": "03169bc6c920a589d63459bbd9218b7d6a7a425591feba45397c3fe8183c036d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C1_map.nii.gz",
+      "sha256": "3e53436f53e564fd006a54bffb221006ac2dc08efbc3726698a61d0718980462"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C1_top100ml.nii.gz",
+      "sha256": "a0155e17d51cc7649afe227aa5f6947b2ef28a8591faae845af29a4f63fcbc4f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C1_top50ml.nii.gz",
+      "sha256": "9e62536bed5068e02a50c303c855decd477209f4af16ac8f47f5474c4c02c10f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C2_map.nii.gz",
+      "sha256": "5d6d17a874bf3626af75bc72e2a73f075f47d3b4da26ea82324c729eb231a3b1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C2_top100ml.nii.gz",
+      "sha256": "fbb189f5bd83b1bf029e3de917bfc0a41661df1515d1e8cf22311cc138c4b958"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C2_top50ml.nii.gz",
+      "sha256": "a073b8e72300dcd03e83c8113722a52a2ec799da5e042f7eee096c53c099a052"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C3_map.nii.gz",
+      "sha256": "fe6f552b6368ebd4b412c8c003b78f8dd4485f0566590fdbe5b72c90bc1f570f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C3_top100ml.nii.gz",
+      "sha256": "51e0d55e45b9d9922e844d0bbabfd6ebcabfbadf91519e28c3f96eb1b04e2e84"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C3_top50ml.nii.gz",
+      "sha256": "91f0301b516374935a0f907cf7440d6914bfd68353af334949eb5e5319686063"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C4_map.nii.gz",
+      "sha256": "6f53872f8efb130f117aeb892f341310b31a8a2b9d8e67bd2931917a5dea5c35"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C4_top100ml.nii.gz",
+      "sha256": "093bd84332b4fcecb82ea6e2698c573e418d9c4776d09b6cad0068241d9ce29a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/C4_top50ml.nii.gz",
+      "sha256": "152117865c2b4c273628d3ff398e22312fd70b02351330017af0d51206cf8ce4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/E1_map.nii.gz",
+      "sha256": "7cf92bc800df285bd5305f4f25b7c3fb80004168600c749d0f6de3b87274ce7e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/E1_top100ml.nii.gz",
+      "sha256": "d584d5e20beaba8d67ef8e2aecddc7cb3c6f15b4378d5c672020f1e76a61a03e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0010/E1_top50ml.nii.gz",
+      "sha256": "3ebfd22ad4b357516138d84705891a0c7a4acb4832f963782ef68761e3bc8864"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0T_map.nii.gz",
+      "sha256": "d15674f97bac42679a444007cad776e1a17788cc417a206839b278c494d01d68"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0T_top100ml.nii.gz",
+      "sha256": "b99a33f11adb676d63755b36ec78fb2af0d870aa1f0a11b61b779330a774c1a2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0T_top50ml.nii.gz",
+      "sha256": "0e6e5b683f782b72184d8c7f1b78f636a36f2dc560159f532aeabbfceec29aeb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0_map.nii.gz",
+      "sha256": "48dfac3d4695bd1eca6a31178d33378591165f4cb1e6ef4c4e120a89be22228e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0_top100ml.nii.gz",
+      "sha256": "676f1d6ded9ce4c5f22600bf65b51c4f89f40178f7649213f69565d3568d09ad"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C0_top50ml.nii.gz",
+      "sha256": "14f46e060aa2f0b45e971af111fbdc119435364d1f3b731114543a70d5afcb8c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C1_map.nii.gz",
+      "sha256": "4a415109c4e8b897dba9c4d15ef09fd950d15e985d29a59342927049d6b8c671"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C1_top100ml.nii.gz",
+      "sha256": "c861d10955b3f5ec67d56c0118259f0deafaa360536c93ced66961e37461db23"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C1_top50ml.nii.gz",
+      "sha256": "80dc1d3ec379b1fec641b8074173b886c37d333e538488e5d899d51cd407a420"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C2_map.nii.gz",
+      "sha256": "a3e8dd1cd29946e7443c751018ec461c10d8fa22e2e53512719915d571aa0466"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C2_top100ml.nii.gz",
+      "sha256": "11dfeaaa6c2eac8e6d22c6ae584f07a91b89eacb0672139c5d71454831f678d5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C2_top50ml.nii.gz",
+      "sha256": "061ed4c1ace34b04122b24f9610b953d68867fca31670eae8d3e45e69b6e3ab9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C3_map.nii.gz",
+      "sha256": "600049ae054f1c04270c7678968616bfd975306eb9fa9394ae8411e0b225801b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C3_top100ml.nii.gz",
+      "sha256": "fda2a5dee55f8309a3bf605630a3ffe2987d422c628a2ccb6f430dbf1e4d2d8c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C3_top50ml.nii.gz",
+      "sha256": "57009ab7f44d21e29e3a9f4eaffe05f223d26e6fefe7c4ed64551d823558dd15"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C4_map.nii.gz",
+      "sha256": "b3c5ab16da28cbb1befb5f6865a1d117f52545615273daa99328934ce6048751"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C4_top100ml.nii.gz",
+      "sha256": "f3cab92955904cb8b9a97649d388375bfef158c19c1f88c4d16932936ba66945"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/C4_top50ml.nii.gz",
+      "sha256": "4f181862519883d19ac62bfb332c983c6ef6de3056fa21bfb40479726548ffef"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/E1_map.nii.gz",
+      "sha256": "88239b979ec32b790d0e29a43d129658d670696618a62cb2e29e7324f861b004"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/E1_top100ml.nii.gz",
+      "sha256": "d18139032233be5dcddf51d5a22431b2cfbcbc71231b0a95bc024c267e3f3713"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0021/E1_top50ml.nii.gz",
+      "sha256": "e4cd079fb8545528cb4207917ea3f42ff11a88d45bc0a12f67043add4851b7ed"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0T_map.nii.gz",
+      "sha256": "6a38165774af404486827a77d26efa36c47791d6c9ff13d272e17b881bfec452"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0T_top100ml.nii.gz",
+      "sha256": "c014bdef6dbd9a91bf95f42290e82a5d0e611c86c919d05221ac635724595bd6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0T_top50ml.nii.gz",
+      "sha256": "5ff30d4b710ff22e4be6cc6af36be9cb4ca7d86579cc6825cbf3953842ec27bc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0_map.nii.gz",
+      "sha256": "888d5019568ee632753de9ab13efab824d51665f015b53f892998a86ddfac20a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0_top100ml.nii.gz",
+      "sha256": "45bfb527e8829cb9978918f6c8fcd8c38d9099de53d4ba66c60a3724e1d5b711"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C0_top50ml.nii.gz",
+      "sha256": "5868c0e22ec9f9edc91ed5054e3670417f36a1bbf6a2262ed6a08b1a66ab14be"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C1_map.nii.gz",
+      "sha256": "0b8ed4bb3dc23b705b757538479f1b2cf89143b89bf48639be946877393f7c7d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C1_top100ml.nii.gz",
+      "sha256": "00165e577670e59d6b622cee716b83b6b8e92197382e295c8756c101dc12f6c1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C1_top50ml.nii.gz",
+      "sha256": "7c178672824d63764ace8c62c9a4730720d13826890e90bc7efad6269b1c56e3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C2_map.nii.gz",
+      "sha256": "514f584d0e5e2cf01de1d82d579a2ddcf0036e34e23b81392cb0af20e91c7e11"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C2_top100ml.nii.gz",
+      "sha256": "f1f5ba02ddd17e0c84c41e59a79281cbe3df630a20179bcf31806265916301a8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C2_top50ml.nii.gz",
+      "sha256": "894658100f5b5847cb2e085716b322d4779f492ada08e5c053e6306d7109fb50"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C3_map.nii.gz",
+      "sha256": "5a0849caf64df28d053d27442bd98ef5575ea5ecb2b6de0541161ee74a091b8e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C3_top100ml.nii.gz",
+      "sha256": "425a903e4e3fe6003ff518909f153e9c189193db7cf5b55334996fe27938a0d6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C3_top50ml.nii.gz",
+      "sha256": "4aac2fe82d3c91cb0032988e0dacff4b2f89d47400f24c74bc95740909cdbad0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C4_map.nii.gz",
+      "sha256": "b96d9efdd4c4a08f4bb72e046362cd2287b910d26f1e0687a9197295a8ab7e57"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C4_top100ml.nii.gz",
+      "sha256": "a24b3c48f429be1a89c0c153e384f79dca743f7e96c29aa4dc95c8df14f635ed"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/C4_top50ml.nii.gz",
+      "sha256": "894c47bf37161a844afcff5980254b0ab66cde7badcb2a7136b6b382f6a122c3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/E1_map.nii.gz",
+      "sha256": "de507e216529514e951ed5992db57097be9a0cfbecadf1c4e3ed0a999b10750d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/E1_top100ml.nii.gz",
+      "sha256": "140ed0d538bed4fa055c7d9bd807f968041b0ddb8a71bf8797c650bc449aa9ed"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0030/E1_top50ml.nii.gz",
+      "sha256": "9cc5b6490d074b431c374b0088614073aabce50c5e5e619d21efd99842552d94"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0T_map.nii.gz",
+      "sha256": "3256bea18ea29297c8ac178d59fb600d386c73a454081ae1f15ec3a3a37ded4b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0T_top100ml.nii.gz",
+      "sha256": "c13a67d25a261547fa1df0038af48696fe93c51787bf3c3093a9dce3b68a689e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0T_top50ml.nii.gz",
+      "sha256": "2757c0b80fe6a4c81bc7d4e18e2fe57bc6618fd24a9724b1415b272bde6414a6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0_map.nii.gz",
+      "sha256": "6049869f365350daf07032958b3dd556dd0c9171a95e62195f10ec3a4ac3be39"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0_top100ml.nii.gz",
+      "sha256": "773cdad31b6a6fa1222d80fc0d52f3605d5e5c444e442065c1ff64572a404274"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C0_top50ml.nii.gz",
+      "sha256": "da47656dd17b9f5e50ad547d49aac65657b2132fcc7d34bfe10cc070bd0cf481"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C1_map.nii.gz",
+      "sha256": "33ece7467a7a856e12b9c7d1b980e7fecb50ada34b342f0111d9a3aab27bba04"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C1_top100ml.nii.gz",
+      "sha256": "3c8ee9c8db57e6eddeeb65bc64e149abb1dc1f25c28fb2ffd81c489c4f33636a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C1_top50ml.nii.gz",
+      "sha256": "73c3a56143bef12d7fe34ac487a639eb031b11cec4b4605fbfcdc6407db5f444"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C2_map.nii.gz",
+      "sha256": "104e0d146e85e3b00e7dc851f168a86d40dd5b5bc9f2b911e691078d1c8ab28c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C2_top100ml.nii.gz",
+      "sha256": "43763f2519d083e3593b78b3360fee09df44e837ff153546cf6332746e5c5f47"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C2_top50ml.nii.gz",
+      "sha256": "f89030cb47fc8fbb5a2abd7d064229b2ab369ec57971e1ddcd0f7fdeffdbe1dc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C3_map.nii.gz",
+      "sha256": "7bb6b50cf7bfadbc644f8fd08ae406e321b73454b44106b917defa7de90729e6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C3_top100ml.nii.gz",
+      "sha256": "c7e09689470c0e4e92d4638fbd27052d9ff44279f2ef683cb4bdf4f16b032a35"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C3_top50ml.nii.gz",
+      "sha256": "5eabfa0d2a0a028a1c927cb51ca5097d11a10fa25536c710e47bcc5e1b3856ee"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C4_map.nii.gz",
+      "sha256": "1e1af7015216a662c1717c26f178e478d3ad67b268c848be4805f37a5d033744"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C4_top100ml.nii.gz",
+      "sha256": "64c79f903506c4303a0c121ec8e788a7883ba812c341ed3632e4bf287d476d94"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/C4_top50ml.nii.gz",
+      "sha256": "657effd91a2c316c310d73dcfde4641142dcd136c23c66ff2991c605c7bc4863"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/E1_map.nii.gz",
+      "sha256": "bafba8f16c271c97bb9f8a3ef0ff588c3a701f51c97c7c10a381c18365827048"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/E1_top100ml.nii.gz",
+      "sha256": "ef4b40411cf04732548a5997b1c8ab183e6734175c1f89f864a19113b630436b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0032/E1_top50ml.nii.gz",
+      "sha256": "58b1b15f4cf2ed701b9441f29195f39a06715bcb09a49ab1c466568642e83b1e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0T_map.nii.gz",
+      "sha256": "3ee8d92a210297683662ec668238646c34b5d95399c6df77911200a30f99725c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0T_top100ml.nii.gz",
+      "sha256": "f5e63b8c44088a9a75912d3b323c544afa22aa451597d672f3294a6f7607ebc0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0T_top50ml.nii.gz",
+      "sha256": "81a5e3d1be1de97934cf6c2e392c9083a28ece30d610c2d4d2ff42723fedcee4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0_map.nii.gz",
+      "sha256": "358b8751d2b74404196e8206fb93141d0b15443bbdef6af3b2e4e544df6c5041"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0_top100ml.nii.gz",
+      "sha256": "5037f118b9bd49cd71ec7a6cb780e4953bae295f95ad09b7910fa40341d8f710"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C0_top50ml.nii.gz",
+      "sha256": "9297fc231cccd966713b80e069425f1ebbf717e16a11e3e21e4df7f5acfac935"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C1_map.nii.gz",
+      "sha256": "fe47796d4e5398f5e5ed2737316b51c4bf06773444b3a9d76686e84a300bc09c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C1_top100ml.nii.gz",
+      "sha256": "278c4e68a3453fcee4562a67202c8eb4cf5ae56d2a5bcbab17a0cc3166815411"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C1_top50ml.nii.gz",
+      "sha256": "52b9abf533b3308c0116c6803984d43926cd6163bbd80f205230d994b0c54060"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C2_map.nii.gz",
+      "sha256": "fb7e3b21beeea5cb95e20eaedfb990fe053dda53e07cdb1950fe02c0036bf0c5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C2_top100ml.nii.gz",
+      "sha256": "0a3f250833b2863399785a0b1fd5154b06fb7c285d80c4855078873fc0578ba3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C2_top50ml.nii.gz",
+      "sha256": "7c91131005eb69452a8c6ec950e5d100cad50b132ec4933e14a42605acbc84f8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C3_map.nii.gz",
+      "sha256": "64153d9c3f7889a21fc530702911bf3855602216d58fdbe47f37bf70c18b334a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C3_top100ml.nii.gz",
+      "sha256": "8d6fdf74c3655ed52131ed1bf4905fbcf1d08935cc80534ae3db48af900ff733"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C3_top50ml.nii.gz",
+      "sha256": "412d876e9875b3982de68319806b477259ef61590c4abc64e413bc7179c141a5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C4_map.nii.gz",
+      "sha256": "38dccb07200af93f94a424b2be8b5edbc33d016dbb2b3868ba371318eb60cfba"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C4_top100ml.nii.gz",
+      "sha256": "9e87e59fffa478ee978a6342288bfd682e3727fed0f961e826ccc8c53a5774e7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/C4_top50ml.nii.gz",
+      "sha256": "2874effb24f09a41d4e631bd4ce0455207400357f164e86a8fa3b611ab12b58d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/E1_map.nii.gz",
+      "sha256": "2a8b1c6b22159b77b2969619f499b9d281867f2a9f32c7ec6e4684fb9f376a49"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/E1_top100ml.nii.gz",
+      "sha256": "9a01fc11edac542c8566703a194d0bf3e932a488057cbaea916a2c059ee40dff"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0036/E1_top50ml.nii.gz",
+      "sha256": "439fc3225efc68cc2c9fe0b52bf74b8758c77984dee689c0d39e7f1a755d9c06"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0T_map.nii.gz",
+      "sha256": "7258f3b266158acf046ae27e271868661b7463a29d76a06e45da5d80a18404e4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0T_top100ml.nii.gz",
+      "sha256": "2e5d46355fe943840c7df2e0e8c052b1d95d68ca147fa87b7ccea39f6575c396"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0T_top50ml.nii.gz",
+      "sha256": "f869edfb5ba22dcdf455114a6234daad7bd6de2ac85a333ac09149a21437203b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0_map.nii.gz",
+      "sha256": "6557e62a47aab4d4e9b5f4d5c7133512af1076f17d2cea0f1b9dede2f23491d9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0_top100ml.nii.gz",
+      "sha256": "ed4189bf1ac6a7fa9818b8a372adaad0d1c65e12e70125c01580aa7263e4979f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C0_top50ml.nii.gz",
+      "sha256": "48093c3ed1a7dd0c08736573aacf12472d9d2d14b8a14f1e4062adb9db76f0c3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C1_map.nii.gz",
+      "sha256": "4fb1ad69a65a49c263caf1e94531318c246865595e6540fc949b744ec22bd0fe"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C1_top100ml.nii.gz",
+      "sha256": "c17858f85d17738da7ad1b3a238752d7525725887ee545a8021970abe8ad3725"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C1_top50ml.nii.gz",
+      "sha256": "df9be1818bddbd1605ad68607c540281f675ae20fd6ca8af66702a053690027f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C2_map.nii.gz",
+      "sha256": "46d9d9d2adb95c18222259b8d7cacc457af7cd13bb9e8e2f0cf53da9a7ceae8b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C2_top100ml.nii.gz",
+      "sha256": "d14114d5e4be43aff42462abcfc624b2b50d607f58cd9b5c2ff88962fe440eb5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C2_top50ml.nii.gz",
+      "sha256": "a44eeda4ae6ef3449eeb32c7351a5a522e9a50d3314fff3383b824fe808efad4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C3_map.nii.gz",
+      "sha256": "07ed233bb2e72ffa6d1571eadb9b3e23c6d7a024f8085692b8ad76f3953a29db"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C3_top100ml.nii.gz",
+      "sha256": "6d284b1dc1d0afd61ab4cd83d85caf1839101b904257a1e15bbdf2decc2dd98d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C3_top50ml.nii.gz",
+      "sha256": "537ff890d7a06eddb9a5fe56d99c7d85cb1c848b1b910f2a6b0e3b159634f4cf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C4_map.nii.gz",
+      "sha256": "54ecd7a6eb16a45e821b9c1d8775c237aa77077965ff34d8a2c3966aed8a7c8e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C4_top100ml.nii.gz",
+      "sha256": "8dba82bbf3baaaf5a47871b49644fdf427a8bb5420b20af758eacfa4117f431e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/C4_top50ml.nii.gz",
+      "sha256": "8442b6e45041837a5f50d598b005c5ffbe8c7147bc3634c00cb635d53e0b97ee"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/E1_map.nii.gz",
+      "sha256": "06084a3c072bd1edb45143813589ebb7709bc18e57abf886af27d426d34d8a41"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/E1_top100ml.nii.gz",
+      "sha256": "32601a635bba1da82593c8932cf578aeeacaaebc47791161b131f04dcea3fdc5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0037/E1_top50ml.nii.gz",
+      "sha256": "7681db8681eb37a58fb21ef4eefadf7217d480a1b97fa8d8a7a8a0e630431d5b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0T_map.nii.gz",
+      "sha256": "f70e98de32a10cff38f3be758f0f1f66fc0280b4485cba73f7a249a373868b9a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0T_top100ml.nii.gz",
+      "sha256": "bd2f265dbfabc180e01fa3bbf8b93fa0002f0890f765ec2e78bee1a289f0d195"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0T_top50ml.nii.gz",
+      "sha256": "c162372c6aaf438eb93e20a0410b5e971141176c6a1b10702da2d11f5ef6c56d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0_map.nii.gz",
+      "sha256": "f67e2232769c08889625e0f67074e2351f37aac665860a1f6491baffdda29dcd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0_top100ml.nii.gz",
+      "sha256": "6585adcf185af99639f976224028cc0af39724b23906022502d0cb0e6c45fd3b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C0_top50ml.nii.gz",
+      "sha256": "2a0817f127b1fc91a0978f29a0f3e56ff587c0699f5ef3e655ec0cb664c744d0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C1_map.nii.gz",
+      "sha256": "c15f67b592b8a97da08b6961e7adef3bc381a3b79fc6379ba924ad2ff0d9445f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C1_top100ml.nii.gz",
+      "sha256": "12b47da93b1e5b0f38eafaf21e40eb62fc32f960a2acb534add84d9bec94910d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C1_top50ml.nii.gz",
+      "sha256": "8a3f21656e07f4ba0f0addfd215c73067c82e0e8af6094b079b1efc2fb56fa51"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C2_map.nii.gz",
+      "sha256": "34ee4cd0f00b3dcc9a1a22652f5d462e59d88a663a78dd1da8e1742162d06fa1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C2_top100ml.nii.gz",
+      "sha256": "6f06ac131134c10343c618ec8200bc3a0c172204c6720706dfda49cd8c7985d9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C2_top50ml.nii.gz",
+      "sha256": "27fcf95ae32d6c60285070d1736db3ae4490611d42c1f98512cb09d8a36b827f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C3_map.nii.gz",
+      "sha256": "d778af0e4db0e4ccb9449ab258ede2bab6be8f378b1149b64b6e46173d4e8cd1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C3_top100ml.nii.gz",
+      "sha256": "2904bded2106767902b7b8032493cf9b19acfd2fdf391a695edf6b01ce3ec4d9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C3_top50ml.nii.gz",
+      "sha256": "e719674d3d8821130cb72ec241e4971be32a26c836adea2d09e1bfa1bdab62d7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C4_map.nii.gz",
+      "sha256": "ad21d897a9204adab038310af3c3ab0c1bb57da8f7dcb083dd6743c830f0bdb5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C4_top100ml.nii.gz",
+      "sha256": "d3d8030039d3bbcb8a37874a0e3f97cd355b8e67900d39c7c7dafd3059161a8b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/C4_top50ml.nii.gz",
+      "sha256": "149b22f5233a4ad6e43255a2a2b4f6f9ab9bc613a3fb9e12bb7cf62773cc4e9f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/E1_map.nii.gz",
+      "sha256": "cc7085f646bb7e03ed3e7d6d313f255693a8de4dedab1552df4a83cb6ee6ee33"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/E1_top100ml.nii.gz",
+      "sha256": "337eb759e4164bde036826a183fe507a73a42e50ab9be617d35f7bbdd736bee8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0038/E1_top50ml.nii.gz",
+      "sha256": "cad58a5e89172f366beef29e609a067a1f0f001db3b7c550030bb1052454bf41"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0T_map.nii.gz",
+      "sha256": "2a3cd8a403cb958a97166439813e89c4e581a32e909457fff1462f9961cf4786"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0T_top100ml.nii.gz",
+      "sha256": "1665335c56463cb61b1264d1c1e6e876a47729a97d1aa1d71c1939f9af065800"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0T_top50ml.nii.gz",
+      "sha256": "430245210cc2ac2a8d9948d8c803000b975e3fee6ad712c8f8b71110be912474"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0_map.nii.gz",
+      "sha256": "87a235d5c6035530d4e87ad12215d50061a9eb3e5e7fd065b6b6b6f70b2d022c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0_top100ml.nii.gz",
+      "sha256": "e5e943af30f94a75c5aa80ab76284b21b27550df672c5f706628eab26afb6c74"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C0_top50ml.nii.gz",
+      "sha256": "f05f833f45f3ec6093ef38501eb6ee8a19f988f2e9a9b25926c44eb23a77f699"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C1_map.nii.gz",
+      "sha256": "622a4250f15ddf8b4c71b65159d8c3b009bd70afb353963ee845d47a8ef22337"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C1_top100ml.nii.gz",
+      "sha256": "e0e64cf517808a508b66bed2e9fe9afdb8a8508fee1e835c0f34cf5fe5b40ebc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C1_top50ml.nii.gz",
+      "sha256": "596497a4b41b639aaf0680b5df3ba5c2fdc1620a5b5abfc5f1c342fb0bd40ef1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C2_map.nii.gz",
+      "sha256": "68b6346225770e1a0ca5413b614aaa0f13a1fa93ef227045994736754517241f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C2_top100ml.nii.gz",
+      "sha256": "42418705a0f6013756a2e2d7372aaa8a41ecfb37e25f9ae99d7661087fbbeb19"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C2_top50ml.nii.gz",
+      "sha256": "1a24ec8e1b7d95a803116328677cf7ede31f40bff2574783980e645fa05b4d9c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C3_map.nii.gz",
+      "sha256": "9a2c98ac9166aa438f62971ee0f148f78b036e7233e91599ab60c6f8dff0e2d4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C3_top100ml.nii.gz",
+      "sha256": "5e1e915d436898a7f0f491a4aaf4e0db9f94d7a6b2f8c5966dcad43e33fff2fc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C3_top50ml.nii.gz",
+      "sha256": "d02ed9fe132dde4c5f47761aaaad9e58aa73a31c954b8017a57602528daf3de5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C4_map.nii.gz",
+      "sha256": "5570a0ef1dbb23d98558c27629ed86c90d7c510b720cbf3103322482adc02155"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C4_top100ml.nii.gz",
+      "sha256": "98cedd6dec5b03bd1e74724fee4c27f378cf1efa129a42e16cdcdf4a6878017a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/C4_top50ml.nii.gz",
+      "sha256": "646304cccaf640449fdd11826b6b492ef5bd932b044ace55d7f9d9ec61269fe3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/E1_map.nii.gz",
+      "sha256": "b1a20463e0420c0504c759bb838a1caf4bbb3e3069f3503d27e3ae8f4310eef7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/E1_top100ml.nii.gz",
+      "sha256": "d328dd0c17a237ddb1cefd2768e11035cb8da45256bd1f364e9170348aee4074"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0039/E1_top50ml.nii.gz",
+      "sha256": "345426e359610aa080f81eb5859bbcc2ec042439e8c742e889633f1998623725"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0T_map.nii.gz",
+      "sha256": "15a6241664c9319419e917abe6c5061f14044600ea551f0f4ee4f331f7d184b1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0T_top100ml.nii.gz",
+      "sha256": "a44483819a229234d6924f411fb21256686435f70bce1c4bf490600f0cd38770"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0T_top50ml.nii.gz",
+      "sha256": "b58e0fa06fdcf38e5c0943faf341c6860d125aa5b6ddc384e12861e5cc2e7118"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0_map.nii.gz",
+      "sha256": "c95aeb22c506e64833dae36e37be074a0d5ef2510acf946217d1a178ba8995a2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0_top100ml.nii.gz",
+      "sha256": "2d5c94036e508da80a1f9520b8c8d7840141142ac308c1608384132d1137509b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C0_top50ml.nii.gz",
+      "sha256": "ae56caae7b0349302be16fa15bc80c74b10502f3c3005a21656fd0516fb95720"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C1_map.nii.gz",
+      "sha256": "8f005e6346c97cb98501825567a41c9d1167b6ab5168bf5bbbe6b40e35b9de55"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C1_top100ml.nii.gz",
+      "sha256": "0db3a6e46af9a3e4f8aae5506a44cb68958a7c2674993745c6a7ea892f15252a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C1_top50ml.nii.gz",
+      "sha256": "f1747f5dbb6ecb5cfcad7f7ab7b194535007399cc20134d07e5a8bd2303e6505"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C2_map.nii.gz",
+      "sha256": "20d02d0a916471f71172d9d4de3e1f83d462539ac3dbeeed68c9250293e62a56"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C2_top100ml.nii.gz",
+      "sha256": "9e9f0ff3610dd3ea65de40130b8acde812f38e425227abc829dbfb8ddf3c6f4e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C2_top50ml.nii.gz",
+      "sha256": "2aa3bbdf8f332623192085bb9fc74808a947c078e30b8a3de285a4bbfd92c734"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C3_map.nii.gz",
+      "sha256": "8f3e1b247982b0502f775c87aaa15cb09295e9f9fece7f14f566f53996349e79"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C3_top100ml.nii.gz",
+      "sha256": "39d31ac5912dd802a63370765d66ef8bcdf852578f2a1e20749b44216d87d131"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C3_top50ml.nii.gz",
+      "sha256": "d9c640ec6311be79b1883b4b8b2ebc508d07338da1233adbc9b557caa61ec1fc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C4_map.nii.gz",
+      "sha256": "761b8a4f9da4f8b1d93e8f2106df069e82f1f07785c83b4d74d6d9fd4bdeae88"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C4_top100ml.nii.gz",
+      "sha256": "2b844a081af27f2ddd9ddb083eccc091cb28e9313f1acc921c052349d7977740"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/C4_top50ml.nii.gz",
+      "sha256": "8a22777ca4dc56fc36cedc17524a8a8bccd0ef0b964093c91d669e79c9d76acc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/E1_map.nii.gz",
+      "sha256": "ea77eb9568a35588c5c5a39e241f1e106412c085dd46aa3e00a08387ca3c4928"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/E1_top100ml.nii.gz",
+      "sha256": "98efb0130290941e360d6e1534d093e634c5cde32aa4af2048ff434eb705b5de"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0067/E1_top50ml.nii.gz",
+      "sha256": "bc95ceef085dec196cb9bb50ee97b82d3acbf94fe28a7888f9c8e48f02fe044e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0T_map.nii.gz",
+      "sha256": "e285bb759d8fe9534036519f12374f1f782301437099951157905c5abbcf677c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0T_top100ml.nii.gz",
+      "sha256": "4ae0ea79e6f1bd73164bddbb7ca88198888691922d805c2cd7288c47e1b534d6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0T_top50ml.nii.gz",
+      "sha256": "aa3c7f44808690f9c03ee62d4995f3094876afe142e137fa874f137a4ede96e0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0_map.nii.gz",
+      "sha256": "690460df929e1ab2b0a2c001ed83f895568265196d58d7b42a959b03be326cae"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0_top100ml.nii.gz",
+      "sha256": "a2c1a6dc98b07cf8e7c8bc7883fcce660e70489c7d611491b1a730e73f03993c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C0_top50ml.nii.gz",
+      "sha256": "bf70b398baa7e0e51441040dd8b1612d5707311f572b597ecb8fee3defcb3175"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C1_map.nii.gz",
+      "sha256": "316f6a7c5c1301e2d11b44f5b556e76bc91c9fedfc75748cad0e2e3c790e9443"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C1_top100ml.nii.gz",
+      "sha256": "485f18020ea62d54c1c43eabcf3964aa3f96bd255b52a79c2f22d9a3bfd1b37f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C1_top50ml.nii.gz",
+      "sha256": "7d12bf856a9fd295bc52291ddb087a63a91727aad12cea8e3e1c34d670d2374c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C2_map.nii.gz",
+      "sha256": "0d48dc7a887e8c57fb778f2c7caba8a061882fd014c6bb9ebb9e550209919d66"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C2_top100ml.nii.gz",
+      "sha256": "b7cb7f495197a31782d02af3ab5124ae8a6c93e9578649df282ee089513d332f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C2_top50ml.nii.gz",
+      "sha256": "549d46168bf1dda63afd3aac8f7f6cb8072cbbdea27a69f5a9527d39da946760"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C3_map.nii.gz",
+      "sha256": "e8d559d51199c889a3bd866a85bee53cebc33b070ff7d640758ff4eca6a1e47a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C3_top100ml.nii.gz",
+      "sha256": "125352cdad4d272036956c75a93feddbc5d3860b54f7b0b95b0c97ba742cd572"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C3_top50ml.nii.gz",
+      "sha256": "eb9108f80cfe189b20472014c56812b9177ae549a518656d72520c1b05e806da"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C4_map.nii.gz",
+      "sha256": "5098d02a03f46877f54e3daa493126aa1b3a7a33be165b2542b18e07aeda1b50"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C4_top100ml.nii.gz",
+      "sha256": "69424f5cd7a3e4caec62462da9082016d5f1e33a4cd065616b403b0c2527ab63"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/C4_top50ml.nii.gz",
+      "sha256": "6ae6ccfb2d86542fec709f38a6f1d71769d5606096fa4d66b044268e0e01c5c6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/E1_map.nii.gz",
+      "sha256": "72c93cc6f3e1982e4c02cd80194d6209bd00e4a25b82cec3e13280f3c2964717"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/E1_top100ml.nii.gz",
+      "sha256": "07bc4745d484ea5102dcaf2605ec228de17d430c95e7c3fa0ad3150ac250af24"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0069/E1_top50ml.nii.gz",
+      "sha256": "f456e1b0bfd9a875d8f78045aaec353a515c93d7d78ec275fc49d9c04758dfb6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0T_map.nii.gz",
+      "sha256": "0c07e9fdce3dfba9c5502b83736ae78d008bf9071a1a8f09d1a6b8858c304914"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0T_top100ml.nii.gz",
+      "sha256": "174232e1cb001cde8fff669b61bfd5d664811dbb8c654812bdcdd85e872fe57b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0T_top50ml.nii.gz",
+      "sha256": "dbf6193a26e387091888470bc7e4902fe1f9d1fca3582ec2e10422cb0e41b374"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0_map.nii.gz",
+      "sha256": "96a084cebacbcfbaeebc0576f8f8890deaacfdf00eed0b2c1129b1c15f393295"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0_top100ml.nii.gz",
+      "sha256": "c0735e4f24c31b6b7374c6a435484cc42bff034232c090c1593d49cb606782a9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C0_top50ml.nii.gz",
+      "sha256": "872ec22b57901c223b86e0b1337b5abb8714466298506288b6a3865befb32ad3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C1_map.nii.gz",
+      "sha256": "b466d277fffc0372346b4af3c61c4242a61fdc1bcc3ac9d851e6c3ded30b545e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C1_top100ml.nii.gz",
+      "sha256": "b68e5b2c087988972a3e9248585bf0218b5352dda73c46c42b96cd87173abe99"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C1_top50ml.nii.gz",
+      "sha256": "48c92ef658797932e67c41dd3aab006b163f2718c2beed41e992e33aff79db5b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C2_map.nii.gz",
+      "sha256": "86a40e6dec8c522909ac1ff4deeecaaadbeb11bd8e45e8f217bf65037612c4fa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C2_top100ml.nii.gz",
+      "sha256": "b67636e547e5d38f37c14db0ffc939bf4487a2b79624f4cf84d9a8e5948b751b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C2_top50ml.nii.gz",
+      "sha256": "88f405747732d006f209880d1880c8bfe9808678b16b11ebeb1e702d92d9ac27"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C3_map.nii.gz",
+      "sha256": "7aa604ccdbe62b6d1fc46ed173382785edae397bfe434ad208c1000ca8dbfaec"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C3_top100ml.nii.gz",
+      "sha256": "f245c8e3147d8698266a6c45640170408defa6e4a1b81b8d9edbcfe94224ade2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C3_top50ml.nii.gz",
+      "sha256": "1f1689395942f007fc4f77636325c032c4b111859341fc1ff526ae62b1890184"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C4_map.nii.gz",
+      "sha256": "c3ccd3902bf8aa6b8f0f8ee1d9b096df94e90cb07f63e01b7818718d17611a5c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C4_top100ml.nii.gz",
+      "sha256": "e44e76832e4dbc27a944d930a079d3b0900f129f3be34ba8b4902bbaed4819aa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/C4_top50ml.nii.gz",
+      "sha256": "2976842173ea1dc165c1228da1a99c78a278d324329b21f564c628922b54fd06"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/E1_map.nii.gz",
+      "sha256": "f53f4e070ce905c4474907774d245b357bb9ca9dab9b69456205c25ff8d2d4d4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/E1_top100ml.nii.gz",
+      "sha256": "31e7484bbfa098a495dcf0d7a3274d94372d038793c03568a8d763808a53eb67"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0072/E1_top50ml.nii.gz",
+      "sha256": "7a43d053e497849543899e6713767f23575cda0a737551a867ef23f50806dde4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0T_map.nii.gz",
+      "sha256": "bb1795607d11bf285ab10b9468e71b45591fd735c0f7febf7c29dd3940d98f57"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0T_top100ml.nii.gz",
+      "sha256": "4b8adda522d0a1f9cade6aac736f62193056c6d5c58e40576cda906b41102349"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0T_top50ml.nii.gz",
+      "sha256": "b64422aa3a367934efb63569d7517b994480b97cf73277b5ee3d32abfc63c772"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0_map.nii.gz",
+      "sha256": "93ce6080e11e02b30cc058361f89452e1b2ec958f6f681dc326acddd0de263ef"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0_top100ml.nii.gz",
+      "sha256": "40913ebbe9eca637c3d5661f59534315083d4a27cb47d6b04102d2256ec064d7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C0_top50ml.nii.gz",
+      "sha256": "c3dd5048db5f817e368f7f0b9ee81fba5fe868ede866b428e4b3d3986e46e176"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C1_map.nii.gz",
+      "sha256": "ff5097de6c6a33334d39b4db49896734112b5ed3375f85d1fac83069f309d6d7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C1_top100ml.nii.gz",
+      "sha256": "05f3f933b650be4f1abcec6844e19b83adffedcdc67423f8f3630f75e067aab7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C1_top50ml.nii.gz",
+      "sha256": "f7e0ba5170ecd68777db12a8ede206ebbea582eb28537bbf8cf380d77dd77f18"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C2_map.nii.gz",
+      "sha256": "d1a6dfc7ff3332bfe2e88ab414086f940731a7ab504d623ab045942c062c4223"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C2_top100ml.nii.gz",
+      "sha256": "52af44db9f8b92694e1d79c43583f58833f7f8e8d76c147da9659d14ede239b8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C2_top50ml.nii.gz",
+      "sha256": "ae9fd9f6ccfee818929446de204bd52fa291c8f7363bee5a20f73116589df566"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C3_map.nii.gz",
+      "sha256": "ae97f8f5507c0db0d430ecfd8562c2878bc7a41994dcbdf2cfa7ae1fb4bf1a6d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C3_top100ml.nii.gz",
+      "sha256": "3facb4dfa087d9c1c8db32521dc9eb6271ec954d7c419eee39a9de68b6cd4666"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C3_top50ml.nii.gz",
+      "sha256": "7ef365f2fa4ef7c8c07b9192bf2b45e1fac0bb61e7cf4eb61e93f7fb463653f8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C4_map.nii.gz",
+      "sha256": "344207c2fa50ef7da6532d1690ec23d8c953d57b7b1e15844984c6adb205c86d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C4_top100ml.nii.gz",
+      "sha256": "cb4daef6dd0945dff9287f7d00db378f53f410ea54b6edc2fccaf75fa983f634"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/C4_top50ml.nii.gz",
+      "sha256": "b38df2160df9e239ba97fb194ad0cefb582db11576c4eec26976794ae2746772"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/E1_map.nii.gz",
+      "sha256": "74e73fea06bdf35463acdea12934d00b19015e7d55ce474b062f9522912f635e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/E1_top100ml.nii.gz",
+      "sha256": "3a39334286d6ddd08b313d0eebfc86429f3bd47d22980a6ad64af02b7d106dfa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0081/E1_top50ml.nii.gz",
+      "sha256": "87c68f285c0fff92ba1a199714e3a95b3a7b88f20eeda200a1edca775e6e48f4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0T_map.nii.gz",
+      "sha256": "e1bc1368a2dba8ac90244061729801731d8f0b56ed85ced9b09e0ba196713fc2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0T_top100ml.nii.gz",
+      "sha256": "92d24447cbf41672bd2315967e4d4f5afd9ab3a9075cda3c20850e0a1fbafa2e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0T_top50ml.nii.gz",
+      "sha256": "05d5010ceac3f300f50a5ee405e70e417f777351543cc22d0baed6a7eebaaf48"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0_map.nii.gz",
+      "sha256": "3756c7260d027277b9fe360793e5a9ec5e91462a050340d6077fc1bf986e78d7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0_top100ml.nii.gz",
+      "sha256": "bf6f36163bfdced343c95e4e623de3361a7b057a992e483dc5adf13e91cb2e97"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C0_top50ml.nii.gz",
+      "sha256": "df1df0d51f0d1568dea1bfe0f5bc8d1b55da6d3b4d20714f2736cc60ccb644d5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C1_map.nii.gz",
+      "sha256": "b9744b815daf7a34d46bd5996cfe777de2f61a9f68d948a0bd3de63766b76660"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C1_top100ml.nii.gz",
+      "sha256": "f8ccb4d03473175d7fb469c2f4aaeabff1e919638e9e4c04fd4463ebbd973ff5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C1_top50ml.nii.gz",
+      "sha256": "5271d027d6c91f36a5d7049963b46efc4eaf90a350f9ae7b77a481cdaaeebfa0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C2_map.nii.gz",
+      "sha256": "f29ea48fa1e90ed505d35a55096b10d193f99af1ef63440e013378c438a8f416"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C2_top100ml.nii.gz",
+      "sha256": "4d129c4c4c45f8fea31d5f131639494d4e7a98da1757e13d3e1b468744aab099"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C2_top50ml.nii.gz",
+      "sha256": "08dd3e1f6adcc9eebd6b92660eac6c48f18a650c23bae8a727e9023662cac1f0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C3_map.nii.gz",
+      "sha256": "2c0abc2b4e05bf483bc0f5e87432ac3a1f3b4da5bb38150af83fe88914f12e2e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C3_top100ml.nii.gz",
+      "sha256": "3d28ecf6b658a299c1dc7cef0cfe2b2006ad006f3280229df050c6b87e096ed8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C3_top50ml.nii.gz",
+      "sha256": "a49c1540d6db35240eb3fe3082dc9985b83db174e38bec3640532baa5221c33f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C4_map.nii.gz",
+      "sha256": "33abc76df0745a9796152b2b391a885fd1dcb5230063f38f36f10600b1152e6e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C4_top100ml.nii.gz",
+      "sha256": "415d83606653b2e332fd80b01528376cd8944d05ee2c7695f14947d63e4c27ef"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/C4_top50ml.nii.gz",
+      "sha256": "5626064586858ea648e190243413aa9f4f54b40b6d0dd3d433547f8ba20092fb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/E1_map.nii.gz",
+      "sha256": "bd4f410f73eb40e9dcf52c73f909d5ea695532068ccf087c74d4de7eff2f2ee1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/E1_top100ml.nii.gz",
+      "sha256": "40b380dc3336551bcaae7a68d40c5a234c4027e3f021428dac765048163b7b53"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0083/E1_top50ml.nii.gz",
+      "sha256": "06b3f1b58032ac1b9ec007cb7a56d40f805d4ef527933c34b5e98777643832a7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0T_map.nii.gz",
+      "sha256": "b7cc984817ccedf7e2dd967e05bbfc595b7f826dffd7d7a00461a4a9a2aaa80e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0T_top100ml.nii.gz",
+      "sha256": "aaa74323f5789af0a8e96badf2277b4c5b567ef5066ca4951a84cbe4c78bf86d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0T_top50ml.nii.gz",
+      "sha256": "e4b4b29d3786b0f6ce6faef0b374fcff19b3f2bd70f55377942c3f57cc486606"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0_map.nii.gz",
+      "sha256": "5673109c7f7275cca0bc7b5dac687348445e9c91d34058221b0a5e48b4849912"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0_top100ml.nii.gz",
+      "sha256": "4088b92d090851f7995db685a79c8af757af0306606a279b85d4b1b97278751a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C0_top50ml.nii.gz",
+      "sha256": "31f679e3ffc09e0cd41fd7ac75d36a742d69a3c7d47fcf344cc5c94b27b4e021"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C1_map.nii.gz",
+      "sha256": "5bf6becec5f9cf688a2e36232a5ca6d37707d0d58c1d55adf4eb019a2b60050a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C1_top100ml.nii.gz",
+      "sha256": "83f4a35e3c227273acd762d4764c15b0ada2d067217875608dca7b8d8b9aec3f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C1_top50ml.nii.gz",
+      "sha256": "08dd1d16186ae79437965a07f4125caa11117125fabcc632fc74c4e638f8a5fa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C2_map.nii.gz",
+      "sha256": "58b9b74ab317aa3f650a964d9bf128e06f483f640bdf7db2a3ceefba60b995d4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C2_top100ml.nii.gz",
+      "sha256": "8de50b308ee26da0d9b350fc63e39707ec3ea3e14735136253874e52f9d42992"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C2_top50ml.nii.gz",
+      "sha256": "ac036e5842623f73218705c72df430152f43009c52503c80ab86f9e486c908d4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C3_map.nii.gz",
+      "sha256": "3c92074b1754ff53076fac418afb83cddef7d0cdb68abfa2e27c3b58ef9d9338"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C3_top100ml.nii.gz",
+      "sha256": "68f9246899fab70ff45b61252ab849698673a79c67c0ead9212b44a9fa90a8b7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C3_top50ml.nii.gz",
+      "sha256": "bf7aa3a69389d051131f7a1199b6ec8d53a1747e4fcf938427ea172037c3085b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C4_map.nii.gz",
+      "sha256": "46fdcaca45a0fddd6673e2137507d5a21de055e3381cb233be0147ddafd4402e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C4_top100ml.nii.gz",
+      "sha256": "ef31b3c9cbc0517fea02d8906071fcd12c2af3cd7639ed0e476ea3088178f170"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/C4_top50ml.nii.gz",
+      "sha256": "bf230b2c8045615c912dbe7b78b5ad0fc7389c0cbdbbde8870b953f77cb68fcb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/E1_map.nii.gz",
+      "sha256": "58b0e80c8ce6ee6a236ed724c51399ce1235991c4de189e24bcfcd1af4ccd5b0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/E1_top100ml.nii.gz",
+      "sha256": "71c321de97b40d89dc796b642d5d3bf370152d46f09efec802b77dd286e76585"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0084/E1_top50ml.nii.gz",
+      "sha256": "a1b3a63ca5b263069448ba4b48b99af8e8a91cc542e0b0294eeafac3c357268e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0T_map.nii.gz",
+      "sha256": "852cb36ca886e99232908d8f27ae6fa0142e6d77f340c64217f1b307619a5eb0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0T_top100ml.nii.gz",
+      "sha256": "61cea2396bc6de1eb53abe21ee0750627b0f5e2efa0a0991f8f71bf55992982d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0T_top50ml.nii.gz",
+      "sha256": "f22a68e15ba099e46f2e3d99bd98d04d90dcb78597378a65b3ec264b2b83f470"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0_map.nii.gz",
+      "sha256": "c374d41fc31b02f58f446770a973d95e01b64c0b02d9513e022ec8f4f88ef571"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0_top100ml.nii.gz",
+      "sha256": "210e25e135a932a9fb3668bfad0bb004046f1da9db47c50aa5e8891ac7afd8dc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C0_top50ml.nii.gz",
+      "sha256": "edf575991c01834a71131430a3aa2a51004b6b3921dceeeba2dfee497d2d7298"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C1_map.nii.gz",
+      "sha256": "310d658892845ef6aa388cbf4a182f6af9d3ec88b82636792ecdc432b87daeb9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C1_top100ml.nii.gz",
+      "sha256": "b1281bb5c4661b0dc22e08d894f60481d7ed7fe50d070315ab062e1eeaa3e097"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C1_top50ml.nii.gz",
+      "sha256": "19c1ee98af0cb0e4cab5d066eed7983aa6145254554374679daada73d50cdfdd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C2_map.nii.gz",
+      "sha256": "348f07472ccf61ec78fca89bb8b608d4fa2233505f58e9ea07a374999adea3fe"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C2_top100ml.nii.gz",
+      "sha256": "a00f571e2b7d90b435f3b4fdd5f351b82081dd87c9c929e7d86dfdbd99f1e752"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C2_top50ml.nii.gz",
+      "sha256": "8d2f3a4d5442755e02f4c4257f607316fe509c8f96db24516436a424e84d82b6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C3_map.nii.gz",
+      "sha256": "cf7ac1f4bdc19fd79280fef156160821229c219aa1dfe65184c3b132d37465c4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C3_top100ml.nii.gz",
+      "sha256": "39764e5da495b9d68bfb1ad7c8576b691862352d6d56f8f195d580b96bde0775"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C3_top50ml.nii.gz",
+      "sha256": "27231592168ba5928e34c80f4fbd8df645185673115caa62a8fa5684f7192aee"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C4_map.nii.gz",
+      "sha256": "27f84d14358b0f689f854dc76ece607569b725d726a9a770a7b9f1c8667f3765"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C4_top100ml.nii.gz",
+      "sha256": "4ff88d05ee8006f30a2b9a76cd870b3b9706f0bb9ca5a3c85c09ae4db432eb5f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/C4_top50ml.nii.gz",
+      "sha256": "1fb325f35b54fa06f0b290cf468f2fb00ee82ce5964799b38e779eaa55cfaa0c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/E1_map.nii.gz",
+      "sha256": "bd0dd22c6bf586b0d74e52a022cc20983a1d46d202f226eafce6c9284b22751b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/E1_top100ml.nii.gz",
+      "sha256": "798f3d2a2f0fe83425a2bc4741ca439240b3a822ef9a21a701f51bc8aaa73b32"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0085/E1_top50ml.nii.gz",
+      "sha256": "526928856812c387b2b851f2b5c0781bb43f89c4579f59db02bc4bc90d4c4fec"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0T_map.nii.gz",
+      "sha256": "fd8ae079e6ea5be9bbffa4cfd8df76fbdd1a4a07f63a27b32d32be1c91b4ad54"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0T_top100ml.nii.gz",
+      "sha256": "960afd48fa2871d35817031108e302590e57b8b3ac9689ea7c3f2d300e5645bd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0T_top50ml.nii.gz",
+      "sha256": "e599603e105527bd98324451ecd883a4152087c0368fd67e43f6524ecce14b1a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0_map.nii.gz",
+      "sha256": "0d3d9177b2ec343d35f5d89693fcccd7d3f9e140fd16aed70a57143e784f62f7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0_top100ml.nii.gz",
+      "sha256": "b3a1e184139e83dc9f11a30f957ff6995655b223a4cc8bd0e468111ea9260523"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C0_top50ml.nii.gz",
+      "sha256": "df414601cc9d9d07da9a2ea1f8da4d27f8bdb248ec256618fe9558e79a0ff2c6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C1_map.nii.gz",
+      "sha256": "3615918292c9a580366476b4bc6c635842f7e61e9d2214c8a966267dcf950c4e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C1_top100ml.nii.gz",
+      "sha256": "22b57e5db894d1b62df03e9ee0477a009894976606d7b1206c1acf606dba4313"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C1_top50ml.nii.gz",
+      "sha256": "2bf9fe255fd74f526d259fce1fcdf76b164415e818607e05bf1b6c9ef1120310"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C2_map.nii.gz",
+      "sha256": "8db697c116b8711a78e1e587b28b92ff4d8465f88afee4e38b69f1991c5f60a6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C2_top100ml.nii.gz",
+      "sha256": "c2c3ff4d1b4b15b8a422666688a2c211d894c950f8572597467caa8b2b9b02f1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C2_top50ml.nii.gz",
+      "sha256": "6d7c2e693e841d99979c22e6c2d435cd6b076fb182816d90dfb6c8f7542d8c73"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C3_map.nii.gz",
+      "sha256": "18d46faac45b2411c44c1bc9bc694658d9b218b91e67ed989653d0b0a9e8ab02"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C3_top100ml.nii.gz",
+      "sha256": "db01086fc4de26fa7633dfbf34ecb83530591b1b2d8cfd2312574d4c9286365a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C3_top50ml.nii.gz",
+      "sha256": "b4fe65532eb8e07af98232ae5767ab8eb351385d5d54428ba70181ba2933025c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C4_map.nii.gz",
+      "sha256": "401b27e1134e182cd82e6c63827ea7f4d5d54330fa2a1dfe55a2d22da260379b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C4_top100ml.nii.gz",
+      "sha256": "b6d94d0d1bde01e7dabbe378e041afe5fa0be8c27d263bf838d9dfcecc914d69"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/C4_top50ml.nii.gz",
+      "sha256": "aba85889540c5db3d4bfbdbbfac841a75e1f402859a6d9318227cafd56ba9abb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/E1_map.nii.gz",
+      "sha256": "95b5bdc0aedd9d2edc0d9c7bf67c88fdb6a6db56730c1e98db8edf70ab0483c4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/E1_top100ml.nii.gz",
+      "sha256": "1b2811d429d0cda0fc04631fe980daf30cf4241e13e70e8fd7932847e443d43c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0089/E1_top50ml.nii.gz",
+      "sha256": "3a3ea4d8a17bd19e404c2b61848538976c1f2b6716de4ef3a4823aee6aadd250"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0T_map.nii.gz",
+      "sha256": "bcd9d277665ec23eae72cb466dac095adbfb86dbd7c0e004b658cdabf7249c64"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0T_top100ml.nii.gz",
+      "sha256": "6b3382db79b6e23492fc8d914cce1819056d7c824c4d8cafcb6643826215b96c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0T_top50ml.nii.gz",
+      "sha256": "97c0180b1662f0578d5bdec1173cde3824dd6efa478a43223fea28dd60f03e63"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0_map.nii.gz",
+      "sha256": "51e75def5f3f2df8fb5728c5ae09c987c8abc10eebbc9b83487ae8a787d330b4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0_top100ml.nii.gz",
+      "sha256": "56474384869ba31740a1c8af2c8b1d938c527f49024dfdeb0b470b14351ab91b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C0_top50ml.nii.gz",
+      "sha256": "6d4a41fed731e7c1a74a397b187789f492b5f88b6fea6e91400f7f6939b1e102"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C1_map.nii.gz",
+      "sha256": "3c121b633dbd4898a357cbaa17fa27478789536626fe1919085363ede9adffd6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C1_top100ml.nii.gz",
+      "sha256": "8deff69e597a193727d1217a84b10bfcf0a6a944e7469f8371f290c06b89d4c7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C1_top50ml.nii.gz",
+      "sha256": "14b9d80f488573c7c4ca36650f0ca2287d9ec0fe6b1238929268f19b2131aeea"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C2_map.nii.gz",
+      "sha256": "536860bc68846f012fe27d9f24dd32ad15845cce2a2350f9527babf085cf15c3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C2_top100ml.nii.gz",
+      "sha256": "94ca4e9215175cdea4b5763e080e03c02c828e19a8eeec093deea420563c3798"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C2_top50ml.nii.gz",
+      "sha256": "7ec6864758462b0a4bf5d92cd468cf61f8a63579a068bcb365702b4834cce2d3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C3_map.nii.gz",
+      "sha256": "07f029b2b81d255eadd4310a8f5180a17fa3da396be0122bf779928a21a32643"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C3_top100ml.nii.gz",
+      "sha256": "f0a4aac523d57bfabb392dff9a4fa8cf7e95fe6e203390f0fda61c76dfc6fedc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C3_top50ml.nii.gz",
+      "sha256": "137c4c2edcd74e0b19784efc8f1965586a7a2355ef60418c432d8c81419253b7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C4_map.nii.gz",
+      "sha256": "ac3d8c314ba0dfe7661288244ac43d2f1518c106ad8b98756c2c5ef6617eb499"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C4_top100ml.nii.gz",
+      "sha256": "2c6bb77412476717d658de2561ac5320b0855932669a6e8d7cc56232833b6f2b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/C4_top50ml.nii.gz",
+      "sha256": "f588903d565146231257712b2e7b786e8e74547eb18356a0d0ed9bc169ea6b56"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/E1_map.nii.gz",
+      "sha256": "4265513cc4df8eeba401bddc9952a79333a110ce4086dab3746fbef0ab483ab6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/E1_top100ml.nii.gz",
+      "sha256": "d9ec9ff8da7adadc266bfc2826e4a8ddeac8ccf0f2539ae0147e8e23236be4d6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0090/E1_top50ml.nii.gz",
+      "sha256": "563c9b66f50a566772e6a7c4ddac950e30506c5ceace89c827f229f947deb0ba"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0T_map.nii.gz",
+      "sha256": "8999e0d203f758a448fa807c8bcf00d6d09ecc4088041e83f9aa24f0833868f7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0T_top100ml.nii.gz",
+      "sha256": "8c51f4a07fc1592678c9039e6e70680251f2ea7cf39a32757eb5285eb76efbef"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0T_top50ml.nii.gz",
+      "sha256": "3f30c7ba35e3294fc5f98d3ba8448ead6dc7d8604c9c3352f74014c6ecf9712b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0_map.nii.gz",
+      "sha256": "0acbc41a66cd3c3d90ed69b57e57a3b938e18edbbd707a8e8f3af6e90edbddf2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0_top100ml.nii.gz",
+      "sha256": "dc99111c03f128fae9f3edfe58ef6c739c6ecd7517bcb2a49781876daf5b97d2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C0_top50ml.nii.gz",
+      "sha256": "770e8d94e66eacaa2b00c82e1607016b181606575d79818640e76bd84fbe0655"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C1_map.nii.gz",
+      "sha256": "ffc42d20d0512692d8c133ec1152a75edcd9ed21464814655f67eab3410f5ff8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C1_top100ml.nii.gz",
+      "sha256": "0074e0545541a385b66677aeda96082bb2dfe445aa3b60999a350b55504c81a7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C1_top50ml.nii.gz",
+      "sha256": "7d69a74dbf970c937f0801c834b6081f922cfdff51eddd5d39ed55943bd545ec"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C2_map.nii.gz",
+      "sha256": "bca69a186c0193557ea6dd4b3109d91abcf44e5e3d60dba00d90dc8418b962cb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C2_top100ml.nii.gz",
+      "sha256": "a5f6665a261303ada9d88e5f4223ade29da047f807d0ca78bbbf913046f59cd6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C2_top50ml.nii.gz",
+      "sha256": "ad39d70f117f82af61daa577a539c8f73e3644b13e703c09ad35e7b092d40aa3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C3_map.nii.gz",
+      "sha256": "65255d6fff892b9b1ad3d5653e631b99d2b9b7ed00fbb36c32ecb9806a30b904"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C3_top100ml.nii.gz",
+      "sha256": "a3bcca6874ca1ca158b0447c5a03224ff981647ea24ac30cd4b0852d62f82202"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C3_top50ml.nii.gz",
+      "sha256": "086ef3cb26d241dce97685c9c370720c99897b3c46e2ad5d77a39f193177cb23"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C4_map.nii.gz",
+      "sha256": "5488f91bf3850f8579bfb4131a78d745edb56bdc878c153266c78b0b9ede0450"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C4_top100ml.nii.gz",
+      "sha256": "65b5ca2474e7a18f0442d5029cf605a18059fc322f5298963f71e3f81c8548a7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/C4_top50ml.nii.gz",
+      "sha256": "7c0e360efef471adc0872241015a2b7e5cc97c3846b7258e98c10b716125b8af"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/E1_map.nii.gz",
+      "sha256": "6317465097e771a0134ce0c4e1343c099a6b5c2c77239a1c31045573f1d8e56d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/E1_top100ml.nii.gz",
+      "sha256": "fad27569bb21550f7860d9e10e5b2cf689c59a70e5976576e45a7145e23b4c84"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0093/E1_top50ml.nii.gz",
+      "sha256": "6b34c05be512caeaf3e2b10ca7c84021a59bd17d017d972f1b112e680350769d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0T_map.nii.gz",
+      "sha256": "e9c062b3279d966a66798a1570c14fc2c99f772f92694cbecdb2d9d2d4bd9825"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0T_top100ml.nii.gz",
+      "sha256": "4cd9e62dc771d458dce2298441c9f0678ea076cdd2a304e958d3329f3c8420fb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0T_top50ml.nii.gz",
+      "sha256": "57a471c04bf6d2c8c3be2882d4c4beec80a3bc02556ebe5d7afc08b5cf5cdc49"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0_map.nii.gz",
+      "sha256": "04e4f54399218cdf2ceb1ab64503a249cc2872353382fa875b145e98c0741e6c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0_top100ml.nii.gz",
+      "sha256": "3db29fd881c60b5914f38a569700a5f75b936d6ebbe98f3143829f743856486b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C0_top50ml.nii.gz",
+      "sha256": "a1d668139a1ab2e12fa2a2dcaea07ff1eec2f4b7d760461adc4a9efa93fa0902"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C1_map.nii.gz",
+      "sha256": "a8161ea76e9c866d97b09052df807e4abbecf0801e430010416b8913bbd93264"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C1_top100ml.nii.gz",
+      "sha256": "6cc90341182c3cadc0a4058d1318c7fed8cf9a7b30557c44cf3da6eb61bfb0d5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C1_top50ml.nii.gz",
+      "sha256": "c53af7512386aa530db3e3450e072754f1f1b29f26f3f9a5c8b4418fddce0424"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C2_map.nii.gz",
+      "sha256": "c408b3efe586a858048150c279013b4b25284e12d28e583ccb117758a365b7ea"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C2_top100ml.nii.gz",
+      "sha256": "bd7344acab2c882acc4623ac737072da33b3e4ada73f408505ffd337d0d30f8d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C2_top50ml.nii.gz",
+      "sha256": "dac062ece9411581893ed530b9858393c8e2057bb21bdcee2ace735ae074401a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C3_map.nii.gz",
+      "sha256": "8ac4c146d0e06fb260da0cd2e203990ecb8fb663c0b9543237c4eac37f0d54be"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C3_top100ml.nii.gz",
+      "sha256": "55e2c8dc9908b3767c4a623d01d65a38ac7e30aa3265035fff0bcd10ac76abc3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C3_top50ml.nii.gz",
+      "sha256": "e3b409d797f4c53500fa7ccf12c514528d4de6425d184db2c0d553ecbcc3ea75"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C4_map.nii.gz",
+      "sha256": "30ab0048cc33e62f22c5e5bb0ef86a42e3696d56519d0b35548ed0271e811cfb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C4_top100ml.nii.gz",
+      "sha256": "98985412d97a0fc77fd1404b04efbf5a57c1f86f6ccb34bd13862e3d16de180a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/C4_top50ml.nii.gz",
+      "sha256": "96369b173fbd07ff57f99ad8c16066897a5b7479afea09a3a4c03ef3b541add3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/E1_map.nii.gz",
+      "sha256": "43724db1447bb8eea217d0fefa4a7527b1675131dea8977ec7a8075d0f5d247b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/E1_top100ml.nii.gz",
+      "sha256": "9511139aa2a9d89cda279d4074998c3ded65f5d7de1bcb4d684c926222dbfeae"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0095/E1_top50ml.nii.gz",
+      "sha256": "4968f3ead1fa575fe316e58a7d3348720a0a0efb13d8d0e3a7c833cfb37fa883"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0T_map.nii.gz",
+      "sha256": "9c62419ee1aaf44b5c4f838ec1702b9d79fbfa3d1edfc2d362a484de2b46142e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0T_top100ml.nii.gz",
+      "sha256": "abdacc44912b9b23510bdd773d1bfb3d1ab6a7b2db25b52e30641106e02f8c87"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0T_top50ml.nii.gz",
+      "sha256": "5cff8801a3f4f7ff9846ff13374717e6930eb78078af89f92c724dd0a28031a9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0_map.nii.gz",
+      "sha256": "bc88028070911751a110fd34712bfc8d8046ebe2a548b4690759aba6caa7ff1f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0_top100ml.nii.gz",
+      "sha256": "18a75954b5bfe9a2095082e49f42f9da10cc36663c214ff6142fd1a33aba67e3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C0_top50ml.nii.gz",
+      "sha256": "985988897902e24bd65d40fb6e3088eea798c7a51a35eabf01096cd1f301af89"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C1_map.nii.gz",
+      "sha256": "5addc0c6caae9bd3a2345ff37678d43c97ffa55e90924addccbc6f045e5b8724"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C1_top100ml.nii.gz",
+      "sha256": "2a7000d2554359d0f058a7f05a24d54e0e58120272a70c2680f350aa5497d3de"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C1_top50ml.nii.gz",
+      "sha256": "3f0bbfcb8c4aa78b79ee622a08cc4353437d41a4dd55d7a6b6171922839cfcb8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C2_map.nii.gz",
+      "sha256": "43ab921b5d12d3c9d9e05b4d80389363b82c9e489c43166c18012644d64de2ff"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C2_top100ml.nii.gz",
+      "sha256": "9a7e89e4cbef02551de86846d6ef8dd32802cef75cf6f7d577877de143bb8ecc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C2_top50ml.nii.gz",
+      "sha256": "d00175ffac1b6fe648aad2704d5188ff51fafd1116a57c7acfc98fe7c09768a2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C3_map.nii.gz",
+      "sha256": "a0a19b5f527ac7a20330ea09c8614213c59016cdbb05eee7c29d01df149455f5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C3_top100ml.nii.gz",
+      "sha256": "8bf7288f2068235af8f89583ad649d1c4a2e62038a73cfaefe89ab417a686c8a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C3_top50ml.nii.gz",
+      "sha256": "22fb2294cce602ae40f1895725f984eb6915cee5bde6a3f59722884659a58493"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C4_map.nii.gz",
+      "sha256": "5a37c18e6cb12bad564d22c252e9f66ba8f21ae8a6da4679b5cc4ca8ea70e54b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C4_top100ml.nii.gz",
+      "sha256": "d19db77013dc585fa3c323ca233845e3c9de550d1b9ac41d1d51122db47174ba"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/C4_top50ml.nii.gz",
+      "sha256": "c8674134b0246fda319a69be6c9d05ebd57e00cbe8359064b5fd983bd735d9cc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/E1_map.nii.gz",
+      "sha256": "5d8bb95dc7f9c82c7be805ba7c4721b8a4d772a1c3d9ed44559cb40ada878366"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/E1_top100ml.nii.gz",
+      "sha256": "cfc62881cabb3668db253219cea36c25320ab1a22d48afdea0e7fe815394961d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0103/E1_top50ml.nii.gz",
+      "sha256": "0985aa8cec1557ba4f0b14be9e3a62c8935ae4dcc8370ff601b2bd89a8d601fe"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0T_map.nii.gz",
+      "sha256": "6bebcd7e5e8726013884f0e8e7ac6c6247feb0337fe0adff4125786b67fae84f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0T_top100ml.nii.gz",
+      "sha256": "840c445bfbfe4334c1e84e160fce8330079e03aab3fb8557ee16515dd5e0ea0a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0T_top50ml.nii.gz",
+      "sha256": "309174dc7b2c28710da1fbfabbe580b542730b67c8a30abd4b447ecc7abcbc9c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0_map.nii.gz",
+      "sha256": "7c67e133ea60e22c0f662b960204b461f1969970c7a71cc7b61a3562ae36657a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0_top100ml.nii.gz",
+      "sha256": "02c33d3359ffac81f1069206b860d6ae22e85f4e9be8d6b388a707e898753aac"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C0_top50ml.nii.gz",
+      "sha256": "a0ab2df24a1b587b2cfa42e8b769326eec4dce8931e498aa252c6e686dcae70c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C1_map.nii.gz",
+      "sha256": "bf9229a328afe59b7208ddd5909ab48a07505f5a0a2797d961f3bc00b837b919"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C1_top100ml.nii.gz",
+      "sha256": "c50fb7c1f7173200a3c2710ff7972283d2e1c08d875fb8217f4400b120f1764f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C1_top50ml.nii.gz",
+      "sha256": "f2d0ddd2f4a819b1fd86913882cb6e79af993c42a4cb80038dcb0f3e2422717c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C2_map.nii.gz",
+      "sha256": "4d0421e52216613366721c52b3e23d2e39ea048bba9cb5f672ede506f7114286"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C2_top100ml.nii.gz",
+      "sha256": "349da8784780a7ef5466319b5e023bf33a3e892306f2d17e16de4b45afcef581"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C2_top50ml.nii.gz",
+      "sha256": "df517919754809bee79da626a4ed8a95b714c1cb9d44e4d995e1faf08b222911"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C3_map.nii.gz",
+      "sha256": "85a88a0ad2470c05a1cf739c8c09b47d903c1ce6102826c10ad4942982fb4aad"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C3_top100ml.nii.gz",
+      "sha256": "11b0f03c6032bf4dd31e79c5f31662d6c5c3ba6020fd7d47e201cff47c8bbabd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C3_top50ml.nii.gz",
+      "sha256": "cd952ba46080fac687b06d8bf54a09a4ddd846dad8a502a29c6ea3d2c66187d1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C4_map.nii.gz",
+      "sha256": "e15410ce0cbf145ba856a38d5ce126d0067431a05fa569427d3f92690314872b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C4_top100ml.nii.gz",
+      "sha256": "dcc16fda343bc02ae2f0e94ea9ae5184b74dead8cf191e2f420ee948b84ce4a6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/C4_top50ml.nii.gz",
+      "sha256": "612d5051de59d2cdcb53b989e5a9a373f4f6a89b6c31b2be90a1e5c219026a62"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/E1_map.nii.gz",
+      "sha256": "a96c1c856bfb492016604d0aa11a960a53e231f6d2ef146536161be201494089"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/E1_top100ml.nii.gz",
+      "sha256": "22442cb72eea9512c4ce365baeca8be524fd22037ac33c0aa9e8f2210b9392fa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0110/E1_top50ml.nii.gz",
+      "sha256": "0fa8fff2885f4d7e3ee836da394cabdcf4542e00b7b6e1b607e6eaa61139dd49"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0T_map.nii.gz",
+      "sha256": "e4ffedb74eb09d872ff4302af34390e38035210a8fc1cad309c2be73b598847f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0T_top100ml.nii.gz",
+      "sha256": "5d9612b63dda0da3d9296e4c22268916fb90e5cdcafba8564a16715d258a195a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0T_top50ml.nii.gz",
+      "sha256": "5a855040cf17c81aafdff1c9bd25fbdcaed50c89ecafacd830c367c655a819c1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0_map.nii.gz",
+      "sha256": "55fec773d97721dcf529d13162f07305e9a3af01ffc52bef455a732f87069049"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0_top100ml.nii.gz",
+      "sha256": "662c1ac248a3544e3234ecb2f0641bcffe336b43c196f78f5817b1bc22526f1b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C0_top50ml.nii.gz",
+      "sha256": "ee21951020559f841505e16cb0382f1beaf533c871319671bf63c941d0a8adff"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C1_map.nii.gz",
+      "sha256": "e6afa3e8ae257ea05a341d93b69e1ad1622a4ecd14cf2d6804f78efa5d6c7afa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C1_top100ml.nii.gz",
+      "sha256": "facfe2aac1341d4a9ddba4dc820af11d8786f94f129db04ceec479056354ab0c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C1_top50ml.nii.gz",
+      "sha256": "461c31ec435fef489f0fd3a56677250bf3ef858c21877305903844c1b12b2300"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C2_map.nii.gz",
+      "sha256": "df5d72ed9e817c7fe380cd5f22c458e3e53e142bf922e5b6bf02f277d0b707ed"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C2_top100ml.nii.gz",
+      "sha256": "a8f671f085007a5def56cb362420a1162bc7b0d58cf01ec3cbc867241bead5a8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C2_top50ml.nii.gz",
+      "sha256": "7641c575b586ab4bc5002d1375dbc293e385d09beec795e3b5396a10d432adb0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C3_map.nii.gz",
+      "sha256": "c0baf34e3d001e0281515fb940b00f4195ce790978fb595f285e89f26d56a4d0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C3_top100ml.nii.gz",
+      "sha256": "47a135ad5251e7a1b89762e539ee0f40c3b666f5db8b1de55a270769fe2c3ca6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C3_top50ml.nii.gz",
+      "sha256": "f7185a483b528dfa10ea439e632144bcf62e3c312b8a99a8651a4cea44980a4a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C4_map.nii.gz",
+      "sha256": "29b3e275d76e2fa36f83ccc3d6b26a966867c27053a62fdb315a7defae689537"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C4_top100ml.nii.gz",
+      "sha256": "b1ceaad21bcfd8ae77a436b3d9bb0d50a7cddfe3ce055622d66fd5a42e940bea"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/C4_top50ml.nii.gz",
+      "sha256": "f0475d2960f782a8c62eddb5c13b80a226a0e64c8b8e900a92b355fc830f444a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/E1_map.nii.gz",
+      "sha256": "64750ad102c26a3bbd58b1463f7122b7d118ffda2e1a67eda05ccbe62a192399"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/E1_top100ml.nii.gz",
+      "sha256": "c1db8b3a9a480b51ec59fcaecc86deec2dafa1ecc767f6b38dd469245d3b2704"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0118/E1_top50ml.nii.gz",
+      "sha256": "3e527c320b6682550ef4938b8fd7f50a24752ee58402d3f92e2983dc8ec2b6d0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0T_map.nii.gz",
+      "sha256": "878e6fb50fc34dbe33e65dc1c92af32fa32ca8dd0eb5b47ce14aaeefa973c291"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0T_top100ml.nii.gz",
+      "sha256": "4b06dfd56deadf93618d172b4908d31dce4b11a4198a720a7ffc3bda71fe80bd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0T_top50ml.nii.gz",
+      "sha256": "9aa881865dc813a0dce21079fece8a1d475fde5531dde8c363d58339bc014669"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0_map.nii.gz",
+      "sha256": "c6e7572331b906d56143ef9259f00a41887546d0a66ec2c6541a6f5afe4400f0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0_top100ml.nii.gz",
+      "sha256": "a6bd5a462440da66ed47694200d53540fd32851258f4311117c67546585f790b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C0_top50ml.nii.gz",
+      "sha256": "14722a7883b7b4c758c693c78ed317cbe7f2f26f4457cc9a6858e7e06cc1d1c3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C1_map.nii.gz",
+      "sha256": "d10d06a7522ddc95a4dfcb5387c668945a35ad0c6409a84cc3d2a991ecdc7533"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C1_top100ml.nii.gz",
+      "sha256": "9ea43971c4f77e970e5868fa41c8da6eede9ee8ec659a781bd981a03f11fa444"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C1_top50ml.nii.gz",
+      "sha256": "fd1bc43bf8602616feac7ef133d607a0735089ff9058a788da5848d5a2b13023"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C2_map.nii.gz",
+      "sha256": "381bc16b3487c4eef6e57d961c987ad703543566ae61093a80ae16216a993fc8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C2_top100ml.nii.gz",
+      "sha256": "256ebeae00a35ae4879988223330b31f3795cbba63fb4506b9063b66f94eafca"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C2_top50ml.nii.gz",
+      "sha256": "578f0df9bf8f9a81474ae95266c83cd10aa3d1bb6e10ee7c8e2762b78da69593"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C3_map.nii.gz",
+      "sha256": "b23894505a34ce5ba465abd868bfada6481cf2717b7329b81365106141d6000c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C3_top100ml.nii.gz",
+      "sha256": "b8f73cf5de2c2b4c94bfa06eff32c35545c8911d35d2051cc9e44682b9e5651f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C3_top50ml.nii.gz",
+      "sha256": "02f7257f99f5ff1d7c66fd4d4c9c2b4665b40ea2bd8be2e93926f24edda46a17"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C4_map.nii.gz",
+      "sha256": "bd1487fb7eeb33851d85f79ed8d7a5e00241f81c01ce3857e0b2fb6e899e4d7f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C4_top100ml.nii.gz",
+      "sha256": "657ddd95cfe52cbc02886eaf6e756acb517289a951a4fb5935ae3d0f1c173b0f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/C4_top50ml.nii.gz",
+      "sha256": "4cc6b2169b6e53829cb0a4b900f9a479b1059fc2121519f36bffc30133b0ff90"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/E1_map.nii.gz",
+      "sha256": "7c80c8ab561686df0e3bf45e9120bd1b3f699a59568f3a508ee0de829efbb3ac"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/E1_top100ml.nii.gz",
+      "sha256": "31a3b40f1cd9454b4ccd2d8339d9c7bdf933046ff516c3095c29563bce3303a0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0135/E1_top50ml.nii.gz",
+      "sha256": "0590f00cc8f29554abcb34de099d54e5871fe0061bc995bba77f6f34e7f14c2c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0T_map.nii.gz",
+      "sha256": "54f4f76945dd4ed7a85855550ac19bfd09ac39770d7bb00ea0fe88edcea1f3c9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0T_top100ml.nii.gz",
+      "sha256": "a77d8214fc07696b6cd2aa10ae5abae17739cdc46673f86856be28a048aba56f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0T_top50ml.nii.gz",
+      "sha256": "54a3bb9f682f115370ef1a6036b034934d6bdd212ae1be4d04e5e51e2f80619a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0_map.nii.gz",
+      "sha256": "4648b29db2efe2f7c250d3211da93b5743a001e804940a81fb3c44621050b09b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0_top100ml.nii.gz",
+      "sha256": "32d4b60a17e513c67b84f5826fe8984e7739dc8649c8bea0aaa58c16501dd6bf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C0_top50ml.nii.gz",
+      "sha256": "8d3162435f5894b56736ca4c46061aae96970ed9d2a60f14a5881c19d8315fdd"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C1_map.nii.gz",
+      "sha256": "3797f506c5d3498b91c7c228125ae0168092822b683301ef22b5afc15bf68495"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C1_top100ml.nii.gz",
+      "sha256": "cdc598412101b5d30845bfd0385f3fe28852afca5da719e50cef705e3683dbb4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C1_top50ml.nii.gz",
+      "sha256": "9323360c3e6048934a935c643735fdd3166a0a150e74d4e135f7950dca3115e1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C2_map.nii.gz",
+      "sha256": "841d923ddafac32b121f1c069f483f76116894e0e81b6429a3efca0ebb1db7ad"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C2_top100ml.nii.gz",
+      "sha256": "17791284c6576fda1c75b48264123aff4d7844be26489c1dfeafcc5973a1a324"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C2_top50ml.nii.gz",
+      "sha256": "010a64af83a79f308f95a61868c544779b4e102d92cd0626f4dfe8ba253463ae"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C3_map.nii.gz",
+      "sha256": "21da4a516fc6b4cb21317ab8fe7991f1a8930a37ee35c9dc96cd8c26b5ecf908"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C3_top100ml.nii.gz",
+      "sha256": "2a7e5db93c75eb430cc7e3b4e38fad3c67fd51855d97d2131b072dc1b1743b57"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C3_top50ml.nii.gz",
+      "sha256": "de1fda13396f0823a557bc7e10da4d8d34afbb3df45cacf71ebb35cfc6b24e1a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C4_map.nii.gz",
+      "sha256": "9f817bbf5a321c1d1ac23b82806afd63c3863d9d4d7002c6f5b0ec28e3e9bdbb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C4_top100ml.nii.gz",
+      "sha256": "0709d8eafcb312e196cd8f19c4b66c5c9866ba78600af03bb22154fe08678776"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/C4_top50ml.nii.gz",
+      "sha256": "f7b84dfb2506f456b9a7d5e075408ae2d0aabb5a0215f28305cab7e7aee32810"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/E1_map.nii.gz",
+      "sha256": "05d0c6c3416d4b9458f0c752ec400063a473801f86b46db2a63afb90460af4d1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/E1_top100ml.nii.gz",
+      "sha256": "2074ca0f890f477f649b3fec759bc72ec68d34decda97832f1ccb1b617c867be"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0150/E1_top50ml.nii.gz",
+      "sha256": "04aa6133d829a285c6710c9b2be71d5c543c3cb84f8591ccc91fb1da15b17a8a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0T_map.nii.gz",
+      "sha256": "8fb570a72a943847be5cbc47a934b50f3658f69f9a0a161e0b76c83a796f213a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0T_top100ml.nii.gz",
+      "sha256": "d09938234361720dc63a93ca3c404e4ce48fcd72cdb914aeaebc4dd8d02606f6"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0T_top50ml.nii.gz",
+      "sha256": "55467327c5d7e8af4b8f02f893926325fc78271259864851edc2e4e911a54633"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0_map.nii.gz",
+      "sha256": "d1e9bbc7833e3be0ece695432e755cd241f656ecdc38b88e2bf74e8b39b40db8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0_top100ml.nii.gz",
+      "sha256": "6564848edee62424a9d85b9e3cc5d05e55043445a6743bbbeac9e412e18d24fa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C0_top50ml.nii.gz",
+      "sha256": "f8689a67934577ead2dcf4f5b4ad3e007d42158596363f88e8eca6b941df0b10"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C1_map.nii.gz",
+      "sha256": "ce22f878778ca0794e92a51e746550a14dfac661da01d7d05f46be5ca23b7b1e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C1_top100ml.nii.gz",
+      "sha256": "82b0197b633f903e920f0afd9f4db9faa27f24e5c1aa5181ddd81b629759b113"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C1_top50ml.nii.gz",
+      "sha256": "58583e69a787a0b1400c2961e41000eb83d599775510bc57a26b1594746c80eb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C2_map.nii.gz",
+      "sha256": "77146397eef78f2bceb41bcd63e8f73a1eb036abe6da74c1dcf0729910252723"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C2_top100ml.nii.gz",
+      "sha256": "59bca898be99de8bfb5681b0bd5f7b3aa26893fae29f5ede465b860326c47ef7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C2_top50ml.nii.gz",
+      "sha256": "2a586d0ece0aee0dfa772928e9807cf59b2e6ad0df7322dca9754eeb53365974"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C3_map.nii.gz",
+      "sha256": "225c7f706635b9f2301b07074709ec85c3f46094c32802b5670aa49a51d3a968"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C3_top100ml.nii.gz",
+      "sha256": "c9017abea746d0f33afa5fe849614cf5e28f17d2ac392bd1c4e59fc0b717e251"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C3_top50ml.nii.gz",
+      "sha256": "ce44a20d90c0f3409620a35595c4de8e31ccfd218d69d8cb204943c1253f8dbb"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C4_map.nii.gz",
+      "sha256": "3b0876d35de41e72e040dbc916282ef7cd0ec0d3d8908fae623ce170decbe4ff"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C4_top100ml.nii.gz",
+      "sha256": "973dff3f3ed7103aa52084116f12506a7bf3a8def99f55bd6b2b6d408638079a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/C4_top50ml.nii.gz",
+      "sha256": "8ade088a9b3d8a7c2805b1f02956b12f01e1ca8d749111ea070e4291a07833e2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/E1_map.nii.gz",
+      "sha256": "da6b4bdc7389930d124d5f490b6b3b23438547b3cf080f2cfe6f9d4ec0d88a19"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/E1_top100ml.nii.gz",
+      "sha256": "2b3dabe5553677e50b352ef7afda54748b5301b6d0ebd8e15a8f14bb47908c16"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0157/E1_top50ml.nii.gz",
+      "sha256": "1adf19a0e882a1744fca707c8d282b563b01dc62fd12b628121f96ff9e69848d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0T_map.nii.gz",
+      "sha256": "b9f64173cdfe10a45e2e5e527f67c2dafd191de96d182659115b63792d86441d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0T_top100ml.nii.gz",
+      "sha256": "e1ffcef9a891471a8cb941663b40ffd2c0a9a0e9d6dce7e008ee5ad52963e5a4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0T_top50ml.nii.gz",
+      "sha256": "8083955924e480a08b6de9e54191aa01583fcb595999acc62c8e2b8f762f232a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0_map.nii.gz",
+      "sha256": "a569a10b43453c1f35d2d796c8e0f526cd1b7be79e67f81a4054d5f6cc3e4292"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0_top100ml.nii.gz",
+      "sha256": "9abc2e6f9b0e4f37cfc16ca80ed30b6131dac6c4dae140ccb37689e81edf4999"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C0_top50ml.nii.gz",
+      "sha256": "980de839f12ec9e44ef021cad2e6f6c26324aea034c29f847ba897811f7e869c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C1_map.nii.gz",
+      "sha256": "ade4539497ebb3c9b99b1920a2c3f68e68ac41aa82b746e8bc87e883716e2399"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C1_top100ml.nii.gz",
+      "sha256": "0b84cf7ea865c3961012cb6e0c1dff18eead672da336528410ea1309c2676346"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C1_top50ml.nii.gz",
+      "sha256": "4e3ee8f0dadba0dc42da7c183fd116516bbae4240359f5376f9b6b377b271e57"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C2_map.nii.gz",
+      "sha256": "a254cc2f96723be6403774c5f3789b685e27b90cb3ec0b3eafa5b36eecff4d76"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C2_top100ml.nii.gz",
+      "sha256": "340663c54d9152d171826e0059b6132d636c54c4cc9365bd441b5438520e4234"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C2_top50ml.nii.gz",
+      "sha256": "8037ed6ba880c26b9cd25e0320b4a6e811f46d1bdd76d784b350766a109895ec"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C3_map.nii.gz",
+      "sha256": "944b7b20503e5ee28e1befd6bbd6174627e2dbcdbd4ed43dc9370162c80aaba0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C3_top100ml.nii.gz",
+      "sha256": "4cf056708b12feadf03aefbd35cc83b881099846652ba5e3aa093387d70fce21"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C3_top50ml.nii.gz",
+      "sha256": "2ec6100d4c97a6fed75b16108e2373742a7ac3cf81307c57abf2e3385ee86cf2"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C4_map.nii.gz",
+      "sha256": "8f1316d28245e8538e0793498c19ddb99bfa2bc1309e7fb358563dea1751143b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C4_top100ml.nii.gz",
+      "sha256": "f36844deac3315b6efeafe468bc12bf2b0750facf8989d3ca25f615b49fba86a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/C4_top50ml.nii.gz",
+      "sha256": "16608e321d2ba04401a58a499d476e124e78451e99e922219103fbb838ee55a8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/E1_map.nii.gz",
+      "sha256": "dd516732bd674562027e9badeb75217ececf79d9de781687f09a7f915c5f347f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/E1_top100ml.nii.gz",
+      "sha256": "bcc3722904520a825792376e6e0ffe1c066ee93e4112db7fc405c367a24aed83"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0164/E1_top50ml.nii.gz",
+      "sha256": "e757c31a54ed14efe0307d92cb40bfd6e435443bfde1c4cda96c6e3629ab4a71"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0T_map.nii.gz",
+      "sha256": "75f037e0ac697036b96f4801f8e07ca5513778b723f72a5311a42352c74545bf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0T_top100ml.nii.gz",
+      "sha256": "c788c8c6d6b8609b4ae8d980839a0c085080cbeea8085dac175fe311031bb7ae"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0T_top50ml.nii.gz",
+      "sha256": "7c76cb54b5a121290fada7dae7d31dc0e8d05bcc157863d9bd8b8e99981175c4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0_map.nii.gz",
+      "sha256": "a4e75040c4180b1a19a6a5e86109ddff634d67a86ce65da343d8ceb21658dcaa"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0_top100ml.nii.gz",
+      "sha256": "2a797143e1bc0cc05dd89fcc82f0a1cf8f6070581a7dfd4108569935c11210db"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C0_top50ml.nii.gz",
+      "sha256": "41deec760e523fbed7b9412e793c93bcdb1201e6c0b8f8453c72cb8b489ab4cc"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C1_map.nii.gz",
+      "sha256": "2c25be13416c7e267cd4656ba7eea63e69bcacb7e941d9ef456c8a6183564b31"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C1_top100ml.nii.gz",
+      "sha256": "ec313aa2578f05fadcc5ae1eda26b6c4bb9fe62e133156c6fb2500cd23c7ce3a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C1_top50ml.nii.gz",
+      "sha256": "e759adf54645467b5e36fc2fe5dea2e321f272bd029fd6456056331c85b3d595"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C2_map.nii.gz",
+      "sha256": "4a4ed54e85e7702126bd7d40b734639b0677f94fadec99a8455bfc284a2a70af"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C2_top100ml.nii.gz",
+      "sha256": "7cc0d2efa4e930d273e7274c7b2129f7b58fcc1b3522729552aaca22e6b6902a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C2_top50ml.nii.gz",
+      "sha256": "d82672e22d485c25a3f674753fed058517c39238b21fb21d346cefd705a67765"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C3_map.nii.gz",
+      "sha256": "717c650ae22ec7e4bbcc420f389caa62a2220bbb5c37b2009f8661c6d8dbe939"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C3_top100ml.nii.gz",
+      "sha256": "da8146c60c804f8b31af713a99a4ee59d030b11b6c5ae29ac083190949cc1896"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C3_top50ml.nii.gz",
+      "sha256": "2e4fba6f3ef4e8d263d3d6e9284ca1979b36e92457d4c6ca676b62d0a98c8353"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C4_map.nii.gz",
+      "sha256": "adfe92ddd589004427d44b6046970c5cd5fd727ea7f6f3d39d09902799960292"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C4_top100ml.nii.gz",
+      "sha256": "5686446baf2b33ffc5529f8ce0f27567151a04f2b30820494b8e3bcf45681bcf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/C4_top50ml.nii.gz",
+      "sha256": "c379b5edcc4ac6bfc3237a82f417bb7d4f045ee47399b0aa5d9298820c22f754"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/E1_map.nii.gz",
+      "sha256": "4a67b09da87ba434fd462c5928f5684cc73fc9e4d1aa43899ca636d3e2734738"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/E1_top100ml.nii.gz",
+      "sha256": "78e8d1ab0550c9094439f9c556f82c2a07c4c04a6fc46c2685bb0e4c90b47245"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0169/E1_top50ml.nii.gz",
+      "sha256": "39815494ed9bc1fdb9fb58560c0f3ed758ea6c357e5861b57796f7688b10aae8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0T_map.nii.gz",
+      "sha256": "edc2945a8fe9374ba7376d12b038d4cf6c50b4b9e40d35b0cd4e059708c8ef43"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0T_top100ml.nii.gz",
+      "sha256": "a73ec4fb8095f7075f16194364e649486051c93cf399c77f466575a47cfa7eaf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0T_top50ml.nii.gz",
+      "sha256": "b43225ee4ec69c4e09e51771399b903c35a6edfb8a22fa3d8136f77506874785"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0_map.nii.gz",
+      "sha256": "f4fa3a80932800b4a6f4cb02a13b68c8d004a177185dbf72c676ab4b5e557a84"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0_top100ml.nii.gz",
+      "sha256": "42ed39c54551b33b72af4e0192d9f90776116c16220deb8a86e61f19c3197eb9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C0_top50ml.nii.gz",
+      "sha256": "9df31ea96f9bb5edd219a6a5d638ae6ff536c71c0dc0a09a5e2efc1203de0945"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C1_map.nii.gz",
+      "sha256": "e4a25b84716fbdc6ad24691bef369810af758ab661a4185dc651e9ec80f5c90c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C1_top100ml.nii.gz",
+      "sha256": "52fb98f61b31931ad6983a21e75e75db28a5399ef847a2b992ffa3ec51077a1a"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C1_top50ml.nii.gz",
+      "sha256": "48c75680bac557d18ce369b40172af515d2561b373211627d8771c9f38607e32"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C2_map.nii.gz",
+      "sha256": "7623eb882d42d84e2211b94b588b82bd95f584024ba1178d2022c6dde72c2e16"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C2_top100ml.nii.gz",
+      "sha256": "3ba3582d5bdee86dc23e0c42319605885373d8b84d42584b2bce6a9be8a0ccac"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C2_top50ml.nii.gz",
+      "sha256": "da88495acb8ca12abbb87989b2c93f888c5e23c28aa358485552bf8560532d4d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C3_map.nii.gz",
+      "sha256": "45bf3d1b3c88d72b2ee0e89509ce2f28d48eb886ed5a67f110f057161915a4ab"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C3_top100ml.nii.gz",
+      "sha256": "d177e261a9161bbd6b7924d7b0fca487c96cfd74cf369ef7664e25613e01aff5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C3_top50ml.nii.gz",
+      "sha256": "badf889e7d8f6d6cbd4ee59136910fe085302b673548d68cd22a02348848c063"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C4_map.nii.gz",
+      "sha256": "1a83129a7e73bc3938b5927d04909a1a6463a2424039737276e8c1fc87b51eaf"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C4_top100ml.nii.gz",
+      "sha256": "ca8135334b5f9694e3a3ca70adf3df0718c33b1ec36a0ea927dcc324c6fb7cb0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/C4_top50ml.nii.gz",
+      "sha256": "12e1e971d8b8340c3aa11bf754a3d3b76e0d2aac016a67bfb1eabd1e81f8b256"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/E1_map.nii.gz",
+      "sha256": "7edd91abb5dd94c406ac0d00b379bff00f1b4197d16e9ab6a1883efb8d7b3f8c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/E1_top100ml.nii.gz",
+      "sha256": "06aaf4374630ff811f21c359372a417b9f296fd61ce447aee033519a3e0ba819"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0170/E1_top50ml.nii.gz",
+      "sha256": "562ed2d552a1b08bba7296cb5d581de2654875fb870895fcf40a3567895b102c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0T_map.nii.gz",
+      "sha256": "6c621eff0a985e785312112e8d68acd1433785923ba52f4608fe021ba1634fb1"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0T_top100ml.nii.gz",
+      "sha256": "3e38fbe6445c9f6566d2a6f371430ae89cc07dddf2421127876ae9161889c3f5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0T_top50ml.nii.gz",
+      "sha256": "80438c7dd2feb11aef95d962e44a4fe76bb7fbb1e075415b92324e889da808c5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0_map.nii.gz",
+      "sha256": "faf5f248d7e80e86d95636b16f8caf2e8804a66a600ee842e8086126a90d4b0e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0_top100ml.nii.gz",
+      "sha256": "2c09ef944a26944f53e42ad16ee3467c95a04bf2fc46fd0f5ad45a72919ed35f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C0_top50ml.nii.gz",
+      "sha256": "30b7b973e486888d85ecf0dd6a0aa5d7d1231f3be0538adaa12f37ae8d215e6c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C1_map.nii.gz",
+      "sha256": "64b2d7913c5e48ed8e01c26c0ce8e6735875daf50cf89881048866cd434faf35"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C1_top100ml.nii.gz",
+      "sha256": "0ccea7771a522d64f708a6ac18134055532ac822adcb7b4d2cd3b5fae39e64b9"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C1_top50ml.nii.gz",
+      "sha256": "60b7142dbf620dac5cd22432016393dcdcffc1638205b9bbf7400972d4143137"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C2_map.nii.gz",
+      "sha256": "74eae78bd27123f36919b886b7cb93f89d743d05e45e3a381d6e27b2bade6ee0"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C2_top100ml.nii.gz",
+      "sha256": "0d641bccc47d602e9f776e1d8e2a10b4636975d9d16e730fd82f5101dd7b0864"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C2_top50ml.nii.gz",
+      "sha256": "895d8fa390b829f7ffbceb2164002418921e2bcc8fec2eeeb9c0559540cd644b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C3_map.nii.gz",
+      "sha256": "4b85948bc78299e45d4fb9bc39d37d9dfbbc04a3e9b29f98f60df4a10a982024"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C3_top100ml.nii.gz",
+      "sha256": "6dcbaac247cb1a95f9b2669bfba2dbadf061b2408e818a35f73c40c723a1e96d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C3_top50ml.nii.gz",
+      "sha256": "3768bd286159d36b495193acdadf42be7cd0ad31b4b546eb7caba51a01a94440"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C4_map.nii.gz",
+      "sha256": "2267c47a5090ef881dd1933b3675fcb53a2a2bb58f71ab53929b54cc37313592"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C4_top100ml.nii.gz",
+      "sha256": "0e6c218b0071a8d00b0d566c253fd5f29748a4ea00dcfe3e34dd2bdacb3b933f"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/C4_top50ml.nii.gz",
+      "sha256": "3a82ca42bcb9aa43b1ca4380525e2dbf91e7a91ec139e52c21f58d48c24d6856"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/E1_map.nii.gz",
+      "sha256": "5cba4942e32eb3c43527ddc5c6c7c934a5257abdf898b3b7abe14cacff1a367e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/E1_top100ml.nii.gz",
+      "sha256": "8d24568c6ddf47de5fb64301ee8996283965a5f1a92c3ff4df050110f2d004c5"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0254/E1_top50ml.nii.gz",
+      "sha256": "eef201aebf1db1218346c84ee22c66b5eec7e39a92d245aac4a2901e417a26a8"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0T_map.nii.gz",
+      "sha256": "eab2493d00dd973df63774c1034ac9ec0ee0d3092208ae7e8fb026f9b1e53350"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0T_top100ml.nii.gz",
+      "sha256": "b05d5ca8e78f8889d46dd575836f13d075e8985f2f83a58f5c71855171ca7716"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0T_top50ml.nii.gz",
+      "sha256": "6faca86385fdaae4ab98aec632e53e22191111bb661c4c33582526e5c74d64ea"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0_map.nii.gz",
+      "sha256": "ccd46734aeb90db863b73eca27c4846a1844458daa49e7eaebb33e952da359a3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0_top100ml.nii.gz",
+      "sha256": "7aa01c3928a465451b200145cc12f651ad6f88a07df6561375cc816f167acd2e"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C0_top50ml.nii.gz",
+      "sha256": "003bad58b11d8a62fc8c19599865d3cbc091de55ce3fa22a99cac4002790f523"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C1_map.nii.gz",
+      "sha256": "6cab4e7ccacfe132efc2c529358f6940d58c4e2a05014c0f7b050d4e56e9c68b"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C1_top100ml.nii.gz",
+      "sha256": "5c51af54b72f05ed7b5016f83d1e412da1f92d736e3e20e27cf810b831e317b4"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C1_top50ml.nii.gz",
+      "sha256": "1d4e0e2f25a7f835fb2c738ff328b28aaabdac8164f4dca42c66d5131ac8be89"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C2_map.nii.gz",
+      "sha256": "2030eee3d2405c2bbd36581a99764992526b074454001cc6ec5e17410f8b1295"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C2_top100ml.nii.gz",
+      "sha256": "a037250fff9c3294c16eedc6d8217258e01ff2ac7755e495820296fc92d6f7c7"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C2_top50ml.nii.gz",
+      "sha256": "aa97a38a177863cd95cadb54faa3d1d575bb1e7baf8870bf294a334fc9788cad"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C3_map.nii.gz",
+      "sha256": "a120db303a57e9e80823aa5ce32fec32052b5b301b1f0757003d7e79033a31a3"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C3_top100ml.nii.gz",
+      "sha256": "166515382f49e25ef4d0a497c0400887fe49e64f9d510e7f0f9913ad59c97563"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C3_top50ml.nii.gz",
+      "sha256": "1a6b2fe849866c54a8eca1ea6f510db923b111f2942b89132b4734cff1088015"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C4_map.nii.gz",
+      "sha256": "68fc8676cc6923026bee1daf928509254174800d5be8285f12590aa0707f151c"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C4_top100ml.nii.gz",
+      "sha256": "c5f299c67605220948758a84b039350141762b98bcdfe0ccd9ac2223b2926024"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/C4_top50ml.nii.gz",
+      "sha256": "1acef45c0621a403dec0cbac4151e02394c10775ab25aeacdc82d35ac46f0519"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/E1_map.nii.gz",
+      "sha256": "2ba4763424f197f7b32361e36751493b2fb8e4a59a6acfdaf146035e012b5b41"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/E1_top100ml.nii.gz",
+      "sha256": "3dea11f6265df13479ce41561535c5ce75228e396804013fc1f2e8bf9c0e0f1d"
+    },
+    {
+      "path": "results/mu_confirm/maps/PatientID_0274/E1_top50ml.nii.gz",
+      "sha256": "fbdae63e8d67e826508ae22101c203f942b327f05dc3b24090206f764df14fb9"
+    },
+    {
+      "path": "results/mu_confirm/per_patient.json",
+      "sha256": "2e8df1c340b41aee80b4a894275795655674f63d2fd97b9842eece0998e79362"
+    }
+  ],
+  "schema": "gbmc/manifest/1",
+  "started_utc": "2026-11-28T23:04:40Z",
+  "values": {
+    "master_seed": 20261107,
+    "n_bootstrap": 1000,
+    "outcome": "Final model wins"
+  }
+}
