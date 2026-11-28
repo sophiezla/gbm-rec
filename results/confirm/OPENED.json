@@ -1,0 +1,39 @@
+{
+  "opened_at": "2026-11-28T21:35:23Z",
+  "git": {
+    "commit": "ddf0469c20ae77f4b6d2152a483ea57b2625b9bb",
+    "branch": "main",
+    "dirty": false,
+    "dirty_files": [],
+    "remote": "https://github.com/sophiezla/gbm-rec.git"
+  },
+  "subjects": [
+    "RHUH-0003",
+    "RHUH-0006",
+    "RHUH-0007",
+    "RHUH-0008",
+    "RHUH-0011",
+    "RHUH-0012",
+    "RHUH-0014",
+    "RHUH-0015",
+    "RHUH-0017",
+    "RHUH-0018",
+    "RHUH-0019",
+    "RHUH-0020",
+    "RHUH-0021",
+    "RHUH-0023",
+    "RHUH-0025",
+    "RHUH-0029",
+    "RHUH-0030",
+    "RHUH-0031",
+    "RHUH-0032",
+    "RHUH-0033",
+    "RHUH-0034",
+    "RHUH-0035",
+    "RHUH-0036",
+    "RHUH-0038",
+    "RHUH-0039",
+    "RHUH-0040"
+  ],
+  "note": "Written before any RHUH-GBM label was read by this script."
+}

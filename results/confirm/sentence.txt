@@ -1,0 +1,1 @@
+On an independent cohort, the best challenger from an eight-model tournament adds less than 0.0126 PR-AUC over distance, and at the volume of the 15 mm guideline margin captures 75.7% of recurrence against 75.0% for distance; distance remains the best available predictor.

@@ -1,0 +1,288 @@
+{
+  "RHUH-0003": {
+    "ventricles": {
+      "ventricle_volume_mm3": 59668.0,
+      "n_components": 3,
+      "csf_threshold": -1.5161,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 39940
+  },
+  "RHUH-0006": {
+    "ventricles": {
+      "ventricle_volume_mm3": 13227.0,
+      "n_components": 4,
+      "csf_threshold": -1.2154,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 31863
+  },
+  "RHUH-0007": {
+    "ventricles": {
+      "ventricle_volume_mm3": 37230.0,
+      "n_components": 3,
+      "csf_threshold": -1.6914,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 36724
+  },
+  "RHUH-0008": {
+    "ventricles": {
+      "ventricle_volume_mm3": 18301.0,
+      "n_components": 6,
+      "csf_threshold": -1.3482,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 15714
+  },
+  "RHUH-0011": {
+    "ventricles": {
+      "ventricle_volume_mm3": 23769.0,
+      "n_components": 4,
+      "csf_threshold": -1.3053,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 16424
+  },
+  "RHUH-0012": {
+    "ventricles": {
+      "ventricle_volume_mm3": 55341.0,
+      "n_components": 2,
+      "csf_threshold": -1.4294,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 29969
+  },
+  "RHUH-0014": {
+    "ventricles": {
+      "ventricle_volume_mm3": 27551.0,
+      "n_components": 4,
+      "csf_threshold": -1.4668,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 25203
+  },
+  "RHUH-0015": {
+    "ventricles": {
+      "ventricle_volume_mm3": 20276.0,
+      "n_components": 4,
+      "csf_threshold": -1.8203,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 28395
+  },
+  "RHUH-0017": {
+    "ventricles": {
+      "ventricle_volume_mm3": 21611.0,
+      "n_components": 4,
+      "csf_threshold": -2.1174,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 39457
+  },
+  "RHUH-0018": {
+    "ventricles": {
+      "ventricle_volume_mm3": 33326.0,
+      "n_components": 5,
+      "csf_threshold": -1.6894,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 24796
+  },
+  "RHUH-0019": {
+    "ventricles": {
+      "ventricle_volume_mm3": 19226.0,
+      "n_components": 4,
+      "csf_threshold": -1.5122,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 21896
+  },
+  "RHUH-0020": {
+    "ventricles": {
+      "ventricle_volume_mm3": 19607.0,
+      "n_components": 3,
+      "csf_threshold": -1.6352,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 30077
+  },
+  "RHUH-0021": {
+    "ventricles": {
+      "ventricle_volume_mm3": 16907.0,
+      "n_components": 3,
+      "csf_threshold": -1.4854,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 33401
+  },
+  "RHUH-0023": {
+    "ventricles": {
+      "ventricle_volume_mm3": 18180.0,
+      "n_components": 4,
+      "csf_threshold": -1.4452,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 37231
+  },
+  "RHUH-0025": {
+    "ventricles": {
+      "ventricle_volume_mm3": 10961.0,
+      "n_components": 3,
+      "csf_threshold": -1.6256,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 34712
+  },
+  "RHUH-0029": {
+    "ventricles": {
+      "ventricle_volume_mm3": 47328.0,
+      "n_components": 5,
+      "csf_threshold": -2.6201,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 31763
+  },
+  "RHUH-0030": {
+    "ventricles": {
+      "ventricle_volume_mm3": 6785.0,
+      "n_components": 1,
+      "csf_threshold": -1.4563,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 22879
+  },
+  "RHUH-0031": {
+    "ventricles": {
+      "ventricle_volume_mm3": 15149.0,
+      "n_components": 3,
+      "csf_threshold": -1.7336,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 27574
+  },
+  "RHUH-0032": {
+    "ventricles": {
+      "ventricle_volume_mm3": 58683.0,
+      "n_components": 4,
+      "csf_threshold": -1.5491,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 19387
+  },
+  "RHUH-0033": {
+    "ventricles": {
+      "ventricle_volume_mm3": 59067.0,
+      "n_components": 4,
+      "csf_threshold": -1.5092,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 39512
+  },
+  "RHUH-0034": {
+    "ventricles": {
+      "ventricle_volume_mm3": 26495.0,
+      "n_components": 3,
+      "csf_threshold": -1.4405,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 29543
+  },
+  "RHUH-0035": {
+    "ventricles": {
+      "ventricle_volume_mm3": 34656.0,
+      "n_components": 5,
+      "csf_threshold": -1.3382,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 28563
+  },
+  "RHUH-0036": {
+    "ventricles": {
+      "ventricle_volume_mm3": 22740.0,
+      "n_components": 3,
+      "csf_threshold": -1.213,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 31407
+  },
+  "RHUH-0038": {
+    "ventricles": {
+      "ventricle_volume_mm3": 33527.0,
+      "n_components": 4,
+      "csf_threshold": -1.6605,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 26581
+  },
+  "RHUH-0039": {
+    "ventricles": {
+      "ventricle_volume_mm3": 12707.0,
+      "n_components": 2,
+      "csf_threshold": -1.3766,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 27742
+  },
+  "RHUH-0040": {
+    "ventricles": {
+      "ventricle_volume_mm3": 39782.0,
+      "n_components": 4,
+      "csf_threshold": -1.7422,
+      "segmentation_ok": true,
+      "note": "",
+      "used": true
+    },
+    "falx_voxels": 42702
+  }
+}

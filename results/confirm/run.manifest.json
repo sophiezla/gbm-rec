@@ -1,0 +1,2917 @@
+{
+  "argv": [
+    "scripts/30_confirm.py"
+  ],
+  "command": "30_confirm.py",
+  "duration_s": 0.053,
+  "environment": {
+    "in_project_venv": true,
+    "machine": "arm64",
+    "packages": [
+      "ImageIO==2.37.4",
+      "PyYAML==6.0.3",
+      "Pygments==2.21.0",
+      "colorama==0.4.6",
+      "contourpy==1.3.3",
+      "coverage==7.15.4",
+      "cycler==0.12.1",
+      "fonttools==4.63.0",
+      "gbmc==0.1.0",
+      "gbmc==0.1.0",
+      "iniconfig==2.3.0",
+      "joblib==1.5.3",
+      "kiwisolver==1.5.0",
+      "lazy-loader==0.6",
+      "lightgbm==4.7.0",
+      "matplotlib==3.11.1",
+      "narwhals==2.24.0",
+      "networkx==3.7",
+      "nibabel==5.4.2",
+      "numpy==2.5.2",
+      "packaging==26.3",
+      "pandas==3.0.5",
+      "pillow==12.3.0",
+      "pluggy==1.6.0",
+      "pyparsing==3.3.2",
+      "pytest-cov==7.1.0",
+      "pytest==9.1.1",
+      "python-dateutil==2.9.0.post0",
+      "ruff==0.16.3",
+      "scikit-image==0.26.0",
+      "scikit-learn==1.9.0",
+      "scipy==1.18.0",
+      "setuptools==84.0.0",
+      "simpleitk==2.5.6",
+      "six==1.17.0",
+      "threadpoolctl==3.6.0",
+      "tifffile==2026.9.20",
+      "tqdm==4.70.0",
+      "trimesh==5.1.0",
+      "tzdata==2026.3",
+      "wheel==0.48.0"
+    ],
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.14 (main, Aug  5 2026, 15:33:38) [Clang 22.1.3 ]",
+    "python_executable": "/Users/jackxu/gbm-rec/.venv/bin/python",
+    "pythonhashseed": null
+  },
+  "git": {
+    "branch": "main",
+    "commit": "ddf0469c20ae77f4b6d2152a483ea57b2625b9bb",
+    "dirty": true,
+    "dirty_files": [
+      "?? results/confirm/"
+    ],
+    "remote": "https://github.com/sophiezla/gbm-rec.git"
+  },
+  "inputs": [
+    {
+      "bytes": 8137,
+      "path": "/Users/jackxu/gbm-rec/config.yaml",
+      "sha256": "fd4def96b5a2bbec0ef23064ffed4144e1b23c76aff340fabc3cab8cb7f9cb54"
+    },
+    {
+      "bytes": 982,
+      "path": "/Users/jackxu/gbm-rec/results/release/model_hashes.json",
+      "sha256": "3eb59f29e3ebbd7471f1e89cfbb4f45374f198ad966aecde100d1eeec707f61b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "results/confirm/OPENED.json",
+      "sha256": "937bbd1b91b2eed0b826b3fdba33ea400a74f670ac64b15cd322f593fc173193"
+    },
+    {
+      "path": "results/confirm/confirm.json",
+      "sha256": "2bb29ff237202aa1f9925ac558837d0710c1c32e6d7e3e4ec2d3b0478ab4bc00"
+    },
+    {
+      "path": "results/confirm/feature_qc.json",
+      "sha256": "5d56b1f62d9b0c1dd0d68f2395a0b1c97e1151d0f3d8de2c221a06a8f8b621ee"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0T_map.nii.gz",
+      "sha256": "18a99c8ff41a741dbad637da69346183762de0cfa09a04310be49b8915ceaf0d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0T_top100ml.nii.gz",
+      "sha256": "a82836d0849692729bacb854773852508b356982c93ddfb8dbdebe30e80ad6d1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0T_top50ml.nii.gz",
+      "sha256": "da51fcced198314931f5086ff50208d36e87517066bb54cbe8f4f5122c0ba1cb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0_map.nii.gz",
+      "sha256": "5c003110a5ab74e3057a0c917bd80d9bfbe2b2dedd9ed839a72f89c742297835"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0_top100ml.nii.gz",
+      "sha256": "cdb4e27ad45f0b1c71ed7eb774c20af215ddb7540147ffdab1bdb7ff2550a905"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C0_top50ml.nii.gz",
+      "sha256": "cde29a18b80787fda0ed00279d9beabda787d4863e65a330da3523ae07826723"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C1_map.nii.gz",
+      "sha256": "6e02403450b1bc4b02058156df3f43b4f398249bd1db69d54d86dc45cc8a547b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C1_top100ml.nii.gz",
+      "sha256": "d2c84ad151e9212885641a5c18277f3b1764a3e45646721ad1f2cf686ac0fac5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C1_top50ml.nii.gz",
+      "sha256": "aeed573609be0ab9ef4c3dbbaf563394f5a853d377b58f0409bfaecb138d0acc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C2_map.nii.gz",
+      "sha256": "dc7881788d9f2e62f46b0921f50867a765aa80f23d3700d67c12e21352d39fd9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C2_top100ml.nii.gz",
+      "sha256": "5752496f92a3711b7749ee68becc768c34aff90fad6cb2704f55bdb589a1b8b0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C2_top50ml.nii.gz",
+      "sha256": "dcf38d9b8bf171a5e72910e9b85b4730757b279bf29ddff116bf3bc1b341f350"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C3_map.nii.gz",
+      "sha256": "4f00dc3a0784db791952bfda76db96b1aa9d6b6632dbc21f18804b4992428033"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C3_top100ml.nii.gz",
+      "sha256": "4c140bdfc2628eadf7b0c9981793a93ab6582f78a7d7d9576fccbe02f40a49c3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C3_top50ml.nii.gz",
+      "sha256": "85498b5cced9375f832bab11cf8fcf43fc30425bd26dc6aaa1cd57b253787a82"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C4_map.nii.gz",
+      "sha256": "fd40b5024630eb5714717a6ee8f51e88f5f94672200f872441df4f865c34d63b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C4_top100ml.nii.gz",
+      "sha256": "50018eb1726e5e075258ead045722c38fed23b9a9a02cfcebc009df5fe1298b7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C4_top50ml.nii.gz",
+      "sha256": "e556f17124cb7f7ea2e4bac3a4bd0de208dd04dfc3112b299dd02f004ac0faf0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C5_map.nii.gz",
+      "sha256": "6ad0a718bb11dbbe564190e9268a56508fe3f6fc096c0e45b6259ae93ae51b05"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C5_top100ml.nii.gz",
+      "sha256": "565317adf8d385ac40b1c2b19e45d9d5088270f7bb28ebe47771b8b5bd05765d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C5_top50ml.nii.gz",
+      "sha256": "5cfd530b36982b2212ddf0a9db77adb5ba61af7385d7b7f14937cf94258c0d79"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C6_map.nii.gz",
+      "sha256": "ab4e939f4359db064af8c71078e7cf6ffd862f5e4d2c2ce6314c6d9cbc2aea50"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C6_top100ml.nii.gz",
+      "sha256": "f28740cd2da0c1707c4fd248bbe404ef2f9d83e1046275fd276f1181f64dffe8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/C6_top50ml.nii.gz",
+      "sha256": "2ec77b4367581d3a037837d45123c5132d8700204898cad132615cfbe7519a3e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/E1_map.nii.gz",
+      "sha256": "ebb0a2b4214a54bbe843b1881711c760d32f588df49c12f81c3d456f62ab9ebd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/E1_top100ml.nii.gz",
+      "sha256": "44c42240e2943b16625876c5c75a23bb6ba8b8309e5a6320dd70264282b631cf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0003/E1_top50ml.nii.gz",
+      "sha256": "73a9f6f137b10c0d6343fc698589725a16f38af89715ee0406cb2c85a2993551"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0T_map.nii.gz",
+      "sha256": "8f58b0b098eccdb75839131da4dcbf75196744d8cf25de236f1f4e8333c85f0b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0T_top100ml.nii.gz",
+      "sha256": "dd6b1a8c1bd9c2a4d597b848a0cac59b902b6c98bd5c7d6c2e402a53b65e700f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0T_top50ml.nii.gz",
+      "sha256": "2ef0b614b41cdfeb04d2e9a02bdd6bfda201efafaf59c1ab272eb15ab494311a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0_map.nii.gz",
+      "sha256": "b9e47ab85f362e05478b648afeb0d9d9a3c7dfec6680ee71be1095a8fbba4046"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0_top100ml.nii.gz",
+      "sha256": "c846537ea52feb1f7a4cadf3aa58d3b13634db8755a408010bc7288fb790caa5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C0_top50ml.nii.gz",
+      "sha256": "9618daae0a24857e3e5c3d2b7bf04c90c38f5927f698bf10f7ed176e8e09b404"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C1_map.nii.gz",
+      "sha256": "adfbcd2e61052af341d239686c019a3fd519ff50675f404dfcaa7f4f0a01a82b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C1_top100ml.nii.gz",
+      "sha256": "a2e52d45849fd01d6774426e153e254df65b28523fb4d285fbfdfac2633afdf2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C1_top50ml.nii.gz",
+      "sha256": "6bc2eb8ba6dd37c7cac7be78d4e5634e8595fdb8f5bb49835f6af629c634a230"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C2_map.nii.gz",
+      "sha256": "b16af8e22c1ba70c6501b7637e50502106bc2633ff3b68b616416d9bd8d2144c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C2_top100ml.nii.gz",
+      "sha256": "3b3f2262cbdc4d47252472bbc713628e7b4a4e7fa8be9cf34bc1e6fcb95684ef"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C2_top50ml.nii.gz",
+      "sha256": "dabc3957f879c9497dc1c7cddf1bbe04c3e21fd0097cf6dd82028f94a8a13634"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C3_map.nii.gz",
+      "sha256": "0ec5d105e3ffe8e4856aef2c06d23ba35a1fd1ffcc8eb65f54c58336b9257e9c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C3_top100ml.nii.gz",
+      "sha256": "2e4938c343e502c9f73412feadc57c126e7ff808756ad3a264542e49c0a12069"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C3_top50ml.nii.gz",
+      "sha256": "8d7059b4c04144c99afda68951144e6eb0ee43c46008c5d3453213eacf16ba4e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C4_map.nii.gz",
+      "sha256": "15ce478d40a38193eb279eceef9e75a94a1b1a3ba090d4b365d7117bec94267f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C4_top100ml.nii.gz",
+      "sha256": "652b494dc371e29b6719a2805f6c7ed925d5a59534afc446f7a75dacaf00bdbe"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C4_top50ml.nii.gz",
+      "sha256": "52992dac9b4d9ce49179812254eb059d9b4cff72544b60164e19995ecb87cc93"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C5_map.nii.gz",
+      "sha256": "90bbf2d79decd47d4013eb9dcb7582d41ac114c21cae2d0f9be547b1c13f14c5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C5_top100ml.nii.gz",
+      "sha256": "7d578b4fc38deed2dc70b355fd5f5f3c5158c8d6289845003df26a9467029803"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C5_top50ml.nii.gz",
+      "sha256": "369efd78f25a865cb281e787cc9c82b48d60cf4aaf7a70289b6c2dc094b7b9ab"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C6_map.nii.gz",
+      "sha256": "c7c12687b0e175b38eb0b9d2d6181a60236d1c0adc9e2e0cda2a47a376164779"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C6_top100ml.nii.gz",
+      "sha256": "fd9731287f529a787fdd02bc3502e52b30c516f8c74127b27b89feeed0fb80e1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/C6_top50ml.nii.gz",
+      "sha256": "1b0c7d7a1dfb93d2296f950946c193d30af04bc78f738d1f444283dd3aa34d5b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/E1_map.nii.gz",
+      "sha256": "29f7a12008757211a74c95fda992bd50fd7aefb135fa5324530537c8cf46406a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/E1_top100ml.nii.gz",
+      "sha256": "66354ef6ce9ae95de8995e9c6d7faa825580f5e758068e4cffac183c621dca25"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0006/E1_top50ml.nii.gz",
+      "sha256": "a1a5a7705951edd7aaf5bf6590816efedfb9395e0abee781ea54c35f27bdb434"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0T_map.nii.gz",
+      "sha256": "4b662823e9ee87711aae7d7ef539ff5fd34b1291b94a56e2dc835d0cdacfccdb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0T_top100ml.nii.gz",
+      "sha256": "f7c87ad1426b0943891b6e0b1f6bf10892911b237b152572e07d58db57f702d3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0T_top50ml.nii.gz",
+      "sha256": "4973e26789a1368b7474b4b63b136dfc1f7b096c0f4ac0b9c9f6804081a94092"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0_map.nii.gz",
+      "sha256": "09c77d83f1aa8fa0d15c6780b833f26ef0e7322d25b13c7a48abc09314a33449"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0_top100ml.nii.gz",
+      "sha256": "b472954292f7ccaca9cee7dc9bed0c27192f21cd17d199ad0f8ae12eb787b063"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C0_top50ml.nii.gz",
+      "sha256": "e7d8ad3a7bf22b45b08f27dccc5c29c64e31054e79dfaf9de694c3b84f915624"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C1_map.nii.gz",
+      "sha256": "1b1971411e282be97fd8340b9d3400007ce663e51857bec4befad8c291f4e703"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C1_top100ml.nii.gz",
+      "sha256": "756eb9fc63b2a60fbfb6ee482bed305d6dc2661810ce5040f20f9901f0383042"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C1_top50ml.nii.gz",
+      "sha256": "354911698e6afe7820f74663a12c78b4c9380badc11034a71b85ca77214569d5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C2_map.nii.gz",
+      "sha256": "755c95bbe98d817c54e45d284d03b786a58981a7a25fd9bf94fe2e1a6f014efe"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C2_top100ml.nii.gz",
+      "sha256": "038df84fc12f68f9adbe3c6dab791950f2a91e351ac6d4aea030d37a7c0e3d4f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C2_top50ml.nii.gz",
+      "sha256": "a6fd1d49106dcfe1710e9c41a55550c9368e5da7b8ed3868715589670c176fc1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C3_map.nii.gz",
+      "sha256": "71c95f994533d08a70fc2e25f96fdcc82b2ff48115524b963caf6d5d130539e2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C3_top100ml.nii.gz",
+      "sha256": "a26508d3ef1bf7711cf66102db136d5e3448418429ea3d85b1132f7a7cacde43"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C3_top50ml.nii.gz",
+      "sha256": "7c2fcfb6306f60bbb7bf94bdfd895a37f2197e503c3125a05a3341dc0a985f14"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C4_map.nii.gz",
+      "sha256": "4e534438a1c40d914b6e34f5a3b695099c7d7d7e33cf2879dae61f03a22594ea"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C4_top100ml.nii.gz",
+      "sha256": "cb5a127740d4e4b388f12b374ad1ea7f6623d184c828d99be7d9ecfa02d5cb08"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C4_top50ml.nii.gz",
+      "sha256": "c3ef64963262ec7830faa9d3f5933312d40e578f4d7dba55d8c9a5db8cc13447"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C5_map.nii.gz",
+      "sha256": "c350cf9fefec5d39e8bb5b5a06c578041d7fef09e312bfe459d2d4765f39fd50"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C5_top100ml.nii.gz",
+      "sha256": "7149919148334befc5dbd33125ed04365e8f25d6f99aeae36820bbef53a4c925"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C5_top50ml.nii.gz",
+      "sha256": "0958a1e0a415d5582ebe53aa021e206660bf330885c5ee77afa82d4356c0fd45"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C6_map.nii.gz",
+      "sha256": "0e8dfa04de8dafc8a176b535d87d33fb3c0164364ad67102940d4e170067d95f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C6_top100ml.nii.gz",
+      "sha256": "a7585f01f67a81ffd2c6225ee38ebf644e7963e35b09e2e88b0d0f2b4ab38d4b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/C6_top50ml.nii.gz",
+      "sha256": "ec91a462aa1e42fa858131e36e700d66b79d0cadd66c852e49e3972a04a035d2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/E1_map.nii.gz",
+      "sha256": "8cbebba36292439a89d3b18213de7c2daf94077bb8793f0c83870e266ae1a03a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/E1_top100ml.nii.gz",
+      "sha256": "c730b1c00041d98b5a7f99af0e7eec5c1be934453340d6104363fabb458f759c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0007/E1_top50ml.nii.gz",
+      "sha256": "5f659f9e117821afdb6a491576e32df8bf3ed6d515709c587e4464acd5bdbe5c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0T_map.nii.gz",
+      "sha256": "746b5107dfa3db646838abbf488140fb6551c5de02a7bf8d38fa20589bdde4cb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0T_top100ml.nii.gz",
+      "sha256": "3cf0ccaee699a4724675e23e36add1a456448968ccf562c147f36490e3ae3afc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0T_top50ml.nii.gz",
+      "sha256": "676946521935afb2c6ea53bf58b102a20bccaaa40e8c52c33362d5dc9c36676a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0_map.nii.gz",
+      "sha256": "1b8e66c6a526748b59add31593b0165298a46b8aadf3a619156bdd75126fd89c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0_top100ml.nii.gz",
+      "sha256": "754832857a2226ee32aa30751b0a19fb0a35bec1ba2b0e5a81c7daefaf406dd9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C0_top50ml.nii.gz",
+      "sha256": "9b3248acc68178b8f955999819e197aead990eb81fdd8d56e25ce6552a527599"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C1_map.nii.gz",
+      "sha256": "53ee87fb46f66066b140d5aa164bd5fa696421e5bd9d79f78860163c890dbda0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C1_top100ml.nii.gz",
+      "sha256": "64e56536c126f218cc68bf18f7ae6110172378c48bd4595db53002ed55585c9f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C1_top50ml.nii.gz",
+      "sha256": "40904ddfe9564686b851d6df3adb31af2466601b49bb8f418ee164b661ec5489"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C2_map.nii.gz",
+      "sha256": "51824f3237296a9db15deed6468b415d94f24eb98956a286672bcf780b3ac012"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C2_top100ml.nii.gz",
+      "sha256": "b4b03add6609f76c5d78bf818e168f1ffba39be612d133612ea132ef474366d0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C2_top50ml.nii.gz",
+      "sha256": "f1706641a94ee5bda0e88f5486638bda2b0ff909a333e9e9375b75d97b7c25f9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C3_map.nii.gz",
+      "sha256": "bfb8f417f8c85cbaa2dbba650b35e4961fa3d507c39c9b88bae8ff170a519c52"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C3_top100ml.nii.gz",
+      "sha256": "3342df38a1ba46aa367e881c9b428e6a707bf257d943f45695a3e0e12e36ccec"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C3_top50ml.nii.gz",
+      "sha256": "a2aedf1ac36938270bf4f28efe5e3d08c616a31e91e36acbf18376bd83b1087d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C4_map.nii.gz",
+      "sha256": "e5c211d755434322e8f44c4aaedc2d4df90cd8a2f289f46581eb206dff2b52f1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C4_top100ml.nii.gz",
+      "sha256": "fb8566aee1e88eddd4ef9bb845a08bec44f5fcd460aba433cb29b8d61a48e9cc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C4_top50ml.nii.gz",
+      "sha256": "247b4b7b8d562ccfa4e51cce849b40fe7435135904bbdd8ac6c45a20328f4a13"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C5_map.nii.gz",
+      "sha256": "fcce5d4fa61c903c518dc1fc0ab040325f15d309ce0feec186780847112d4f02"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C5_top100ml.nii.gz",
+      "sha256": "19f177564ac455f331ccede0c5d8e385c253b72e862256a7b8d35822e969b1ef"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C5_top50ml.nii.gz",
+      "sha256": "429fedecbc61d2e5033aae040b26c3196131afee5e89422ea799a6cdf7ca347d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C6_map.nii.gz",
+      "sha256": "efbf20c08879314c497fc041d9c0256fdb21d491207249ae1bb2796863829409"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C6_top100ml.nii.gz",
+      "sha256": "5eb89851455eeef7a8930c45368c8ba922f66d4015f75c746c5e4a8b3a141b2b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/C6_top50ml.nii.gz",
+      "sha256": "44ca8711c52a7de928c85a351d2f356588970a6e924be982cb7f79d64b53cfe1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/E1_map.nii.gz",
+      "sha256": "8f458a059563325ac932221d70c293271a5ed6f5405363470f33bd04511adce6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/E1_top100ml.nii.gz",
+      "sha256": "39d6afa3f9984b1e0db1faac53f43032cd824f4436383fd72499b31a4e2e9157"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0008/E1_top50ml.nii.gz",
+      "sha256": "e5b24c839e982f263a7c082b2a3688cea2f699f30f27f4b48fbac912cf4f8762"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0T_map.nii.gz",
+      "sha256": "94aed31034edc65b6c03f7dabf61ad79caba4806f16f21ce5bb775eb76f4f7a4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0T_top100ml.nii.gz",
+      "sha256": "de27c1925530ccb665fd7e0fa47f3f706de4de87c5947f0ff385cd357c95a8c5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0T_top50ml.nii.gz",
+      "sha256": "b5c1ae99f8ce0a78b1f894dccd6000f7ab88ae9e8d3c67074c55e9243b949a70"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0_map.nii.gz",
+      "sha256": "5bdd25b6067ef2ac29d562dad1e4ee367291974d52f84c021131585bed88f3eb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0_top100ml.nii.gz",
+      "sha256": "e102fe88396c86bca6c722467daf4d44918996ce27a1afda88137bbc531af989"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C0_top50ml.nii.gz",
+      "sha256": "5ce2257d9b904646a1f0d68aea7a8efd1acf7fd1c603dcaf32db1bcfdb71decc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C1_map.nii.gz",
+      "sha256": "d552cb2c2405a42d25ad9187b3fc5c1e516a44b0bb376f1e7dadf7f2e607fa8e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C1_top100ml.nii.gz",
+      "sha256": "988c63fd48442d09eb67b2cfea0b8b5a617e462e70ec36c6b21be22e98f4ff1f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C1_top50ml.nii.gz",
+      "sha256": "351b6d6e67b88d2fbe146011b1a4ed0d4bb0911422895d794b80ac980b98b4be"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C2_map.nii.gz",
+      "sha256": "49847b0bf9916c45c62285ba8dfadf7a706b77c547d7c61d4fbd4fe9513df1ec"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C2_top100ml.nii.gz",
+      "sha256": "eff35b72734b1c8b8f00a41a8a635bba86a08cd02d00d6ba02e87c2a57abf394"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C2_top50ml.nii.gz",
+      "sha256": "49b78af663ee49cf74159727c478b413bf7fad469f9d06fed9c149e41acc569c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C3_map.nii.gz",
+      "sha256": "42a2931993e722c8c44bc6a3912bb406405f37d3a24b1735197ae3aef0c582d0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C3_top100ml.nii.gz",
+      "sha256": "0c72350b8a6ef4a77e7daaf23190d7639f856ba435f831997ed3dbc7cf00114d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C3_top50ml.nii.gz",
+      "sha256": "1390443256ab3f6327eecf924bff2673d6a9c2ff83ae1e784efc793dd41c37e4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C4_map.nii.gz",
+      "sha256": "0fc1c62b51df3bea54d6d534155f62e57359356a4b55e25f4580d47496e13207"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C4_top100ml.nii.gz",
+      "sha256": "c303275477837e7de755b1c8a79a010c469fc942a7e2f9eae4bd92883e91e0ca"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C4_top50ml.nii.gz",
+      "sha256": "391d60c5b53057fc446a4a310273c30b335ada6eba03db26c52aa8064723e91c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C5_map.nii.gz",
+      "sha256": "446d1ac6e6b93dfc7804120e243ba9609b5253d0cd06c60d7f7a6ca3e45ce534"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C5_top100ml.nii.gz",
+      "sha256": "a9191e6e3d0c38dd8c02079954ac95059fd297245e965416d1c4fea3f6116709"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C5_top50ml.nii.gz",
+      "sha256": "800dcf946157465d20ec38866eccd6abd3cf380c96a69ef69873b33f446e614d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C6_map.nii.gz",
+      "sha256": "cac1f1366891b6ab970fad6869a8f474fcccf6f21243e61780f64c83bbad3c3f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C6_top100ml.nii.gz",
+      "sha256": "a31d89baa0633cee790c547b4e5dd0b61e9be480f198ca039213918b00318c6b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/C6_top50ml.nii.gz",
+      "sha256": "63a526d18a5d218c6a43dd1d31b3715df13b95dfe15dcd5160f83dec09e82d11"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/E1_map.nii.gz",
+      "sha256": "e7f4380992a517256b2bbb5041ec36404e2a0d3c13850535dd5c2bdd0fa6928d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/E1_top100ml.nii.gz",
+      "sha256": "612df87589339a68a52266a969bc05c37803a4eb158004b64fcb8c063bcc0203"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0011/E1_top50ml.nii.gz",
+      "sha256": "e2e27ab56d652d59761aac030fcffa6330a07ee38265652b64a6adfdae67ade6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0T_map.nii.gz",
+      "sha256": "7b4491be1b30fef1703e4fe3fef208491b2fb486baf7d2d02c0a38e31e2b85d8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0T_top100ml.nii.gz",
+      "sha256": "2a9ea66b6d3bc8724c73f5fe82991508d930019c061505b4d15eb6e71af5f55e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0T_top50ml.nii.gz",
+      "sha256": "dbc1ce275840a94c77708ea04d16d7536e4fc06ec6616407e671b9b9d9da1eb4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0_map.nii.gz",
+      "sha256": "9e4e07b96754ad6dce8cae08969993de5b5f570abf8e84a288053ad4eb043322"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0_top100ml.nii.gz",
+      "sha256": "ea9a94950d8db1a6590f86a50f253c4707d0b434c9daeb7d5632c1a06c051729"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C0_top50ml.nii.gz",
+      "sha256": "140536c15b097efc5246f7977f03248550a6d99cea9ad50ba2ca76f0cfdcbaf4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C1_map.nii.gz",
+      "sha256": "7151e55477810bb0436115ea096a01d357d65af4d79f1f11dbbf56297a8cdd87"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C1_top100ml.nii.gz",
+      "sha256": "06128cb6308bd185e9b1622471c6c5511a0d2ef6ba4cba534c6dd1a187f26973"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C1_top50ml.nii.gz",
+      "sha256": "a464531b7170f35ecfb1301ca72ed6dfbfa3a50b46750e73fb6ceddf655852a4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C2_map.nii.gz",
+      "sha256": "694a3dbe9a7a230bfbbfac2e0a64ed6014c40cdbe6c43cecd972e04fa23b5c1b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C2_top100ml.nii.gz",
+      "sha256": "4be698805c3f3dd93da1f86a8cad80195ba3eb162240befd85481c298993921d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C2_top50ml.nii.gz",
+      "sha256": "4ffba484d4744f7a0df47f25b7dbf10001ae82e2c477deb6efbaf59952c5011e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C3_map.nii.gz",
+      "sha256": "e09370632e374b3bf5b72c6aa373d695ecac7ef07bb7a1bf1d5f82da2e441803"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C3_top100ml.nii.gz",
+      "sha256": "97814e42cce6a85db5a03e8a27aa275308710590e4af0753f1bd0bbacc599695"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C3_top50ml.nii.gz",
+      "sha256": "71d3a2e8d9a703acb5e37f1292075a912888f9e004f53dd97b8ac082c9eb6f7e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C4_map.nii.gz",
+      "sha256": "1757fd19c23e924ec52809ea5d273d0850156f7cf2a0bab13cc651dcc0e42241"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C4_top100ml.nii.gz",
+      "sha256": "355736bfd4b3c8374e918d97668f239ead02aa3508578c1693b8316d4c6431ff"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C4_top50ml.nii.gz",
+      "sha256": "2bfb9a151b2f7149412821b607a0e40c99bc1871ba955655f2a148f47dff1b81"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C5_map.nii.gz",
+      "sha256": "46956fdd0ec82becdec79810dec520c42f54169b07d11f2b071763982f660ae0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C5_top100ml.nii.gz",
+      "sha256": "c164bee6e4c6c830ef02d10913ed8fc401de8d2b8f77935cbe7a32770b315a65"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C5_top50ml.nii.gz",
+      "sha256": "fe5011dd2c3f06fd0ca44be419939b9b8735851afd0c949471287cea6ae92d7c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C6_map.nii.gz",
+      "sha256": "081d6152f2b0464b9245b8a164f183de153305fc4afb5489f4d31c2c2a165648"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C6_top100ml.nii.gz",
+      "sha256": "206c06294ae22a0de164031fd735228061031f56ffc9b230a3a11fdc9ef11909"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/C6_top50ml.nii.gz",
+      "sha256": "c82c5c8fe9a8a89d064e5b66671e880f1d0464610416ae1efdec94b59a7cb728"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/E1_map.nii.gz",
+      "sha256": "3b6c49075beda26b7a87c58ded4d40b42bed3cb5ad69a363fe576a14e2ac2062"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/E1_top100ml.nii.gz",
+      "sha256": "f8564782bf444a00bea2f1dfe1a0734251b29f8126f6e6386eeabc97a2317e8d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0012/E1_top50ml.nii.gz",
+      "sha256": "37c1a11b2ec940930909e9ab9d5a3b9272bf13f828eb434f67bd344fcc7b8890"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0T_map.nii.gz",
+      "sha256": "be4336d787adda0dc31653848828d313e085f9b9c4882fc841616e43567d0ef7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0T_top100ml.nii.gz",
+      "sha256": "7cd332e1cd60007aae505e040e038d4480bfdd50277c57e224ea4053848145f1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0T_top50ml.nii.gz",
+      "sha256": "84a4b1f524d1068dec98b8a4f152934cacaa1640e4ce35185db38dc5cac632e2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0_map.nii.gz",
+      "sha256": "50eb110077e4508373c036394634221c623c1d5e9871426c821827655153048a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0_top100ml.nii.gz",
+      "sha256": "edcf485c65d63a9fb561121dad859d9031620da0cbde547776eda99325078896"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C0_top50ml.nii.gz",
+      "sha256": "c8be3d21524b79522a4a25e42ccbe5ca89b3f1107ba047ab3bf1190e4fb85101"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C1_map.nii.gz",
+      "sha256": "e206cbf7bc5e084edd6645004708ca393df12ad38d9292f7d9ccc222cee6a580"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C1_top100ml.nii.gz",
+      "sha256": "54e2e99085586e5eb8f7687860ad851c980c8b9e5665312451d581e93f53e924"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C1_top50ml.nii.gz",
+      "sha256": "1a35c94e0ba64af857fca331aa1802ff5bfff4b2b5c921e7a3a1f4ba8092249d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C2_map.nii.gz",
+      "sha256": "a64a71e5329268f3947eafcfb7ffe798f2db1932cdacad87baf15dc52cd6044d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C2_top100ml.nii.gz",
+      "sha256": "5e2240ff0e953ce14a8b27b25ced9d3a0a4e6b1ed479894051f44fb2c857bd70"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C2_top50ml.nii.gz",
+      "sha256": "1684faf85690418f3d8d1678cca62837dc4863c9e83038b084ab88ed7b893bd3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C3_map.nii.gz",
+      "sha256": "3773bf06ddb702be65d718e7e673d8aea0cf4a053d2d494f29c538d56265580f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C3_top100ml.nii.gz",
+      "sha256": "940ea2dc25ef6abcc5bd421450e04206b525b26b6304b557a18faac32f7dcc4e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C3_top50ml.nii.gz",
+      "sha256": "5337ffaf0776e042cc268913187cb671c04584742748821ebf218f903e1c042f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C4_map.nii.gz",
+      "sha256": "7570eb7e62ce0a01894bf3d11362996b804a217aceedb4877309aa702994e2cb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C4_top100ml.nii.gz",
+      "sha256": "3f4b583b9f0b85224d9f5a2fcd924d26cdd343acc2c31c5a246a56189d047035"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C4_top50ml.nii.gz",
+      "sha256": "989f1258e9e46cd191ddddc2fd92ad2121c0acdb825df81e2a6e870f2336b602"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C5_map.nii.gz",
+      "sha256": "e3ce2b1e4cd103f6e42f2c76661508db9a6cfb38c9c9e23ef2e86785928b2184"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C5_top100ml.nii.gz",
+      "sha256": "54739efc25024ab572c23ff4f3a237192ffbec4600dff0c20ae0a1e87d3ca390"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C5_top50ml.nii.gz",
+      "sha256": "d91c689b2682a594b3cf2b19aec8a76e2f4c6e82e0d2bb0b8669fc4612479eb1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C6_map.nii.gz",
+      "sha256": "73951e06190b8f496114506b17ae951b191a87f480dc007c5e463b01f3e74428"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C6_top100ml.nii.gz",
+      "sha256": "e4188ab13523fb40ffab86ff87a64a8523f415aa1ed12737dabc48a3c06e42b0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/C6_top50ml.nii.gz",
+      "sha256": "04e483c96ce320e5b398f94e716675638411527ed6d0d2c943458f4b4d5bc4d4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/E1_map.nii.gz",
+      "sha256": "3bd474e4ba50e34e011b9582ce13109aae7a008be182cc3a019f2af541b3cb49"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/E1_top100ml.nii.gz",
+      "sha256": "2981d3836c33120005d89351b78e5496c91fc3049b0ad3a1f2e58b62cb44e010"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0014/E1_top50ml.nii.gz",
+      "sha256": "b90eb98add7508bf280b751087b2cfc8f644443348535b3ac139c02e9b216d09"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0T_map.nii.gz",
+      "sha256": "77db4500ab14a1013982c962b6afac94a1f3b253861b64acaf855f05528153ce"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0T_top100ml.nii.gz",
+      "sha256": "687c78f033fd250a519404dcd6b0e2e84517da88594c3d152fcd48c1a12024c2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0T_top50ml.nii.gz",
+      "sha256": "d4adc0150060c29f4d0cba3159e0012dfdba94611de92b8981d5cb23fde8bf1d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0_map.nii.gz",
+      "sha256": "6e695b09bd441070ad2f3d19d6eaf665a883ba2a9ea8e0ef9ae2e99864f4652e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0_top100ml.nii.gz",
+      "sha256": "ba775098dd9769c5a690fbca2a0c789d228968b851f4b1e41f7c802d97b09149"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C0_top50ml.nii.gz",
+      "sha256": "b832bf5dda19368bd773f29170337f7486c9c2a86fd45fb3f8b5c1fedf632e82"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C1_map.nii.gz",
+      "sha256": "0d5ec7e370bf0ce85d3a0957a98ab30b8ac2a9d8177992418c11357a7ede2493"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C1_top100ml.nii.gz",
+      "sha256": "5a56d870f69b4e0228daaa786f77904a3e477ad35231b1872b56670245cf0add"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C1_top50ml.nii.gz",
+      "sha256": "693a4b5c40f9ddaf511b07585aae7c0061548628bf7048aa6bc5b42540ec77fa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C2_map.nii.gz",
+      "sha256": "3128d3da68770952bd7688d5b33d6dfa7a70c5cef062b8d635f3a6247fbe265c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C2_top100ml.nii.gz",
+      "sha256": "9f7f8ef4b696dd442ed6463f80077b401fea789d8fb5bec7dbe7e3ffbb69de93"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C2_top50ml.nii.gz",
+      "sha256": "37e54f51103828c9c1e162b544c74377a54efc3b35a80f6a8023bc81bd876986"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C3_map.nii.gz",
+      "sha256": "5b384950a38b370dbc08e605316daef04a71557b7be65dbb2b540bdcceb6c935"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C3_top100ml.nii.gz",
+      "sha256": "72b961bef2fbb85151b72aeef2452e8b5ab7228143c61deba9de91cf559b6da1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C3_top50ml.nii.gz",
+      "sha256": "09a0957b2da39f7ec2647182484538c5d7c2c3b442fa207176e440d4e99b937d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C4_map.nii.gz",
+      "sha256": "669190c130d0b39fd0fb50312b9b7a2d2ee88230fcfc26a4d0a068a5c218e9a7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C4_top100ml.nii.gz",
+      "sha256": "fdb48457b81540f6035f853d1a952915f5e4f076a651525dd44e3b0c18fa71a2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C4_top50ml.nii.gz",
+      "sha256": "2fe00546cbd9e9c31c6dfb0d553548a91bf3ef60962acbde805ac1389210bfdf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C5_map.nii.gz",
+      "sha256": "0fde626b7a4ce80a763d68ad0cbb7e3816dfd3386b86db3599d581393973fca1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C5_top100ml.nii.gz",
+      "sha256": "336a7b2e74ce7252fb27cfdbfe84a376efadf231e225648ff2ffade387fd158b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C5_top50ml.nii.gz",
+      "sha256": "32dd4715a11f0ac66f0a5ece3173914a1d864d8d9dcbd16e453096bb4b22a1a7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C6_map.nii.gz",
+      "sha256": "7af5afeb508f2ba8d988090bc12852d30ab094eb4b34c68e9f2411b5480a50da"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C6_top100ml.nii.gz",
+      "sha256": "6aafa1685b8bac8e54f0468f0be74c5c8e855c23b69bc78745840324d6bb013c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/C6_top50ml.nii.gz",
+      "sha256": "70369396219bdad4ee459653fe64ff549d865efc906d48f2d885e1268cf1de89"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/E1_map.nii.gz",
+      "sha256": "44b819a5e0a3c21195d91196239fbc398fd3e11347ff151ed079968106551519"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/E1_top100ml.nii.gz",
+      "sha256": "58feb551611245153fa15e1ff201a73a250bf187fddbd108498e8c605e1cad60"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0015/E1_top50ml.nii.gz",
+      "sha256": "1a6c0d105b6080d826255f456f32ef97ec05c0f1fe6720605221108fb7f28301"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0T_map.nii.gz",
+      "sha256": "0e7a9cee92da52bbaa69e7575a6e5b1531d466037b4b3b63d38aac73d726b68b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0T_top100ml.nii.gz",
+      "sha256": "bf9abbc55badfbf3cac1505994aa992f9ec236a26425977ca572adc83372960d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0T_top50ml.nii.gz",
+      "sha256": "e9292775d16dce987958d126a79091be1362e1d21076654a1516bdc408a0e389"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0_map.nii.gz",
+      "sha256": "ac2b860acf2d9530a06c20e55414c69adf3d2aa229cb3ffae13b629e52606beb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0_top100ml.nii.gz",
+      "sha256": "80fe094900f21475fe3465ba3b1ecdc56d0dc939dc35df0551368e452ebb3994"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C0_top50ml.nii.gz",
+      "sha256": "89812b0f9e4faf85d9534e888370499898ec23b2080909386775cd3e25eabb98"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C1_map.nii.gz",
+      "sha256": "2959ab7c7e3055eef81a4e7c83ef3b3e24de85fc2305179fb6d181c1cfa4ff27"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C1_top100ml.nii.gz",
+      "sha256": "d20dd22aee2625af595b6bf1e7cbfe011a84de8cf303261905c2f3ec441e7ee4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C1_top50ml.nii.gz",
+      "sha256": "937b3ef810f4d7842f8b69dc7ea58f02f484eb77cc2dc0cc60cb7aa95651c79a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C2_map.nii.gz",
+      "sha256": "c0575dd3be42d46c9afdbf737036469a4def7baf1b204f29a17ac8600f62b650"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C2_top100ml.nii.gz",
+      "sha256": "1d6028a84baf8613871c93b3e37b34d83ea80fa8b4dbcc40d95fefb1bde57ec5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C2_top50ml.nii.gz",
+      "sha256": "b20a72e4d9380f57e1299bbfe20c9370a460fe1a071a58d087e85f26c280ff72"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C3_map.nii.gz",
+      "sha256": "bca6145b12db33ad860b151d3e1f5dbc256b54ea9e4b40ae170c7b45c6bc5429"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C3_top100ml.nii.gz",
+      "sha256": "ad9e4d2fe1573d7ec6a0f4a5dc61adc6d96e9998760cc72f5c3d414a4d083730"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C3_top50ml.nii.gz",
+      "sha256": "44f67c62e8e6e7ded3fdd475249d7e22fb9fa0b4287bcbc28134ec5ecfc879c3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C4_map.nii.gz",
+      "sha256": "46aa9382f1049f5b73709008ace0c22b9c33f1bcf3ae283b7076d627e8bbd1d9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C4_top100ml.nii.gz",
+      "sha256": "279bc2637f60dabc2aa8b541337fee43e25dbf8f985eda61d0bc6da1440e7a52"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C4_top50ml.nii.gz",
+      "sha256": "4659f51599fc9481374416e34af303c157c660fe44a47bf34bc6a4c316f7b25c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C5_map.nii.gz",
+      "sha256": "0b3db4e443fc48ad20e1d1b35ff13f78ae009843751b781b61e86551e926b524"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C5_top100ml.nii.gz",
+      "sha256": "5955ae90ebbf1d86e3b28ce1d48ec66a13a93e3181d19220b5a6bf0fbcd35fb4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C5_top50ml.nii.gz",
+      "sha256": "b07a69886992fbd90f578b19c367e7e73f460d23bc5de7750c4b831ee7a50220"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C6_map.nii.gz",
+      "sha256": "0fbe5684ffd62831e2ac391bc687015236b8c63c6dc79311e2887841cea9ddc1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C6_top100ml.nii.gz",
+      "sha256": "6e53bea5152182bfdf6d4ac1f92b5c2188b2725ceeba24c229957ad53a0a39bf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/C6_top50ml.nii.gz",
+      "sha256": "581101eac2324258e1fc4631fc606936de9ee77489042c7c650c9a8cbcfcbecd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/E1_map.nii.gz",
+      "sha256": "d75a2cb3b07ba7fdcae4a6df57a939a825554ac1dd07ff52a7ca6c37a8bc2947"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/E1_top100ml.nii.gz",
+      "sha256": "2f683559c8b09fb38c27da55f7625b984d241afcaf96e41e1aacee72b3c825fa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0017/E1_top50ml.nii.gz",
+      "sha256": "f91ea1fc0523dee48a7cdcd83ea3b682b5d6c07563ead39ba3e3f0bef4760f43"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0T_map.nii.gz",
+      "sha256": "e7ebd13cbf6b1deaec7aa778e5575851a4a88abb78365afed8c971d4807e5d4e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0T_top100ml.nii.gz",
+      "sha256": "f6c155420ef6cbcb4ea20b4bd18526a58e685e77ce9dc80fb6e364927b288bd2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0T_top50ml.nii.gz",
+      "sha256": "d45e35fa184453115ce36aa27031794f0a961c2916a61623c2fb667251608d08"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0_map.nii.gz",
+      "sha256": "c452a3ad899b9c29266e1d75ea629bd9873be7d028ae37cdfaa114e7ad04c870"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0_top100ml.nii.gz",
+      "sha256": "b230535151ed43011731ed9d43adbef545e7d8e90e5be20e4537024493c7502f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C0_top50ml.nii.gz",
+      "sha256": "a4d9d2335b44dabf42003189fae2c38d1ef956eac4174c7db37c6e8127079a8a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C1_map.nii.gz",
+      "sha256": "ecf5423221626e8195d50beffc496d4ef77d852b08a35b9be9f0f9d24370b14b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C1_top100ml.nii.gz",
+      "sha256": "19b10a8279be03ba7a29ee24d3bac2691d0e4a1c518888781118655e4d3a0f1d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C1_top50ml.nii.gz",
+      "sha256": "49541b5c1c85b99654de8c72dfe9de2c6cc06d1e142b39cb739c6d65ced13beb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C2_map.nii.gz",
+      "sha256": "44c83078e4929a8bd8c0bd4f111687e4c3931bd74b0d5c18187ff3603c44c25c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C2_top100ml.nii.gz",
+      "sha256": "79ae95b3cfcdc42ca14ac1be8496ab493e58e36c03966748d625549a08c5d367"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C2_top50ml.nii.gz",
+      "sha256": "014d348f58ec17e67048490a4e95650890af51779780c1f6fcb62fc5736cf6e1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C3_map.nii.gz",
+      "sha256": "471c2939330b47fd5fc626f2b900f89bceae5821e21373aff0812deeab850f33"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C3_top100ml.nii.gz",
+      "sha256": "c6cc5c53d1a19ea84d41539f1d8c8ad9e4fbff4625f950f1b5daf42ae9f8836a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C3_top50ml.nii.gz",
+      "sha256": "3ef628004ab01bb06b4e3b7b66a28c45397e7e27e523bd73a86f3c992316c017"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C4_map.nii.gz",
+      "sha256": "171e059107f946c1f7339d7414bf1745d7545419b6ced7743df16f61c66e2d02"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C4_top100ml.nii.gz",
+      "sha256": "43eaa35bcab9386e23d40208a2b6390c0b1c0abff7c20f679cc563b1309336a7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C4_top50ml.nii.gz",
+      "sha256": "b4f972c03dce40eb95eb788042e3c927e78929fef26a6f2feba3f44eb950628c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C5_map.nii.gz",
+      "sha256": "aecb230ba6c277318641aa2ec9f87175375a12fefdbf508218d07f51a91e9d3c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C5_top100ml.nii.gz",
+      "sha256": "8b163ce18b01be492cc5499594306957ab48be4a0ad652e5f0ec38804666cb60"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C5_top50ml.nii.gz",
+      "sha256": "3681429e8041074354c989f67be97afdc53ee7ea47611ee0d8055acd317b6331"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C6_map.nii.gz",
+      "sha256": "87cb329ee9680a3b327d1784216e9e90310813045ca183a7901f71a74bbcd759"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C6_top100ml.nii.gz",
+      "sha256": "cbf6f9b4d4b6ae07dbefd8ef3719adcb88625d3c2995de0e489f28f4a592a844"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/C6_top50ml.nii.gz",
+      "sha256": "6c269a32393779de325afaa21997d6e6f2e83fdbb8ac04c82fcbebd6feef05f6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/E1_map.nii.gz",
+      "sha256": "484e01fd3b3d1d7044b8619e1926d466f60be2a51814a5ecb2a71eade93620f0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/E1_top100ml.nii.gz",
+      "sha256": "bf33677be03482a520568e6a333de7cd6bb7b86390fed30318591fbc2611f140"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0018/E1_top50ml.nii.gz",
+      "sha256": "4435f1e7aeedd667c222c56bf744d6550ea385634c2df147e83cba10dd9023f2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0T_map.nii.gz",
+      "sha256": "c219f3ba91ce25ba57b8c69ae63e7b73521e56b58a2393887751a3c5b3bb05a0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0T_top100ml.nii.gz",
+      "sha256": "c1efe5f9ba4cf9ef404f3f2d2861b384592000d4865b81f2d78c8414f5785d20"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0T_top50ml.nii.gz",
+      "sha256": "469efe24fee517ec630ab16283446cd0401d88bd353599cac1b9788954569087"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0_map.nii.gz",
+      "sha256": "b044cfedf0133843b1b6e7622932ffe8d3318b4db8291636ebbe0131b5b811ed"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0_top100ml.nii.gz",
+      "sha256": "226425a4a756abbeffe717e38056af139861bf65596d9e99824d770577ea5be5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C0_top50ml.nii.gz",
+      "sha256": "ef60d354d55ca39ec4f02f1a8fac57b04b695601143c0bdfa5ea8f697df243ba"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C1_map.nii.gz",
+      "sha256": "62e1888893debd503cadc7bdd18dcc7c2b15834cb2f1b743011f925cdc4ca400"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C1_top100ml.nii.gz",
+      "sha256": "43511ee4c9e64344287c5aa306b604d1a72ce4bc2ccb0eba29ba93b1f7cac269"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C1_top50ml.nii.gz",
+      "sha256": "c6ca72e2c65f9ed5ad2a69ada0bdce75f189343416c61f651fc34d4b846d0e96"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C2_map.nii.gz",
+      "sha256": "db7b591256cd1f6308ecb5a2b45f98c40cbab7ff378544bd68334492316e528e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C2_top100ml.nii.gz",
+      "sha256": "e7a3f0a5b504f3b544c86c26aaaabaf9256a7c978d94b58d86feee1f8bd6c972"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C2_top50ml.nii.gz",
+      "sha256": "77ef98a3eec958457cfe279c5a3ef1360f1628ab70acc0190ae914e8e0836396"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C3_map.nii.gz",
+      "sha256": "cd518aef6ad9e1f8266d4986157919f3e8988f617bb58e410f81a0713c33ab78"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C3_top100ml.nii.gz",
+      "sha256": "0ee4341fc26247ae67a317676ad26a7f75345a7a042a514c53552844599ae1d7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C3_top50ml.nii.gz",
+      "sha256": "b43e97c7f4bf3f2a69256e8c609347f435bf83e640c379d59289b8e3e04adacd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C4_map.nii.gz",
+      "sha256": "482437900c71b4034714371feb918ff13c4da8e68656cc26c1ceed86429f5afd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C4_top100ml.nii.gz",
+      "sha256": "bfba2e12ce07eefb6b6e34f86f773f9f6660648ef7efd3fbbe790ce8b59effff"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C4_top50ml.nii.gz",
+      "sha256": "28bd316527d6ccd8512d25093793c52f8032516db53c89dffa94b4543eddcc9e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C5_map.nii.gz",
+      "sha256": "61239d3bd5071b888e8204c3285b8604e05dd9f3a1fce0d6eaed374f0877a402"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C5_top100ml.nii.gz",
+      "sha256": "eabbcc711817823eaeabd692639f126b7f984cdb21daf673c91af0ae9063d0fd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C5_top50ml.nii.gz",
+      "sha256": "c02dcb5545454e6c81edbffbee81684d0115f48a3460e465391324baf87dde3a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C6_map.nii.gz",
+      "sha256": "691ecf6eb51b8e4f513e01930f8a0eada9a2084fe1f97d43363920d8e01debff"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C6_top100ml.nii.gz",
+      "sha256": "217ffd9657598bd184e2377e0ca8015c517202bd69b71f8ec29ca8de0c090375"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/C6_top50ml.nii.gz",
+      "sha256": "226051dc8657f85c16dade6d508c2b8de66f3bf1bb835e6aaa42c506cc56fd8c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/E1_map.nii.gz",
+      "sha256": "a66b605a91765a5893790d87e62eb93192accc24a3b3f56dc4dba715c9d520da"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/E1_top100ml.nii.gz",
+      "sha256": "a3b5dc014dc0d9dad9a8b6d507c5f7cbb71db360f4a3c1831db2f54f07c9ec9b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0019/E1_top50ml.nii.gz",
+      "sha256": "331ae1e35d5df2dd5e4c9f51d3acfc055a857969593469930b51699cf02a2ef2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0T_map.nii.gz",
+      "sha256": "4d1eec71bc6ab730c78daa98e3e7760114a780e5bb0806f2bc5a97df62b37a3a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0T_top100ml.nii.gz",
+      "sha256": "97ac3330c1317f97533ddc7088d292dfee93be7e77c7c5094b0571011517d636"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0T_top50ml.nii.gz",
+      "sha256": "2d47372cad187feb137390aba1230428303e30987e10c0f97be3751a40daf8a4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0_map.nii.gz",
+      "sha256": "69c5f65c1c7adc4020e098fea5b61e061eed656713bdaf979bde4199c005408e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0_top100ml.nii.gz",
+      "sha256": "f748e6d60f4437153b360117925d853de959fc6750987cc646e8451481ac078e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C0_top50ml.nii.gz",
+      "sha256": "2e1e399b3cae294dc6d235b93183779db74319d6b4a3847855ed347fc4c4b81f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C1_map.nii.gz",
+      "sha256": "898ec9ba0e83adcc7ab02169819b844bea28b6837ed877c9410c825e49ecb196"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C1_top100ml.nii.gz",
+      "sha256": "3192fc82adba083dfb0785a526420e9426dc84f75df61015a42401c70ff6ea2a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C1_top50ml.nii.gz",
+      "sha256": "8faea67d06b41cc6f67af3c161a960e3b80bffcb1c2c4f3f5df9e31113600f92"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C2_map.nii.gz",
+      "sha256": "b74a55221a687e94c1ff40bb79ef028bac6cd7c673de32819c59c6ba0573d612"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C2_top100ml.nii.gz",
+      "sha256": "fa02594e82f93b7305d28f673d2fe3ba67c90b6a55a1142225c3fc2672679d73"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C2_top50ml.nii.gz",
+      "sha256": "c4f542005dd3224855dd7d8fdfbc128efd1669d2ac141750daa66024330fda38"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C3_map.nii.gz",
+      "sha256": "09d93ba0d1a321d573babee255a87273674f34bb69fde0edc6e831a40a14172d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C3_top100ml.nii.gz",
+      "sha256": "f230d405d08d995b601d788cf43f7c4aca8ad5381db535f149afd4f7fb3cfdbf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C3_top50ml.nii.gz",
+      "sha256": "2f3111830b12ff0fd2631cf9c669b5693c2ae390b71ad65f8512142db38f1fdb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C4_map.nii.gz",
+      "sha256": "4f782da9f13e2bea4cde1d8251702418b61ad2a8691159c1c94c8f00bb14ac0c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C4_top100ml.nii.gz",
+      "sha256": "df7086230b811061441b383cccb02de2a63fc21463a005c74271198f51e18b5c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C4_top50ml.nii.gz",
+      "sha256": "71e69ed50f0d08ee41acf9aeca40e6852e79d34b5084ca72f38386819c355206"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C5_map.nii.gz",
+      "sha256": "3a4a9392d011a928632f8172383c10f826e0096198b8bc2f0939d18476f1205e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C5_top100ml.nii.gz",
+      "sha256": "73903aa196dc82df7317d03ee69232c609f0f555b9f539fd2e480dfbb5ec5448"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C5_top50ml.nii.gz",
+      "sha256": "d6d42c295973fa37da779f8a0bf904669cdb7f494aec4ae600b7fc0efddf5822"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C6_map.nii.gz",
+      "sha256": "e1ddb6e76bc3353bb47ec6f4109618ef9b106c375344678e3b46bf896accfc5d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C6_top100ml.nii.gz",
+      "sha256": "e92b2240c9ef8b11269a86ce416e2b47e2432983ab92b1e58735e4e22f01f7a6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/C6_top50ml.nii.gz",
+      "sha256": "3b17c54fca8cf0c6f2c921c733675cda786ee2f6815f4c56d78b759ceb09d9c6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/E1_map.nii.gz",
+      "sha256": "7da8b794dfcfd3a853118e82d11c06d15ca16338246fab8283f31e418b7dedd7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/E1_top100ml.nii.gz",
+      "sha256": "2012448329192763c9a28b6887392ff8469b89b177086f9040340100d6a828e2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0020/E1_top50ml.nii.gz",
+      "sha256": "be0fdd6853594c584ffc44d59ff401c6badfa8eb56d069962904bc8e720cfe98"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0T_map.nii.gz",
+      "sha256": "52f81e995af03b6f2678d6efc072afe90c93c34c69967f6f52ccc70735e1de17"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0T_top100ml.nii.gz",
+      "sha256": "1b36f0f51b67c8a882bf6e9b823df3b0b84ad0f43c5146d207f8c4548bb678ba"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0T_top50ml.nii.gz",
+      "sha256": "86db95fd0102e048ce4b2e39a2c7003c58a501bf2e0f7462c3755b71fc026476"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0_map.nii.gz",
+      "sha256": "c9c0bb0e274f9214defd9b52c9188e5cd10d40bdd1b8b1dd9d417481bc760411"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0_top100ml.nii.gz",
+      "sha256": "380ee010bd2614765ee1dee0238ebe58b1d56ce29d7c5ee199b9a327c11fcd84"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C0_top50ml.nii.gz",
+      "sha256": "5906894f12d119a68e6d40ae3e83c4f92aa63a33cfb163a2aa9d7c38019dfb54"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C1_map.nii.gz",
+      "sha256": "05dbf3c6b0dbfd78369c14d38266537738a22471b0d2ad7c492cf0fd902d455d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C1_top100ml.nii.gz",
+      "sha256": "45a9fe82198a6e0c1b189fbf3e3a199e74f9ff01ad818af80bd9d05870fe285f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C1_top50ml.nii.gz",
+      "sha256": "87f74fa1a11147fea99f171512d3f023b67373a393efc992f5ebcfc39ed0efa9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C2_map.nii.gz",
+      "sha256": "22f9fd6bb8a56faf086acd99f6025d986a0abc0593b846985c2b50bc55d13492"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C2_top100ml.nii.gz",
+      "sha256": "ca11267eafa282c06c322a2592adff444768a80498c12b56634fa0cf7d9f2744"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C2_top50ml.nii.gz",
+      "sha256": "db0cec957f32c4b53f7984f634b16b3556e1178c49dee2c5802a47653b5b405b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C3_map.nii.gz",
+      "sha256": "b18259b28ee5f5260deb5aaf41ca056e2f54edb8d72a342b0d455650618ceae9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C3_top100ml.nii.gz",
+      "sha256": "ac1d4d6c0071a3e94e0475a9a5c60cb6ebdac255f62fabba0aafb310bc6c7c1c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C3_top50ml.nii.gz",
+      "sha256": "5d99258259306177cf68d7e89ee15fb80f8de765c82a8aad63c26b62ebb4ab1d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C4_map.nii.gz",
+      "sha256": "e0004afdb25f1a1ac4bf89d2b33534aa1920eee9eb06d16107ab46a85b1c33de"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C4_top100ml.nii.gz",
+      "sha256": "44672a1dbd6a944c1f6da7be4ac64138973ad55915ee53ec5f0d3aa3be36ca98"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C4_top50ml.nii.gz",
+      "sha256": "94253498c481bba7c74dc8a4100830148086c2dc9c3148cb9e6a150238e78aae"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C5_map.nii.gz",
+      "sha256": "ad22c7fd8c68096438cc46f86fa601b07c0fb1c8071070af64926fba288f62a7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C5_top100ml.nii.gz",
+      "sha256": "9a26a398d977454600635b8c44e69336cacf8cfaa0915ec9c3cc25ad3ef1a573"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C5_top50ml.nii.gz",
+      "sha256": "0e41310949215530e04dc64acf4bc70bd1fc00d65b2549cdf2c7fdd4e7f4ac5d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C6_map.nii.gz",
+      "sha256": "176875688a09eef687a519c17d2ffd93b2968291e2e8d70dd8b8fd89281304d3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C6_top100ml.nii.gz",
+      "sha256": "b025b6666c99bd0af268001e811f641088ca254451fe09012f49629e1142c8f0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/C6_top50ml.nii.gz",
+      "sha256": "a200b91b395e9631de1b506b4fe02bcd4878bc6ae53748c0ef5eb47d609b1354"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/E1_map.nii.gz",
+      "sha256": "edd58245103c1220a03f2901492c11e07dc57b07d3231be83f579662d3882915"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/E1_top100ml.nii.gz",
+      "sha256": "9dfc780dc3aa6fb9f470b60853cce7052dc9eb89887db885c327d9f2510fc7d7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0021/E1_top50ml.nii.gz",
+      "sha256": "e14bd0b9be36d0adabb9477c172953a8787838b8db49c4dacdf7e14a4b83d3c7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0T_map.nii.gz",
+      "sha256": "6e892873fa8e63b0ba281d7b946037365313bfb22c0ba787fc522a243384bdfe"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0T_top100ml.nii.gz",
+      "sha256": "603e32fa482d333860ea8158d8ac43e78180d48f00eeab611e83f1b7a9f18366"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0T_top50ml.nii.gz",
+      "sha256": "41ef94cc5340c9225645532fe38adce1053bd97db96a8a5d773f82628e8f5f5d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0_map.nii.gz",
+      "sha256": "95972eef4e560d90674b921fe26dfca877d49de863795815b110c931d4daf6b8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0_top100ml.nii.gz",
+      "sha256": "fdb4fa31d537a31d066cafaf5c7dd6af3df5f76f342a3c754a1be2830241746b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C0_top50ml.nii.gz",
+      "sha256": "70a8239c7255a8ec8f414cfb44ca9d0e17a6c671546826401eb1140974a86b09"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C1_map.nii.gz",
+      "sha256": "e02ccb13f4bf42686546bf0f0dde159a421c492ce7352a6581e76f5ecfe4a732"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C1_top100ml.nii.gz",
+      "sha256": "bb6ecd0822b8803886259ad29474dcc304f3f3d40d928fe42924e8278b5b4b1c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C1_top50ml.nii.gz",
+      "sha256": "b4094bf75ba0b8a44bc7ee524e23e5aefa993bf10c7e5b4d248bc5c116ead520"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C2_map.nii.gz",
+      "sha256": "e64f62d9a1b1f5c4e745c9ffb304cc0958a5510bf18ccab6c0b7f04cd1b4c761"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C2_top100ml.nii.gz",
+      "sha256": "bcd4c4d0e3d96db5983c30ac1c6bb4e20dc4dd65f89e043cbcb1f2a6191b1422"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C2_top50ml.nii.gz",
+      "sha256": "8f7b66e803256be83cc58a1dfb03c033a1923b76287fa3feb1c15b1b0e481c73"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C3_map.nii.gz",
+      "sha256": "915154654b143408a63ef94d9ab3adf99420c8c1d54b7d384dd7a5eb3922397b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C3_top100ml.nii.gz",
+      "sha256": "4659c6c79be3d045741cfb1ffccdd95ec15bf9e4a3f148973c17fcb8a1823bdd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C3_top50ml.nii.gz",
+      "sha256": "cc2d38ed664e4a4f3e26ba586e3ec6c4f05cee7de46d4a7899b8b430c1320044"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C4_map.nii.gz",
+      "sha256": "a3d2b34ee66cad12b5b89ee6f2fe669d4519c246eea7af5b268f0273787bab15"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C4_top100ml.nii.gz",
+      "sha256": "e6af3791cbbc1992e3c8b25d8e4b5a3b15abd83b487f1c2cdaa4f314fc4163f5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C4_top50ml.nii.gz",
+      "sha256": "a98f8b6a3e6b76e01e7002a8738523c751b7bcdd49e5c9703afb392a60c3fefb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C5_map.nii.gz",
+      "sha256": "74c4865822e737dc525f18e28ed9458df4415672ecc659a5d49de86d1fe88b51"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C5_top100ml.nii.gz",
+      "sha256": "760050ea7c17dfb8218b3d56260b1a62218392986402683e1ae1ad2606123166"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C5_top50ml.nii.gz",
+      "sha256": "573928c04e4f2eb3c35245f4f53ab29e978715309187cf9f707eec9710d1bd92"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C6_map.nii.gz",
+      "sha256": "7a190beec9969b7af6790442a6285a020e56ad2b14ef6e1244449ff6e1d6ba47"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C6_top100ml.nii.gz",
+      "sha256": "233c5341e4e0b5cb226cbe46466f7acb240f5d6bc2d610223c09447f6afdde95"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/C6_top50ml.nii.gz",
+      "sha256": "0e3b3e7435741857409d0ff6b2072f359bf0e68b4ac6b21e427d63f24be6c8b0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/E1_map.nii.gz",
+      "sha256": "138fe29cbbe5432551e1ac19d9a3cac6868e8f96f65d36a7f4647cca6aa99381"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/E1_top100ml.nii.gz",
+      "sha256": "41b6f4cf6141647cb60f6bfbf54eedaa911dd0a0f00f77894496a1552c96c644"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0023/E1_top50ml.nii.gz",
+      "sha256": "130733d2281ad033f70ff591bc0d55a33b2eb7359bb59fd8f70f36fa6b0d87cc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0T_map.nii.gz",
+      "sha256": "e308a5c41dc4f6f0c1abc9f184327f9df311a0ea71ebdbf24281ebe6f2026f02"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0T_top100ml.nii.gz",
+      "sha256": "e343d60edaf5528a5824d1eddcaa346ccf6061327212995791e72c84ce7da1da"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0T_top50ml.nii.gz",
+      "sha256": "0d3286932082f8c18dfb7555175a12a50b8fb3e494eb2fab2ec364ff394319eb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0_map.nii.gz",
+      "sha256": "f5860aaa1d63f0d8802dffae042329488cbe5831c3544549a728e61f12505f58"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0_top100ml.nii.gz",
+      "sha256": "7334d076bd4a26de82509f076267510e7fffff08216f5395858cc9f9151c79bd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C0_top50ml.nii.gz",
+      "sha256": "bd4bde785ebae7a1630bc549cb1f342d0c753bd02a89d7efc3f31175f54785c4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C1_map.nii.gz",
+      "sha256": "634c5b047be8e63671494ce28ae64675003252d0b8ebbce1044def102975c9c5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C1_top100ml.nii.gz",
+      "sha256": "b62609f8348af2b27fc9c159ca080b7d01a502c52ed3a62e713624a67959a7da"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C1_top50ml.nii.gz",
+      "sha256": "90a814643b6c6ca5942a7a631ef3b5439d972063c2e0ceb229f1e26bc17f7df7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C2_map.nii.gz",
+      "sha256": "82ba4fafac125e8cff1563ebda127f3e8aaff57d8ef1e6624a416bf3595f4e3d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C2_top100ml.nii.gz",
+      "sha256": "90f37b45e5944db7fd8d006e8b1e5b164b022bba5c20e865e0f310363e83c58b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C2_top50ml.nii.gz",
+      "sha256": "b7736e4dcab7e98a85ecd3044ba92898c23f03918d08e8195324dded3a472809"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C3_map.nii.gz",
+      "sha256": "1d795db0d489937e091bbbb52cd26fa20185dd6a74bc8a07ce7b9fab513a655b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C3_top100ml.nii.gz",
+      "sha256": "3bc320b7d0df394a21598dff32c85cc6feb55b4361177517f42d309ce4397b42"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C3_top50ml.nii.gz",
+      "sha256": "1eae2684868d9cbe4e2892cc1a58a2e1aac57bd4c3175050c44edcd14234b103"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C4_map.nii.gz",
+      "sha256": "5cacbde0b26f99c513287a68ba7ca450ae70c7f5a6132b8654886e3514e18586"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C4_top100ml.nii.gz",
+      "sha256": "aa42482eba44bff925edbde9e540207ff8d1309bccc6c3a602e638b527f5e38c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C4_top50ml.nii.gz",
+      "sha256": "9ab55ba3260dfe0986a163394209efc50d70287c2d8f3344fadd17b6eada94d1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C5_map.nii.gz",
+      "sha256": "f0d991a82dbb30e7a7acf68478651e6aec71fc0be6a8f8cbeab0c032deefd840"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C5_top100ml.nii.gz",
+      "sha256": "74010be2eb7cae7a09237892fd4f13297b970b7f60985fcfd70d21f6d8363b5e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C5_top50ml.nii.gz",
+      "sha256": "4b09f1a20a101c35de9ce4c78f3145e086ac82a413a094cfea327063ba0250c7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C6_map.nii.gz",
+      "sha256": "0176d1a34a470635cc7bfbbcb2b80b5a28b96ccde1cee425cfc89c11c85ae148"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C6_top100ml.nii.gz",
+      "sha256": "ebd91adba29f839c02f23f10aad0651125012b60909521230365a1ee7a17b465"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/C6_top50ml.nii.gz",
+      "sha256": "4bc37f9fc3e5161bd051297240f0a55af350d94d5c25a6ad1de4289e098853bb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/E1_map.nii.gz",
+      "sha256": "447241d56553c04ccebd460ec286d57df5e3dacbd986e72f67e665a05439faf8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/E1_top100ml.nii.gz",
+      "sha256": "764fa68d72058a8e5cc850151988de7444e358a896d6183a879d083f7a8bc9b0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0025/E1_top50ml.nii.gz",
+      "sha256": "46b932bf3d955dbb2c76611e77eda27bacc428a477849983ee7b4771870ba1e5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0T_map.nii.gz",
+      "sha256": "4a4c115926e442bffb33596063695984d1ce732c2731f837b6eac78b4c7ced45"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0T_top100ml.nii.gz",
+      "sha256": "1c7062d60c10a32e9750da24f9a2a1cb16e9bbfe458756af6dac3cc6ca495622"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0T_top50ml.nii.gz",
+      "sha256": "4fec9ae481f5fbf6a76214908bcc5ea34324f011ef2e597c8b76af719abeb04b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0_map.nii.gz",
+      "sha256": "a069eaa9636ee717d404859a1176e1107bc908e4fbd7dd3a1860e0d00750ec20"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0_top100ml.nii.gz",
+      "sha256": "aac3bf5c06eab6b8aa3f8bfb8ab6c5aa3bfd13e33d9309abbfa7b93840928807"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C0_top50ml.nii.gz",
+      "sha256": "4638668c6601c3d6d88ef6d6d94186ceb8df313b55ccb127252f7bbb7cac03d3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C1_map.nii.gz",
+      "sha256": "e00622b03bdee05946dae7bab500901b8c60435632592281777cf6d890547cca"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C1_top100ml.nii.gz",
+      "sha256": "37bdf27ef8c304cf5a0aea117b07a9792de3b0ef64bae0495f5d095b01a1d09b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C1_top50ml.nii.gz",
+      "sha256": "303383c53eacae7943439bd702ba57ec696fc679cc9a9cada927f515dbe18367"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C2_map.nii.gz",
+      "sha256": "323a8de01514fcc862b176032e5f2c29bb3ca2ea747541b65c726d4781823448"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C2_top100ml.nii.gz",
+      "sha256": "e072de56376f959508b1fce7489348da8cc6c109654205bd21489670b7956088"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C2_top50ml.nii.gz",
+      "sha256": "9d700c11788867ccdde9409e82dbcae2c99221875953eef1ab79461e6009fad2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C3_map.nii.gz",
+      "sha256": "687013517a963f9168f625d7be3ab7cf505ea5f7aa9a347ab2263f78f3baf876"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C3_top100ml.nii.gz",
+      "sha256": "8b1c0bfd5f15729aebc3177f7025a1c463bcfa156efe933d5f3e49cc8c23183f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C3_top50ml.nii.gz",
+      "sha256": "b4d7a7735210e450dbf71db0a397cb4952ee98b3276f74d201cf30b874a514a0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C4_map.nii.gz",
+      "sha256": "54816adb3c91c3441b48bf9f762cef7794d1e53d7a321aab5e6a4a6c1961be34"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C4_top100ml.nii.gz",
+      "sha256": "f68bdcae9001417f5b255e92e5209f1d5d155f1c0b4e95cd3f585665f5ce5146"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C4_top50ml.nii.gz",
+      "sha256": "0bab2648237ef5dee6537fb4a4c07fcb915ed24df002ac5ee7d32403a0c4ae04"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C5_map.nii.gz",
+      "sha256": "0cf1a17850152104224921f620c39f4cf9f15d056ccf6ed00dc513f0d9e3bbdc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C5_top100ml.nii.gz",
+      "sha256": "031d995bd15e643d4cd4575661d06c5fcba86619b8d7aef6e236a50b65300d2c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C5_top50ml.nii.gz",
+      "sha256": "b77fbac7de42cc4686380f564ef38e17195db1315549a78c0be716efe6968bd2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C6_map.nii.gz",
+      "sha256": "6c7eec3381030e9539ba0cb0ca5916585f8d4759270fcfd7acf6db060672bcba"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C6_top100ml.nii.gz",
+      "sha256": "34e652de183745cb434438d4c4366df2e9f5d3ef3b1df59701e3909dc0598707"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/C6_top50ml.nii.gz",
+      "sha256": "da21c2eab84d4f5c9b02f8bd86283123978ca4efb666220f53c83c56d51fc451"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/E1_map.nii.gz",
+      "sha256": "c7b5bd6ea632c70c8f478ce1b08351b7686ffe0ce025012d20f558846c184af2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/E1_top100ml.nii.gz",
+      "sha256": "7ded2775321c9deff2f7501bbba9fe7424f7f09685a95b5d606b2e1907104b58"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0029/E1_top50ml.nii.gz",
+      "sha256": "ab4ca99cf25de18ac69c4389184dc1fa4c274ed6415159198837fcb9a9489344"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0T_map.nii.gz",
+      "sha256": "4f2ef62840a530bde948b713f402efce04b910b3ad301a9129e7184e41a9bbf3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0T_top100ml.nii.gz",
+      "sha256": "024be24bad8027436f6be3236ff5b4fa5a3241780c158423ba476b72e7076386"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0T_top50ml.nii.gz",
+      "sha256": "e44add6946a22cd4095a0eb288648c4b1b70c86ab5b402099601a07c086bee67"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0_map.nii.gz",
+      "sha256": "374ccedd579a684246e5f5f9a75f8372f37ca490cee49be9e71cc54742c5c632"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0_top100ml.nii.gz",
+      "sha256": "0f582f7954c8aec9dee85f5a125abb75a29caccc2bf023cd2fe9b5d27d20b6a5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C0_top50ml.nii.gz",
+      "sha256": "b802e43ada54702470765dc6cc3c36a43d8342dc2e6cc7d40f8ffe0bfcc37e0d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C1_map.nii.gz",
+      "sha256": "8fd5ea808c5a0c84c46b7383ba1b3e56265c9048e5bfcb8c97b84c5191d28815"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C1_top100ml.nii.gz",
+      "sha256": "3887c1fff3056e3604f7665b875b37a058cbd4a47e4875e8b4595f808192dc74"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C1_top50ml.nii.gz",
+      "sha256": "9936c1d3e3a0ee87e1c5219b4d4264dbf0dd77590f36a5a7238457b3c0c57a9c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C2_map.nii.gz",
+      "sha256": "3862b42b8157c500e30783b16116301a10a5b9f050f735cda05ba1850a9a5c02"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C2_top100ml.nii.gz",
+      "sha256": "3511bfddd0bfb2ec0eb09ab84f3bacce98046cee1e33cd92d5d91ed787a14636"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C2_top50ml.nii.gz",
+      "sha256": "1da6ffa2d60e24fb5d7925d252885a4f1bd94de8b7d4a88cae3324824176d07c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C3_map.nii.gz",
+      "sha256": "2fed107134dad6a2c4d128c28f330540da3afebd36a7bcb0d8a4d379b4b917d6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C3_top100ml.nii.gz",
+      "sha256": "0a81ca46f9bf50b034a1490d30c0e78b4388d6f1ddb42205a273566bf8d8cdaa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C3_top50ml.nii.gz",
+      "sha256": "55f7bdc2965d2a9dedab431fe7b0e134e4fc91180c03f3108b141b5f498f5169"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C4_map.nii.gz",
+      "sha256": "1710a9256d277c5005c7ffded08f2767a86d62bcaa9368008b3e5d7ac5406c5e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C4_top100ml.nii.gz",
+      "sha256": "2ff0c7fe1ce7348125c7cc4c202c2b464ed198efe06db405adc45c07d02894ab"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C4_top50ml.nii.gz",
+      "sha256": "7c11cc58936fbb7b4240952b85faba3dc5b5e8a88992f3d8a71996ddeb55c959"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C5_map.nii.gz",
+      "sha256": "1170679d299e071e7f0c2abe1af0d22193089d3ecac7964c2d3bdd02284be204"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C5_top100ml.nii.gz",
+      "sha256": "62d8f3ded230484ee4077e2c02844d1ce630389108cd367896ac3d8794d80a08"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C5_top50ml.nii.gz",
+      "sha256": "05380c312bf2f2395bc94a4acd6f7e47eb7b2ce20e40204b7bd8646abf69a317"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C6_map.nii.gz",
+      "sha256": "8874b22f9d4c6adfa05a957d4bc1b16f98876073a8be7d96f09c8fe31f422fbb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C6_top100ml.nii.gz",
+      "sha256": "1e0b08f61f974119321455af161ceeaaded202d6670cb6a03e87c0d650956237"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/C6_top50ml.nii.gz",
+      "sha256": "cce6a941c8d6292c5f7792d4b1bafcf349052eff3eb65d0444f85e15f4d4cc72"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/E1_map.nii.gz",
+      "sha256": "a156a5509e017b0492d660381e3dd2c700feeafd8b5ea2fc98eb4d79c6c1b232"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/E1_top100ml.nii.gz",
+      "sha256": "42f2be6cd4ffa00da9cf7b663d4d9c15c6e80ec634d6da3b593fb3c687f651a4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0030/E1_top50ml.nii.gz",
+      "sha256": "7a48ef7c120d4c41a127bc8886a96a402a86dfad6770be4292009a2cb7f3193e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0T_map.nii.gz",
+      "sha256": "4321519d45efbc5dfa7fcbf3560a71a8ed781ed939e0957aee53bba7776808df"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0T_top100ml.nii.gz",
+      "sha256": "df697ae5857efffb71653f55917475beb5700459034284eb035bc292d9f77a5d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0T_top50ml.nii.gz",
+      "sha256": "6043c40062318636a47494f9a91c3877721a98fb8e4fe48ce0b166216f3ee781"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0_map.nii.gz",
+      "sha256": "775075802b8b4004fb68ed57e6757390daeee1d6f84c2d2206da3f1267122093"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0_top100ml.nii.gz",
+      "sha256": "68447b67d43aa72a5ea4660ed1b000c992aba5aa14581a9ce6d00b2e84c2d66c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C0_top50ml.nii.gz",
+      "sha256": "62a5e6a293f6ffd56b4179d74cfc92550e09a18aa616b00c139608f72f5c52ab"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C1_map.nii.gz",
+      "sha256": "5cdab8e0bdc6fa936c121505aa7eda5e4c8424e735fc22bc37696c3030cc9a95"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C1_top100ml.nii.gz",
+      "sha256": "9624bdc79169c6e3fa43d78fca82537804be53af95154486d32960e4c77a03fa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C1_top50ml.nii.gz",
+      "sha256": "6a683612564627b5b97fd4b9a19e19e483fe8c30a3282b294406f7c4ed2e5db6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C2_map.nii.gz",
+      "sha256": "e59602c8d2e150b63f426f3b068d257ab796ad659468ee6e2b1627c2ba7b31ab"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C2_top100ml.nii.gz",
+      "sha256": "400deb5f973dfd9e5da5a8b8881e6cdeb4daa33cd7568fcfe7bc58a8c3b3b0f9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C2_top50ml.nii.gz",
+      "sha256": "255cf7ad68b1da4c98debe3c0d0439e3892239a116915bd43088f2dd68b18958"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C3_map.nii.gz",
+      "sha256": "684554d01aab5ace11d31c620afc2864975c4a46a3eeb1b9c88b4fe8f92b150b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C3_top100ml.nii.gz",
+      "sha256": "c4ece7a540b69be6fc0bc26a2116acd070ac3d259393cf7f9d31b6f764d2b279"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C3_top50ml.nii.gz",
+      "sha256": "87dc775b5d972c3f60fa8b506516379e93920da646abfdce0fe57716c136af70"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C4_map.nii.gz",
+      "sha256": "e1b58a0f5811b0263c53e3a173092288405759cc968a6b745163c05c3644e99a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C4_top100ml.nii.gz",
+      "sha256": "af7101789b7661d0fa8c074ea5c5e4e6ad49b8dbaf22a722e9f9277df5d2f8d0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C4_top50ml.nii.gz",
+      "sha256": "84b7350bfd6653edb8ace7fcf1fe3c394f15d11e38e837c2d8794b34ac03c7db"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C5_map.nii.gz",
+      "sha256": "b0380c8f1d04edca2b02166ec5a941e2a19e86a7251560f0d032497b6cba86fb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C5_top100ml.nii.gz",
+      "sha256": "b0289473387867d1e10796cf03d3fff3af866616576a08c171c99426b97804dd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C5_top50ml.nii.gz",
+      "sha256": "6566fc2c618104983875237566afb528eac6ab75a4acb51e8ad5bdb945ea4525"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C6_map.nii.gz",
+      "sha256": "8f264c08fb7fb599c94996493117bf4659a4680cba4166d1e192e6026c06247f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C6_top100ml.nii.gz",
+      "sha256": "2ca32917829148817bdbd3bf83030458e675e9eaee8c28934ed74e3ee58bd7c6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/C6_top50ml.nii.gz",
+      "sha256": "ef165252cb0e2bf62b03c2f8450e300339ee6c0679590e2b5fa024263b587e71"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/E1_map.nii.gz",
+      "sha256": "f15d08f4e80b940f1bb2d414248b92bd5bfa77a6e8eb236fd4eb548ad0307dbf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/E1_top100ml.nii.gz",
+      "sha256": "79afbed712e0d00e834c348f81d15de794295ed746c0949c825973324abaf142"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0031/E1_top50ml.nii.gz",
+      "sha256": "0c14a7ee4bb9011d997fcbc9166991c00d3210617c7cdea4eb1d2991bc9c9108"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0T_map.nii.gz",
+      "sha256": "438148d5350d97b7286af71bdffdf4ad4b96aff46d142c8a49ed55a272af33cd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0T_top100ml.nii.gz",
+      "sha256": "d074a483d3828556c5a789006333735a195062851600547e180bcd7f09831798"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0T_top50ml.nii.gz",
+      "sha256": "2574f943f4a4a7aaf532513631e9bd9dbe2b37f9f7089086a3720f4180d6c62f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0_map.nii.gz",
+      "sha256": "72bb31503cacd93d608fecee38b600a9e76cbac54ead57f3d9ce7f5f5353bc65"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0_top100ml.nii.gz",
+      "sha256": "bde5dd954b39cd92ed760ad3b0a56f97ff0504dbc88d6dfe3abd5003ed1f4baf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C0_top50ml.nii.gz",
+      "sha256": "1221e835993ab1a87ebe34a40397d68113cb63db395d035e43bc0034a13a8d83"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C1_map.nii.gz",
+      "sha256": "08dba143d2f5de9854ef6c75050f27c4eb7a70d4fbc68d85fc6fc39b269715a8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C1_top100ml.nii.gz",
+      "sha256": "47cfcff52a4e801c47c5c6886df1952ffa887796a1c7666b54def5dc3411319d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C1_top50ml.nii.gz",
+      "sha256": "06624575a6a9e15a6e47964d7d5d15ee6dec17aa899849cb5658912a6a8722d1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C2_map.nii.gz",
+      "sha256": "b74881629cc3846827d8d6ab70c6c111e0b7b067135f82e05ca71462355155c2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C2_top100ml.nii.gz",
+      "sha256": "5edc84774f05b416c640140fbc3a13b0095cd827b2ebe790cb1ec7b6b0ed0508"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C2_top50ml.nii.gz",
+      "sha256": "e4efd2473db0def968008160adae72f0fa0e2b0803040c7441bf910fc8200504"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C3_map.nii.gz",
+      "sha256": "62acc077f6f7b31f1269e432ef279b0ec789dfe0c1e0dc64bf1831414bd63ce2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C3_top100ml.nii.gz",
+      "sha256": "6b38ebfce9b3d9e041d819dfb1d2c2dac9781db8e66e970175796fd37fbbc68d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C3_top50ml.nii.gz",
+      "sha256": "574a240d8ad56e2c01c5580c3cdac218e07b9b13e4eb5b2c5c83352555445893"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C4_map.nii.gz",
+      "sha256": "0a0c3474d29d3d89058df092a56981048e802ccfe8cfc44398ecf2b065b059e6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C4_top100ml.nii.gz",
+      "sha256": "4fda0841f32a90aad27ca28b714a816a2f613bea363a5414f108c9e6d8451374"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C4_top50ml.nii.gz",
+      "sha256": "d57bde78458788de7324968cfb02fe846e5579aad1e8b8aec9fb9893d9fc057b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C5_map.nii.gz",
+      "sha256": "545d81447b5eec9d99c9ae016fd6411e15e17ee2153f61c68b4f9d6446dd5205"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C5_top100ml.nii.gz",
+      "sha256": "22690567cf66925b2b0da7ecdbff66d034a845e674fafa4ca2e30f43d7563c6e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C5_top50ml.nii.gz",
+      "sha256": "6e4e2b06184fbd57db2b227404bd2adb7e708dcdbaa4310c8e95644476ee9723"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C6_map.nii.gz",
+      "sha256": "3194dfcdebb5093b68952550d8e4cdcc363414e97ee89ee15968e2a530b6eab3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C6_top100ml.nii.gz",
+      "sha256": "52cb135769f91c31331a012c58d044535c102f256649a8b23d3e7370bf1da051"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/C6_top50ml.nii.gz",
+      "sha256": "b56ee37e962eb23ae996a2ddc0fbbd793dbf7303f21efce47bdf3b30396a2214"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/E1_map.nii.gz",
+      "sha256": "f1a5f16903f3348eaa1d8662e346f2795fea5a59ac445379f4c1c113489dd390"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/E1_top100ml.nii.gz",
+      "sha256": "472b513e598c3c4401bf44bff97fa0f3594b0fdf885da1f38073a8535c9332a1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0032/E1_top50ml.nii.gz",
+      "sha256": "708888a8bd54cb4c092043e65fe8adb29bd5e417239f2fc688c79e0decf288e3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0T_map.nii.gz",
+      "sha256": "c313336d5845774fb2544b49dc30e27909b13e64c212805126ead58a6afbcead"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0T_top100ml.nii.gz",
+      "sha256": "d835f189a72e3b8a48b4932e5d5b827453b5c21b4577bb6e4de782f290de0c90"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0T_top50ml.nii.gz",
+      "sha256": "e214bda0749b919631ea681b0277333cfb8b2e014b761dd578f4d2f607de4724"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0_map.nii.gz",
+      "sha256": "6e7e368c58448abcd6796482551df216fcacc9a4d163c5d9c9c109ba8c955ab7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0_top100ml.nii.gz",
+      "sha256": "e25e29fd8addad8922f6e95c755dacce046ff2ca89ee6c2a2e63486473f5a7a7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C0_top50ml.nii.gz",
+      "sha256": "96ab008c4cbee2698d55fba6c53156a5f881fd3d2b86abddb6faf6a23a8b87c0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C1_map.nii.gz",
+      "sha256": "1ed116780fec1945d651ad149904303012126faa15608dec8e41fbd4a5210276"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C1_top100ml.nii.gz",
+      "sha256": "376a9fcba9b9c92a944f5293b2b4b42c54486fcbde10aa22ffecaf254f00d75a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C1_top50ml.nii.gz",
+      "sha256": "5a3ddf93f132a4bbe304dd0d94cd9439fec2ab4cab097725b15cb16114ce255d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C2_map.nii.gz",
+      "sha256": "d3c659c574ee406aa702d6a68ca5aeb9253c78170727d5ddde543a958eb658bc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C2_top100ml.nii.gz",
+      "sha256": "7915b14eee7b8f6b8b13fd9f5053f8fa47ebbff90e116a6cd779d60d41049dc6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C2_top50ml.nii.gz",
+      "sha256": "6589e75cf606c1ccbb6275840b163bbc1a704b63a5bcdaf1a6f4eea88f76d3cf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C3_map.nii.gz",
+      "sha256": "4edc8dcf00022b2860d73a129d69c299a8d11e3646f29bbdc74d617cfb45b8d9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C3_top100ml.nii.gz",
+      "sha256": "9eb06a62d422f3e759a3df30d1b7eea423e219acfc90fb0ea62672303fb55c5b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C3_top50ml.nii.gz",
+      "sha256": "3c3450bf27fe8c9f72bc43bcc01bbd03e32b40d04e53b3a6ff5ee33eb7326b51"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C4_map.nii.gz",
+      "sha256": "335d716587cc5ae7022fb267fdbbe0de06715c9295dbd0216d9d29bc194d28c9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C4_top100ml.nii.gz",
+      "sha256": "03c24f253d535d436084b0493478719b520e75d9c38b7ab25113abbd78827598"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C4_top50ml.nii.gz",
+      "sha256": "5b7d91ecaab202c98d797d0f5d8de4e4c5557163cf842b3cb8a1c9425efe9d46"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C5_map.nii.gz",
+      "sha256": "64ea85da469c5ab69ccfd6c7e8c52ff4edd09c3cd74203b933da85380ac9c5cf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C5_top100ml.nii.gz",
+      "sha256": "a2b7ab59432d0643fcbcfba16c01ab6f25b8a80f17427ae32b17708c9ae47d76"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C5_top50ml.nii.gz",
+      "sha256": "91861c5677f198cec2e2e5023b151e162f3b46f190ff8d5b8e4af56b8338027b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C6_map.nii.gz",
+      "sha256": "605cce77ea61b00f5202d147d8d63e171c591ae392e03c65c4f6efffd2ad601a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C6_top100ml.nii.gz",
+      "sha256": "3059cdc4187215721f66daf7adc5b3d1a4425e131fd79d392aad939e4a965ac8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/C6_top50ml.nii.gz",
+      "sha256": "09ba24c8c382fe41c25297f9f052933e1c7a88135ed525d66e3be85edc2e9950"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/E1_map.nii.gz",
+      "sha256": "9454d14357b916b4b57f8246124a48ab0810943be0ac3a3485fafe1d93b4cc8f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/E1_top100ml.nii.gz",
+      "sha256": "458e102cd106a772ec3e6873e9aaae76d70ceb3e52ebbcd971eda17fae222453"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0033/E1_top50ml.nii.gz",
+      "sha256": "89c082d420b69a65c26ae3bf2ae797dadeeefd3afbe2accc5ea4ab473bf7a72c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0T_map.nii.gz",
+      "sha256": "fe3f9766e2f2f6eb2f1eb94e651ec519f2af3bcc6eb14a04e205622ac9c871db"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0T_top100ml.nii.gz",
+      "sha256": "3175536f64694762fb7a9ed6754ad2631e363bdd8198688ad064fada24230a95"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0T_top50ml.nii.gz",
+      "sha256": "f6e5ebe7dedd2b81cbb11ee390e999898fbd4bbc14939007b434fac8c69dfd78"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0_map.nii.gz",
+      "sha256": "98bb412aa5246a44c5dc9a57a3d57fdafe402c21097e6b4a21ae9a518421ceb7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0_top100ml.nii.gz",
+      "sha256": "5b8847a3a2038713d83680219d4d2767764b1dfb5f37c2303e32e495a54c888f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C0_top50ml.nii.gz",
+      "sha256": "3f2580e7477d0fc23079b36024ef3f815081fc3d186dbe0209f376cec10e907f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C1_map.nii.gz",
+      "sha256": "642b315c373a2fafd3f747c214d7b96134e2c920b66f4ae64244998b61a6e13f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C1_top100ml.nii.gz",
+      "sha256": "def706c6601864a419e3116c23c8995c34f63ff690bf11c096dcd9248bbf001a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C1_top50ml.nii.gz",
+      "sha256": "73d1594cddcd22efd785a6c803a3e5ce8f0f8d28ae3c50b0eae30f2a53f9f491"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C2_map.nii.gz",
+      "sha256": "5877ace1eab5b60235c53171e3c32e33d9ae996592db0673eb11233d98f42222"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C2_top100ml.nii.gz",
+      "sha256": "df023f28f9c9d4db175cb85525ec51a04e3c99465b8ec8ddbedba4f4b2faeaf4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C2_top50ml.nii.gz",
+      "sha256": "fc2fc32d8b7d1a9ec16afb3f399fa1d4e2314e60eff41dde80062e524e5dfcf2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C3_map.nii.gz",
+      "sha256": "6bdb07989bbd4c57d556c297a18053e113cb1536c465b6b122103fffe5dd35ed"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C3_top100ml.nii.gz",
+      "sha256": "9b008a3c4e5613438660f40df4333ffdf978458830b2969d3d652c1374f9b137"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C3_top50ml.nii.gz",
+      "sha256": "7f535abbe4d0661aaad148dfc2dc56f5af1b6985b48a37eaeb56485e60f8356a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C4_map.nii.gz",
+      "sha256": "9e32b0c2d76c4fb9e380af51b4c8b1c80ce2c6f7759784daa86101aa5d258f04"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C4_top100ml.nii.gz",
+      "sha256": "9a47d4a5a009dd4e86202258a4c55c56e901063139864eaf76122c3317cbdade"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C4_top50ml.nii.gz",
+      "sha256": "ba38b3b70caea77d1342198fca22f18704b6e29671b561ebe0b6c71602b70a4a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C5_map.nii.gz",
+      "sha256": "1f64100862039bc7a2d8302551ce62433c69197ab2d69581ee1156a66d4f2226"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C5_top100ml.nii.gz",
+      "sha256": "69551c2c1382904ba3bd4a96c6aa8e162fcfdb84cc04202fa25e87d48a09139e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C5_top50ml.nii.gz",
+      "sha256": "a0385cbd22b6c2e16e77b1d4b10782bd60764c1b5365c90f5d113f43cf0283c1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C6_map.nii.gz",
+      "sha256": "436b17001f160b298612226f667950eb5a85c7d6de63bcc92363b530d80f7f11"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C6_top100ml.nii.gz",
+      "sha256": "c02e79eb5e9aeb41bc1f9e13bf301f64fece1fd82f2bf323d6833523328e164f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/C6_top50ml.nii.gz",
+      "sha256": "8b6851947c30aec74d25f7f4cf784ce02cac345117373cbc991c1b6961dd7e2b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/E1_map.nii.gz",
+      "sha256": "27d30169d0d27c12a649409455849c8ee49556c5f4e074203dd2d7859cb292ba"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/E1_top100ml.nii.gz",
+      "sha256": "251d157a3b59cbb5a6ae3f1593a5ee6c32f263a78a1bfb4a171ed55d8dfa5aaf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0034/E1_top50ml.nii.gz",
+      "sha256": "a0c5365508cda1dd0a03cd64bf52305648f96c89aaabe99fc134d3df360fecf2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0T_map.nii.gz",
+      "sha256": "a8de4fe130da63476605f031355ca643ab5a2d7bdde6917fd1b68242ad0cf903"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0T_top100ml.nii.gz",
+      "sha256": "0d77575b7c7db66d955a04fb9018f176fdaa93e030aa30c93b22b1803a1eceb0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0T_top50ml.nii.gz",
+      "sha256": "1aa442e90ff80b30c079773a166d9e9f19becc5ac536d29f264590e261c6c01a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0_map.nii.gz",
+      "sha256": "330ab315f8a29260003d6dd1018aa478bbb6192c375881e855a7e658f3e9ae50"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0_top100ml.nii.gz",
+      "sha256": "b40a63a99052b99fedc26c085d5a9453e63f2144ccd8fc32f6765d7e2c85a05c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C0_top50ml.nii.gz",
+      "sha256": "776018b869f5d77a78336f92544b23728102410750ae249628f6e5fd801338eb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C1_map.nii.gz",
+      "sha256": "a6b65886fb1e4ad3e1050a9f2db1f8d62d7ee2c6181bc5b1218399b27f31265d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C1_top100ml.nii.gz",
+      "sha256": "73015bcc35bea0bc314c9ae064928e238a7e2018944ce6ffa455e636c42729cb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C1_top50ml.nii.gz",
+      "sha256": "4e35f117dcaf8e307549e148c5ba5c2d258d19020021e2aa7837050ee3a559e8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C2_map.nii.gz",
+      "sha256": "01578d218e3330cb858d4889360e62304d6dac39522f09056fa6384219339252"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C2_top100ml.nii.gz",
+      "sha256": "daffcc9e39e83c7a632e6aa6b92d14cccb1f2166b34b152def0ff850b950cde7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C2_top50ml.nii.gz",
+      "sha256": "edbefab84c494646d800b5f48ecdc26b5a9ac395b8de9793a92b2dac88f27742"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C3_map.nii.gz",
+      "sha256": "ab5e2949d155f09d0fc864b262290d4ede4e2330f515b79f4caac9d8657ba666"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C3_top100ml.nii.gz",
+      "sha256": "915fddf4232df7fff456050e26faebb337345a90a895a63174cce11a2cba4814"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C3_top50ml.nii.gz",
+      "sha256": "08787e204d278e0b36eab8d6d1e425c40d5564c68cf6d87eaf5b623eb90d41f5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C4_map.nii.gz",
+      "sha256": "42e6df7e582b652ca92fedff734bc1b12f2732dd270a5f7051b2f576d586a0d9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C4_top100ml.nii.gz",
+      "sha256": "fc1acb0116f0cc700e91127edbd5025d3992c5cb700642cf22ead92c6d994b80"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C4_top50ml.nii.gz",
+      "sha256": "e8069e0cde002b3243c7cfa0cfbba7856c2473f4d36d73696216b8fff00f63e4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C5_map.nii.gz",
+      "sha256": "f2941ce321238e1887ef56420a5a75d33a1ac46680083d0ba793f6243fa4b920"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C5_top100ml.nii.gz",
+      "sha256": "cd4b76daa7820f52ecc7abb52af153e7dad044ee7964e261174382e69b5f89e1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C5_top50ml.nii.gz",
+      "sha256": "517d0689f291d57c5435e9a9c3b0a4df93cb0aeb10907e5de0d73876d27b284d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C6_map.nii.gz",
+      "sha256": "0947b1208d5860899e05281bbd4d81a3235bd9dce91c2e3575ad03effb9a6cb8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C6_top100ml.nii.gz",
+      "sha256": "76874966b51cd387a451d47d4b4952c1f788e59981deb5022a9f74b3c88cd425"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/C6_top50ml.nii.gz",
+      "sha256": "9fa0e8f0e6a1123da53f9a999a02326d5eb23644097e842a90a55a98ac8f9b80"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/E1_map.nii.gz",
+      "sha256": "ab4e90b94734da4e18ec8e33007c00636d182db12ccd08fe50f410a55b5de8ac"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/E1_top100ml.nii.gz",
+      "sha256": "6951950c8c5f8cb309333660acb8891d0481dfdab1d0fe77d47c9b8a25a85e59"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0035/E1_top50ml.nii.gz",
+      "sha256": "3a950ed4b574ff76a819c24abc2923fca070f351223207e33f5a429116332bbf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0T_map.nii.gz",
+      "sha256": "5ece2aa9f70a31fd845fe18e6c57dfea53e68cf378e6c53e15b2d7953b5bd202"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0T_top100ml.nii.gz",
+      "sha256": "954336a722082ec816fcbaaf384d429fc85bdb31efd467dd7d792fa40ec065f6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0T_top50ml.nii.gz",
+      "sha256": "81793cc0b7379aac4d35d7b96bfcd9f6cd61bcdad375ed640b9488fd00ad83b8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0_map.nii.gz",
+      "sha256": "b7b2434f12481a54d113b6512ae24b95f3aa59c3f3c79ea43c56cf9221b417c4"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0_top100ml.nii.gz",
+      "sha256": "bfc6a5e128cfa4c2945934d287882d7be5e0d95831f992e6c0515d6a6b4de9a0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C0_top50ml.nii.gz",
+      "sha256": "e35d6262c3ace13a0018e006d2b199ef2584f717e971fa01f5cd7907ec5c7212"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C1_map.nii.gz",
+      "sha256": "0627e64a14f593467f19789131ae2aefa67918bc8a1b9e9723602b2532a54282"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C1_top100ml.nii.gz",
+      "sha256": "df6de4efacfe24ad4240640f5fa709c8e4b73d8d21e622be48a8d507afd35e4d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C1_top50ml.nii.gz",
+      "sha256": "5fa454d851c3a3f0bb793e72491eccfbe571ce47c0900e394b9b2340f431e68e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C2_map.nii.gz",
+      "sha256": "d33ad26b265198477baad481b03aabcd8a61ae91fc8a2f48b36b1932354c97ca"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C2_top100ml.nii.gz",
+      "sha256": "f636c321a24aab74091207a944fa59ac4cb9a499600204e6dec115275c48629c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C2_top50ml.nii.gz",
+      "sha256": "320bb718c48930c0fb04396d9449fdeffd2ab3a118dc0552c1d08a8621355492"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C3_map.nii.gz",
+      "sha256": "a1891aae4901aef836ff3f8d1cff14b4e46e4a542137bd5c52a75a812d7a20d6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C3_top100ml.nii.gz",
+      "sha256": "38d0a9e1359c333856b67dc63cdd31a4f8e8f195e6280ebbf7c16c095eceade1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C3_top50ml.nii.gz",
+      "sha256": "c80606b3a8fd1ca7f033820e6bc6675ff6ce5d75e71590d3cd6a33a0079ce812"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C4_map.nii.gz",
+      "sha256": "6ac779d567ac87462fb0872058b4486a19c7bdb8bf711310b23445f0f494dfd7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C4_top100ml.nii.gz",
+      "sha256": "6d2b93383cdc0928bdeaffeaf1322cd5b7447adc92b3aae91ca4deb2de7f36e3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C4_top50ml.nii.gz",
+      "sha256": "72c3e4e2d41c8858330a1f3e5da7f19eb28270e8b8ee57f5907d35e8229e749a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C5_map.nii.gz",
+      "sha256": "87b4454330bc85a01321933db46ce88c64be42bea8723de5196ad94a6631cd94"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C5_top100ml.nii.gz",
+      "sha256": "b1691d46d5d54b1ec2b0879ee1211414ad5653c0331cf40e2c3ffe6e82acf0f3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C5_top50ml.nii.gz",
+      "sha256": "27a1baac767fa3b56730230298599752f461c6582f553c96885227b9064e6b3c"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C6_map.nii.gz",
+      "sha256": "72385ad0457fb84a8f20565a746c9e479ce2af8e53ef33f609434ceca53e7f10"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C6_top100ml.nii.gz",
+      "sha256": "24c6cf886c8fce6295688340aa6003a79bbd681653aa029d5f91f5cb17ce0ccc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/C6_top50ml.nii.gz",
+      "sha256": "8abbc83ee82f19d60bf3d0caa955b907f7e929e19a951647ff392b6203272d18"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/E1_map.nii.gz",
+      "sha256": "dbfca5883108fdcb597ecbc65a024f66d63d198f88c916cd622781bee4f1ceaf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/E1_top100ml.nii.gz",
+      "sha256": "f0832fabb7c61643f40ae68bca25047ba16269fad646eb5dc9b55088da532356"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0036/E1_top50ml.nii.gz",
+      "sha256": "1908165f80221660ae2abbe71eef9c38ef241ab695ae0fac3f93a1c38b833b42"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0T_map.nii.gz",
+      "sha256": "fd5e81ccac156af3c704b981276dbf511646061cc541a73c4d09c0b414f47db8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0T_top100ml.nii.gz",
+      "sha256": "7cf65530c5ef0d7106f743a4d05cde9c5c56b0a22afa673845021f88e0dc83cc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0T_top50ml.nii.gz",
+      "sha256": "076272286ef423995bb7d80b87ca27955f99c82cc3f3874d2f8cf32839b177b9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0_map.nii.gz",
+      "sha256": "e4771dfc9844dc8adb140c1d1cdf69431552cc4fbcec8ae8db0183662e602e80"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0_top100ml.nii.gz",
+      "sha256": "73ec5710ea40afede89edbc117da1f0a8f1af9f24c689b633b8a7fcaae8b8d2f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C0_top50ml.nii.gz",
+      "sha256": "abf9db024167f363a9eee339a0c0fa1e10c80ab37c44eb548680bf18b380852f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C1_map.nii.gz",
+      "sha256": "ee9f752413ecb36f4eed624b3480891b3e87dd8f1afe61fe2e9308d90e39bace"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C1_top100ml.nii.gz",
+      "sha256": "55d3480016898c77db81e792f45deae299a5f004de4782052b5267021fd7115b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C1_top50ml.nii.gz",
+      "sha256": "5179a83ee4652aa1be410641c56e4fe504dafa067d3b47f541138cf18fb0eab6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C2_map.nii.gz",
+      "sha256": "b17d11e35f822f44b023f17936cae81ad0e0e7a0f1552df025de477bc60fddc3"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C2_top100ml.nii.gz",
+      "sha256": "d070dbd878ee1b0204588220ddf9b4a938db6d25a29d5d1bdc3ac0ace6d0e210"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C2_top50ml.nii.gz",
+      "sha256": "c1cc49a33223447df5ce5e70a8ca2ab7c4d76ab38ae50776ef7e7df28059b379"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C3_map.nii.gz",
+      "sha256": "1f10ba4d0fc588e3b070c1a142d2e7793380d46cfcfb932f213688a57cd4a9ce"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C3_top100ml.nii.gz",
+      "sha256": "0274b80409c19ed686425cc117a614cbf3db633b0b73bb6761d21aba3204c1b9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C3_top50ml.nii.gz",
+      "sha256": "e2ff92a51830bdacac23c6782d26310040430e45e37096e0368f144b4bf644d0"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C4_map.nii.gz",
+      "sha256": "07f8b1c2c8ef6594569b101a305630c7f2effec30059068eccb21456ac72b89e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C4_top100ml.nii.gz",
+      "sha256": "818e29af691cf95a805fb29c258f1decf43f32ca1e6aab81dd501d0e28f1db01"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C4_top50ml.nii.gz",
+      "sha256": "4d0cecec7caba63026ab6f0a783f5f0371970b955febd439cf903e0e894c4a09"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C5_map.nii.gz",
+      "sha256": "433e9b7b8388179473c1740e5255d760d700c6d71909dd7aa4d85baa707c2da8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C5_top100ml.nii.gz",
+      "sha256": "36ffda514ca36d61a74a88ba1a5836cd0efa342512ab442dd38308f5023efe09"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C5_top50ml.nii.gz",
+      "sha256": "f284623835cde9140a632fbf254a50fb99d5c151eb9c551f6d7885b2cd4fb433"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C6_map.nii.gz",
+      "sha256": "d8207580c10b8ca688c1cb7a770046cb157c7cf239f7118ed98be5a89d284daa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C6_top100ml.nii.gz",
+      "sha256": "ec80e54bf2c2418131d95f5ff9809ee13ef8fa451c43d28c9a27f175bde5b2c2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/C6_top50ml.nii.gz",
+      "sha256": "803485d5d6dac1b44e90f7d79b95df0f5957ed9dc20ff0c603847176d28664a5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/E1_map.nii.gz",
+      "sha256": "da6d7fef2801c0be75f6465da24ac81041cc96d5b11d4ad7bcaabff2cc6904a6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/E1_top100ml.nii.gz",
+      "sha256": "fc3a97b271a34e9c26ade374ee07601e917c0cfeeefead9497e0158140516e31"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0038/E1_top50ml.nii.gz",
+      "sha256": "1e0359350168f54d6ff134dd3f837b5c3e525e0135117d4dd0f82ffce85e0166"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0T_map.nii.gz",
+      "sha256": "074c2441e8c867fbc7b95622781812f09a5efd9e4a094634ab0136c96a63b1db"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0T_top100ml.nii.gz",
+      "sha256": "749f853e7f7a34f988a85af5e0fc3e1a12b64091fa4c5201ce41d309186e0754"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0T_top50ml.nii.gz",
+      "sha256": "f4865c20a3dcca86a9630210307534c10aa31eaea1b6054ffb025ee077809b5d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0_map.nii.gz",
+      "sha256": "b6fb2247e3a1c4390c7b17b02c04118a0bc4b6e310f8740350d87d26bbb6f334"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0_top100ml.nii.gz",
+      "sha256": "09a0a01b5d484e1428d299113eecf6252ce2f696ac09cbcdd0bc9f5d60151fa6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C0_top50ml.nii.gz",
+      "sha256": "fad8e67a944d1358e7f744fc19f0f1cefafd81201a4f05b879d86ced795b0644"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C1_map.nii.gz",
+      "sha256": "afecd1f04270ae53d0921c2bbe84e29742e7b712704bc54fe5fd5de1d02f05e8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C1_top100ml.nii.gz",
+      "sha256": "c4ff2870895b0429ebab42cfaf3dec8b396d0d045afde6c22d22079216c475a2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C1_top50ml.nii.gz",
+      "sha256": "390b1ce3c3d3ccb67cb5c1b7818420ea97d2149c04e9c395ae958058b57599cf"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C2_map.nii.gz",
+      "sha256": "e4b65305760bb8fd84ab76884ec8d27a69ad12b0afd8f90e236c426b4b49c718"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C2_top100ml.nii.gz",
+      "sha256": "634feab16a37f8821601754130767b15e3a3786ba68c68492565b9c545ab613e"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C2_top50ml.nii.gz",
+      "sha256": "78907c80490c10b3fcea9faacb575191163e1d0a99fb02a41813b68048e77a6a"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C3_map.nii.gz",
+      "sha256": "5d66a1f8ffa809eaefc1d5b05c1b127bd83f64f85a7c4a53fb0cc03158ce16d9"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C3_top100ml.nii.gz",
+      "sha256": "7f156e129c440d58e5d4e1a7170187fd968ec1ad4bfaa62c578eeb6d1962a731"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C3_top50ml.nii.gz",
+      "sha256": "bbce44ab7cac695c9ca13bc41b32624db38596c2e5cfa259b4849db7c9f695d2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C4_map.nii.gz",
+      "sha256": "b5befe6d194385f96f1a8215dc65f4c7432cc9fddf196071c140b4640b6f28ae"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C4_top100ml.nii.gz",
+      "sha256": "e0df6d67ed7dea815792b5538f6966f829d132e22fbd555a603422a134e5afd8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C4_top50ml.nii.gz",
+      "sha256": "f52a12e455b1dc0fd836e31fe89da5065fed9ba5b0434da2905ad4334a4fa6c8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C5_map.nii.gz",
+      "sha256": "7263148441a305e10998ba3139f8df2ec09eec9a2a3eb5086eb3262f433739eb"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C5_top100ml.nii.gz",
+      "sha256": "86a40978c8bf23d0458fee63f443a1d7cc04da354318bf7f2b4468d58c5bc8bd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C5_top50ml.nii.gz",
+      "sha256": "4f16bd1fa9acda8e81f2abd36763837c61cb1157acceb029563a004eae7e3934"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C6_map.nii.gz",
+      "sha256": "2310dddc4a5f60f982f50a7d4a6212d171c7bda04c3bc1962c489f5a0fc80bdc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C6_top100ml.nii.gz",
+      "sha256": "746e75801485681f8e228546f6617cda1055a526ab72d8b5fc53c7f735d1be45"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/C6_top50ml.nii.gz",
+      "sha256": "5a0bab7e349b4a32db5d60b7c54272ae3ca73fcd194bde4cf787473fa82ba6aa"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/E1_map.nii.gz",
+      "sha256": "2bdf305b09b3bc95fc06a3527e68d18feb21e924b6e49f3952f91d639df3a4e5"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/E1_top100ml.nii.gz",
+      "sha256": "27f6284e4a49a44d87dede4171fdcffc765ea148084818cd27e59d5de217fc4f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0039/E1_top50ml.nii.gz",
+      "sha256": "07c6c1e3c9110f2122a57b723220c606d354b48c176c5f991104aad337833a62"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0T_map.nii.gz",
+      "sha256": "cbb3574144e5697192215189ff766aa90df822609895f8b70b4b4005e7df77ca"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0T_top100ml.nii.gz",
+      "sha256": "fc49fdcce0e2320e4ef4dbc4324e5185c900e0f3547db3b6dcd720739034fafc"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0T_top50ml.nii.gz",
+      "sha256": "4bce7642bb2ff353dc3332b386ee6c66c1863dcbdfa16db99fd442a3e7da59e6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0_map.nii.gz",
+      "sha256": "4d6e3811fa9a7420f5f5096397c2fcb611b4e2d91f34ca5403fa531ae471de31"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0_top100ml.nii.gz",
+      "sha256": "cbdf11138370c6a281e36d8914d19cf7f249372df06c1c9faeb02ca59d339767"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C0_top50ml.nii.gz",
+      "sha256": "6bcbdee9f5462139c00c06330dcdadd0c90d32ebb09152bb90ba64b2ea745965"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C1_map.nii.gz",
+      "sha256": "34ca0fe35448dd59720045b4a7efdd5641a7e5159aad8cff610ff52cec58a9d6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C1_top100ml.nii.gz",
+      "sha256": "9bd9e669b65a9415221ce75cc55414df61d631507317a211cb9bea41a891bb75"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C1_top50ml.nii.gz",
+      "sha256": "d75feaafcd00095d2de3c55b28a48bf1f94e04922a4d361ce3d3772b7e3db761"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C2_map.nii.gz",
+      "sha256": "e0f4e6a307c61bc941fb5e3cc0b6a948e394a9d0a66ac4c40e54a47e47f34fa8"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C2_top100ml.nii.gz",
+      "sha256": "c43d90ad42d7a011d5d115eef06843ecf5e11ba895c0635667b99342ba19cfed"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C2_top50ml.nii.gz",
+      "sha256": "fa8111daaa0da053b2c25a88a755bafed76c7ee00bfdd6c5a05908affd0ae89f"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C3_map.nii.gz",
+      "sha256": "2faff4488ff2896f9464a8c2aba397d25b8419df4eaac24c35f047e326bcb33b"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C3_top100ml.nii.gz",
+      "sha256": "81fe0a859949980d1c44a4a68e6e12f33a33b51d232ecb282334b9f7b02c07f7"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C3_top50ml.nii.gz",
+      "sha256": "cd035e417cb132a9b35c0b53b8a380ce63b9a60c341f840185687d360a9de638"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C4_map.nii.gz",
+      "sha256": "c5def95cb3a7c4e8206e8441f74247ecfbd0e9c262d3c892982050ea1a1438d1"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C4_top100ml.nii.gz",
+      "sha256": "8a5da7ed6f4cdb65f8bb5c9a3f34df7167af8144d9257fe8d17a30025857a680"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C4_top50ml.nii.gz",
+      "sha256": "d050346fcf82f0be1f6cbfbf7fce31246665236e49d217774cdd108e594bda16"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C5_map.nii.gz",
+      "sha256": "5c8b913d828d13e8c04fba7a7d157261fd27d0205545cbfc9bd7f15dabf80f02"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C5_top100ml.nii.gz",
+      "sha256": "7a5140012f5a9654ccc1a1b13c370ce81993109692cecda32920d5a6ea915d72"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C5_top50ml.nii.gz",
+      "sha256": "934af9fa59782a4a2e2089af37d0b0e491b9a976efaa504429213596b93d29bd"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C6_map.nii.gz",
+      "sha256": "06a7849c0ba744e55a8ec6abc7a3d5eeb9bba3c4d13411b39e575ca9e38ba8ba"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C6_top100ml.nii.gz",
+      "sha256": "47852a9bd87b479cc56f482be4642754d92db087cdccfc690b8fb74f268ae313"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/C6_top50ml.nii.gz",
+      "sha256": "a79a70254e163955b62935f4daaff07a4922fd08ace3fdd18261bed8875748f6"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/E1_map.nii.gz",
+      "sha256": "767bb3f5deee6f9d5e0dc7b5643384acb65207d0af50a69f49b37707022d09a2"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/E1_top100ml.nii.gz",
+      "sha256": "f6bf1d3ae81f50a10a4aa7121e9635d5638c97195331be4774eeb47d9375bc1d"
+    },
+    {
+      "path": "results/confirm/maps/RHUH-0040/E1_top50ml.nii.gz",
+      "sha256": "a261a361a2f3799170747c5cebf84ca102164d91ceafc0eca6992516c32bcbc0"
+    },
+    {
+      "path": "results/confirm/per_patient.json",
+      "sha256": "b290e20c76477b69bd25a5237cd41cc77343e853a8c6a3c323df62bafbec88c8"
+    },
+    {
+      "path": "results/confirm/sentence.txt",
+      "sha256": "c97d3fdd87ed38daf0d4c97a6a674b90c6b02efc9e71e8ab6a11881558bf8b70"
+    }
+  ],
+  "schema": "gbmc/manifest/1",
+  "started_utc": "2026-11-28T21:39:59Z",
+  "values": {
+    "challenger": "C1",
+    "master_seed": 20261107,
+    "n_bootstrap": 1000,
+    "outcome": "Bounded null"
+  }
+}
