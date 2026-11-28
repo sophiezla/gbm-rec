@@ -1,9 +1,11 @@
 {
   "argv": [
-    "scripts/51_reveal_figure.py"
+    "scripts/51_reveal_figure.py",
+    "--which",
+    "failure"
   ],
-  "command": "51_reveal_figure.py",
-  "duration_s": 0.547,
+  "command": "51_reveal_figure.py --which failure",
+  "duration_s": 0.56,
   "environment": {
     "in_project_venv": true,
     "machine": "arm64",
@@ -57,7 +59,7 @@
   },
   "git": {
     "branch": "main",
-    "commit": "6f5c21478fae42e823402c0c70df986824751cac",
+    "commit": "731aa0dcc57cbf70f58d0ac4d356a0300780834e",
     "dirty": false,
     "dirty_files": [],
     "remote": "https://github.com/sophiezla/gbm-rec.git"
@@ -71,14 +73,22 @@
     {
       "path": "results/figures_reveal/prediction_vs_reality_demo.svg",
       "sha256": "7fb77c3307b92020ff558b57a7b1ed6da680e351534457a01eb859b4b6f3d753"
+    },
+    {
+      "path": "results/figures_reveal/prediction_vs_reality_failure.png",
+      "sha256": "b7db56f88f053b77f5ebfbce80ee335bb50be8c27aed899fafa12e732cb27479"
+    },
+    {
+      "path": "results/figures_reveal/prediction_vs_reality_failure.svg",
+      "sha256": "d33769378f7fe2bf218651875692c84af108d288123c5e0ba6161a98281c1789"
     }
   ],
   "schema": "gbmc/manifest/1",
-  "started_utc": "2026-11-28T23:42:18Z",
+  "started_utc": "2026-11-28T23:45:54Z",
   "values": {
     "lead": "C1",
-    "patient": "RHUH-0036",
-    "rule": "demo",
-    "slice_z": 72
+    "patient": "RHUH-0040",
+    "rule": "failure",
+    "slice_z": 100
   }
 }
