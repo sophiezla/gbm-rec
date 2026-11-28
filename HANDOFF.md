@@ -1,8 +1,20 @@
 # Project Handoff
 
-_Last updated: 2026-11-25_
+_Last updated: 2026-11-28_
 
-## Latest (2026-11-25): test cohorts processed and locked; next is C5 scoring
+## Latest (2026-11-28): C5 scored RHUH-GBM; next is `30_` on the partner's go
+- **C5 scoring done** (`docs/PARTNER_NEXT.md` step 4): `scripts/14_c5_score_rhuh.py --device cuda`, unchanged, on a Colab **NVIDIA L4** (23 GB, driver 580.82.07), 2026-11-28 07:54:54–07:56:04Z, exit 0.
+  - Clone at `c52a6a7`, `git status --porcelain` empty. The environment equals `requirements-gpu.lock` exactly (torch 2.15.0+cu132), checked by diffing `uv pip freeze`. Two packages, `cuda-pathfinder` and `filelock`, first came in newer and were pinned to the lock's versions before scoring.
+  - The script's own checks passed: `model.pt` SHA-256 `285cd2857d2e…` (the register's C5) and every input against its manifest.
+  - 92 maps: tuned 40, original 26, alt_cavity 26. Each variant's manifest records commit `c52a6a7`, `dirty: false`, `smoke: false`, `device: cuda`.
+- **Maps on this Mac:** `data/interim/rhuh/c5_maps/<variant>/` (git-ignored). The archive's SHA-256 was the same on the VM and the Mac. All 92 maps match their manifest hashes, and each manifest's input hashes equal the Mac's input manifests. The maps are not on Drive.
+- **How it was run (logistics, not method):** through the Google Colab CLI (`google-colab-cli` 0.8.0, `colab new --gpu L4`) instead of a notebook. The inputs and `model.pt` (taken from the Drive copy of `gbm-rec-c5/c5_release/`, hash checked first) were uploaded from this Mac, and the maps downloaded straight back, instead of linking the Drive folders as step 4 describes. The script and its checks are unchanged.
+- **Where the GPU is recorded:** the manifests say only `cuda`. The L4 is recorded in the run log (`logs/rhuh_c5_score_20261128T075454Z.log`, this Mac only, not in git; first lines `GPU NVIDIA L4`, `COMMIT c52a6a7 DIRTY 0`) and here.
+- **Open item closed (D21):** MU's REVIEW patient PatientID_0084 stays in the cohort, as the registered rule says, and is reported as a flagged outlier. MU stays at 31 of 44 evaluable.
+- **RHUH-0028** (off-grid pre-op T1ce) needs no decision: the round-trip screen already excluded it (5.00 mm > 3.54 mm), so it is not among the 26 evaluable.
+- **Next:** `30_confirm.py`, once, only on the partner's go; then commit `results/confirm` and push. Then `31_`, then `32_`, each once, pushing after each.
+
+## Earlier (2026-11-25): test cohorts processed and locked; next is C5 scoring
 - **Where:** Jack's M4 Mac, the "partner's computer" of V9 and `docs/PARTNER_NEXT.md`. This computer also runs `30_`/`31_`/`32_`, once each, on the partner's go.
 - **Downloads** (2026-11-24T20:43:38Z, after the registration): RHUH-GBM 720 files, all TCIA checksums OK (rechecked 2026-11-25, still 720/720); MU-Glioma-Post 2,978 files. V10: one RHUH-0035 file renamed after the download record.
 - **V11 (2026-11-25):** the first unattended run crashed in `22_`. RHUH-GBM's background is a constant negative value, not 0, so every `!= 0` brain mask was the whole image. Fixed by `gbmc.rhuh.brain_mask` (`a279885`); the three bug-era commits were reverted (`808128b`) and everything reran. The bug-era transports are set aside in `data/interim/rhuh_v11_whole_image_mask_20261125/` (not used).

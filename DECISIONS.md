@@ -470,6 +470,20 @@ Decision:
 Reason:
 These constants depend on the files, so the plan sets them on download. Writing each as a rule now, before seeing any image, removes judgement calls from the moment the data are open, and lets one unattended run reach the C5 handoff.
 
+## D21: PatientID_0084 (MU-Glioma-Post) kept as registered, reported as a flagged outlier
+
+Date: 2026-11-28
+Status: Active. Partner's decision, relayed by Jack on 2026-11-28 ("my partner said we can keep it but as an outlier"). Made before any MU-Glioma-Post model score was computed.
+
+Decision:
+1. PatientID_0084 stays among MU-Glioma-Post's 31 evaluable patients. This is what the registered rule gives: a brain-surface flag excludes a patient only when the arbiters also dissent from our transform (D17 item 4, `docs/preregistration.md` section 3), and `28_` removes only EXCLUDE.
+2. Its screen result (`results/mu_screens/verdict.json`): REVIEW, flag "surface worse than identity". Surface distance 2.43 mm after registration against 1.15 mm for the identity transform, so worse by more than the 1.0 mm margin. The round-trip median is 1.67 mm (threshold 3.54 mm). The arbiters' dissenter is the shipped rigid alignment, not our transform (ours deviates 1.78 mm), so the flag is uncorroborated.
+3. Wherever MU-Glioma-Post results are reported (`32_`'s results, figures, the report), PatientID_0084 is named as the cohort's one REVIEW patient, with the numbers above.
+4. No analysis excludes it. A result without it, if ever wanted, would be post hoc and labelled as such; none is planned.
+
+Reason:
+The partner first asked to drop it. Dropping it would depart from the posted registration's exclusion rule, so the team kept the registered rule and disclosed the flag instead.
+
 ## D0: Documentation structure
 
 Date: 2026-09-23
