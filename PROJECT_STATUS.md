@@ -21,7 +21,9 @@ Downloads, the unattended run, C5 scoring (Colab L4) and the one-time runs happe
 
 **2026-11-25: both test cohorts locked, no model score computed.** RHUH-GBM 26 of 40 evaluable (14 screen exclusions); MU-Glioma-Post 31 of 44 evaluable. Achieved MDE 0.05/0.04/0.03 (rho 0.5/0.7/0.9). Brain-mask bug found and fixed first (deviation V11). C5 inputs on Drive.
 
-**2026-11-28: C5 scored RHUH-GBM** on a Colab NVIDIA L4 (92 maps, all hashes verified, no metric computed; maps in `data/interim/rhuh/c5_maps/`). D21: MU's REVIEW patient PatientID_0084 is kept as registered and reported as a flagged outlier. Next: `30_`, `31_`, `32_`, each once, on the partner's go. Details: `HANDOFF.md`.
+**2026-11-28: C5 scored RHUH-GBM** on a Colab NVIDIA L4 (92 maps, all hashes verified, no metric computed; maps in `data/interim/rhuh/c5_maps/`). D21: MU's REVIEW patient PatientID_0084 is kept as registered and reported as a flagged outlier. 
+
+**2026-11-28: the three one-time runs are done** (each once, pushed after each). `30_`: primary "Bounded null. Champion: C0." (C1 vs C0 on 26 RHUH-GBM patients); H2a (E1) bounded null. `31_`: four sensitivity arms, all CIs containing 0. `32_`: H2b "Final model wins" on 31 MU-Glioma-Post patients. Next: figures, app cases and poster from `results/`, then the `41_` audit. Details and exact sentences: `HANDOFF.md`.
 
 ### Registration (2026-11-20)
 Public on OSF Registries since 2026-11-20T16:42:57Z: https://osf.io/2yuqn/ (checked through the OSF API; recorded in `config.yaml:osf`). RHUH-GBM and MU-Glioma-Post may now be downloaded; commit each download date.
@@ -36,7 +38,7 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 | 1 Tournament on LUMIERE | 1–2 | All candidates scored on identical folds; challenger named by rule; weights hashed | **Done.** Tournament run 2026-11-16 (challenger C1, rule 7); release models hashed (`results/release/model_hashes.json`) |
 | 2 Freeze + OSF | 2 | OSF timestamp precedes the RHUH-GBM download date | **Done.** OSF posted 2026-11-20T16:42:57Z (https://osf.io/2yuqn/); downloads recorded 2026-11-24T20:43:38Z |
 | 3 RHUH-GBM cohort lock | 3 | Cohort locked; CONSORT committed; achieved MDE recorded; no model score computed | **Done 2026-11-25.** 26 of 40 evaluable (`results/rhuh_lock/`); MDE recorded; no score. MU-Glioma-Post also locked: 31 of 44 |
-| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | Not started. C5's RHUH-GBM maps are ready (2026-11-28) |
+| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | **Runs done 2026-11-28** (`30_`, `31_`, `32_`); verdict sentences filled. Figures and the `41_` audit not done yet |
 | 5 App | 2–7 | Runs offline; five-person usability check passed | Not started |
 | 6 Communication | 6–8 | Poster final; report drafted; expert review; mock judging; booth kit | Not started |
 

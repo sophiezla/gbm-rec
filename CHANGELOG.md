@@ -3,6 +3,11 @@
 ## [Unreleased: Phase 1 start, not committed]
 
 ### Added
+- 2026-11-28: the three one-time runs, each once, on the partner's go, results committed by the runbook's commands and pushed after each:
+  - `30_` (`be37fec`): primary "Bounded null. Champion: C0." (C1 vs C0 on 26 RHUH-GBM patients: Δ -0.0032, CI [-0.0219, +0.0126], MDE 0.04); H2a (E1) "Bounded null".
+  - `31_` (`d71b901`): four sensitivity arms, all CIs containing 0; `no_secondary` and `C1_plus_ADC` not run.
+  - `32_` (`f11cdbc`): H2b "Final model wins" on 31 MU-Glioma-Post patients (Δ +0.0096, CI [+0.0042, +0.0169]).
+  - HANDOFF and PROJECT_STATUS updated.
 - 2026-11-28: C5 scored RHUH-GBM (`14_`, unchanged) on a Colab NVIDIA L4 at clean `c52a6a7`, environment equal to `requirements-gpu.lock`: 92 maps (tuned 40, original 26, alt_cavity 26), model hash `285cd2857d2e…` and every input hash checked by the script. Run through the Google Colab CLI, with the inputs uploaded from Jack's Mac and the maps downloaded back to `data/interim/rhuh/c5_maps/`; all 92 map hashes verified there. No metric computed.
 - 2026-11-28: D21. MU-Glioma-Post's REVIEW patient PatientID_0084 is kept, as the registered rule gives, and reported as a flagged outlier (partner's decision). RHUH-0028 needs no decision (already excluded by the round-trip screen). HANDOFF and PROJECT_STATUS updated.
 - 2026-11-25: unattended rerun finished (05:29–14:41Z, no errors). RHUH-GBM: midline 118.58 mm, cavity rule "unlabelled", screens 14 EXCLUDE / 26 SCREENED, lock 26 of 40 evaluable. MU-Glioma-Post: screens 11 EXCLUDE / 1 REVIEW / 32 SCREENED, lock 31 of 44 evaluable. C5 inputs copied to Drive. HANDOFF and PROJECT_STATUS updated.

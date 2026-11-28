@@ -2,7 +2,35 @@
 
 _Last updated: 2026-11-28_
 
-## Latest (2026-11-28): C5 scored RHUH-GBM; next is `30_` on the partner's go
+## Latest (2026-11-28): the three one-time runs are done
+All three ran once each on Jack's M4 Mac, each on the partner's go, from a clean tree. The scripts' results were committed and pushed straight after each run. Map images (`*.nii.gz`) and run logs are git-ignored and stay on this Mac. The verdict sentences below are copied exactly as the scripts printed them.
+
+- **`30_confirm.py`** (RHUH-GBM, 26 evaluable; commit `be37fec`; `DONE.json` 2026-11-28T21:39:59Z; log `logs/confirm_20261128T213522Z.log`):
+  > Bounded null. Champion: C0.
+  > On an independent cohort, the best challenger from an eight-model tournament adds less than 0.0126 PR-AUC over distance, and at the volume of the 15 mm guideline margin captures 75.7% of recurrence against 75.0% for distance; distance remains the best available predictor.
+  >
+  > H2 (E1): Bounded null.
+  > On RHUH-GBM, the final model adds less than 0.0093 PR-AUC over distance; distance holds.
+  - Primary (C1 vs C0, Δ mean PR-AUC, n = 26): mean -0.0032, BCa 95% CI [-0.0219, +0.0126]; achieved MDE 0.04 at rho 0.7 (`results/confirm/confirm.json`).
+  - H2a (E1 vs C0): mean +0.0003, CI [-0.0164, +0.0093].
+- **`31_sensitivity.py`** (commit `d71b901`; `DONE.json` 2026-11-28T22:10:38Z; log `logs/sensitivity_20261128T215116Z.log`). C1 vs C0, Δ mean PR-AUC with BCa 95% CI (`results/confirm_sensitivity/sensitivity.json`):
+  - unscreened (n = 40): -0.0032 [-0.0173, +0.0083];
+  - original_recipe (n = 26): -0.0025 [-0.0192, +0.0097];
+  - alt_cavity (n = 26): -0.0061 [-0.0331, +0.0066];
+  - enh_necrosis (n = 26): -0.0051 [-0.0324, +0.0116];
+  - not run: `no_secondary` (V8: no per-patient secondary-facility flag) and the exploratory `C1_plus_ADC`.
+- **`32_mu_confirm.py`** (MU-Glioma-Post, 31 evaluable including PatientID_0084 per D21; commit `f11cdbc`; `DONE.json` 2026-11-28T23:04:41Z; log `logs/mu_confirm_20261128T230004Z.log`):
+  > H2b: Final model wins.
+  > On MU-Glioma-Post, the final model adds +0.0096 PR-AUC (95% CI [+0.0042, +0.0169]) over distance from the treatment target.
+  - Coverage at each patient's 15 mm margin volume (denominator: recurrence outside the target): E1 94.5%, C0 92.8% (`results/mu_confirm/confirm.json`).
+- **Reporting reminders:**
+  - Only the RHUH-GBM numbers may be called validation.
+  - E1 is a bounded null on RHUH-GBM and wins on MU-Glioma-Post; report both.
+  - The MU gain (+0.0096) is below the 0.04 MDE. The MDE only separates "bounded null" from "inconclusive", so it does not change the H2b class.
+  - Name PatientID_0084 as MU's one REVIEW patient wherever MU results appear (D21).
+- **Next:** the partner's part of `docs/PARTNER_NEXT.md`: figures (`50_`/`51_`), app cases and the poster from these results. Then run `41_audit_numbers.py` on the deliverables. No one-time script can run again.
+
+## Earlier (2026-11-28): C5 scored RHUH-GBM; next is `30_` on the partner's go
 - **C5 scoring done** (`docs/PARTNER_NEXT.md` step 4): `scripts/14_c5_score_rhuh.py --device cuda`, unchanged, on a Colab **NVIDIA L4** (23 GB, driver 580.82.07), 2026-11-28 07:54:54–07:56:04Z, exit 0.
   - Clone at `c52a6a7`, `git status --porcelain` empty. The environment equals `requirements-gpu.lock` exactly (torch 2.15.0+cu132), checked by diffing `uv pip freeze`. Two packages, `cuda-pathfinder` and `filelock`, first came in newer and were pinned to the lock's versions before scoring.
   - The script's own checks passed: `model.pt` SHA-256 `285cd2857d2e…` (the register's C5) and every input against its manifest.
