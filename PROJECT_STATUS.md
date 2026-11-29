@@ -1,6 +1,6 @@
 # Project Status: gbm-rec ("Where Does Glioblastoma Come Back?")
 
-_Last updated: 2026-11-28_
+_Last updated: 2026-11-29_
 
 ## Current Objective
 Carry out the final plan (`docs/plan/final_plan.md`, dated 2026-09-22) as written. **Phase 1 (tournament on LUMIERE)**: the rules are locked (D6, 2026-11-07), and C5 is waiting to be trained on the GPU computer (`docs/C5_GPU.md`). Nothing is scored. The user reports Phase 0 is complete; its checklist boxes below are not ticked individually.
@@ -38,8 +38,8 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 | 1 Tournament on LUMIERE | 1–2 | All candidates scored on identical folds; challenger named by rule; weights hashed | **Done.** Tournament run 2026-11-16 (challenger C1, rule 7); release models hashed (`results/release/model_hashes.json`) |
 | 2 Freeze + OSF | 2 | OSF timestamp precedes the RHUH-GBM download date | **Done.** OSF posted 2026-11-20T16:42:57Z (https://osf.io/2yuqn/); downloads recorded 2026-11-24T20:43:38Z |
 | 3 RHUH-GBM cohort lock | 3 | Cohort locked; CONSORT committed; achieved MDE recorded; no model score computed | **Done 2026-11-25.** 26 of 40 evaluable (`results/rhuh_lock/`); MDE recorded; no score. MU-Glioma-Post also locked: 31 of 44 |
-| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | **Done 2026-11-28.** `30_`, `31_` and `32_` each ran once on the partner's computer (V9), from clean commits; the run-once markers show no resumed attempt. Figures are drawn from results/ by `50_` (20 files). The `41_` audit passes on the README, the pre-registration, the report and the app text. Still missing: the prediction-vs-reality figure (`51_`), which needs the RHUH-GBM images on the partner's computer |
-| 5 App | 2–7 | Runs offline; five-person usability check passed | Case export and `results.json` regenerated with the final results, including H2 (2026-11-28). Not built or viewed here: Node.js is missing on the Mac. No usability check with others (V2) |
+| 4 Confirmatory run, once | 4–5 | Verdict sentence filled; figures from results/; audit passes | **Done 2026-11-28.** `30_`, `31_` and `32_` each ran once on the partner's computer (V9), from clean commits; the run-once markers show no resumed attempt. Figures are drawn from results/ by `50_` (20 files). The `41_` audit passes on the README, the pre-registration, the report and the app text. The prediction-vs-reality figures (`51_`: demo, failure, best) were drawn on the partner's computer and pushed 2026-11-28 (`results/figures_reveal/`) |
+| 5 App | 2–7 | Runs offline; five-person usability check passed | Case export and `results.json` regenerated with the final results, including H2 (2026-11-28). Built locally and checked in the browser 2026-11-28 (CHANGELOG); offline running not separately recorded (TODO: verify). No usability check with others (V2) |
 | 6 Communication | 6–8 | Poster final; report drafted; expert review; mock judging; booth kit | Not started |
 
 ## Phase 0 Checklist
@@ -68,7 +68,7 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 - [x] 1.1 Rules committed and locked (D6, 2026-11-07; seed 20261107)
 - [x] 1.2 Cohort and endpoint wired to gbm-4d's frozen data (D5); Patient-001 matches gbm-4d exactly
 - [x] 1.3 Features for all 63 patients (`data/interim/features/`), rebuilt under V3 and V4; 53 evaluable
-- [ ] 1.4 Candidates: all eight coded. C5 is built and its inputs are packed; training on the GPU computer is pending
+- [x] 1.4 Candidates: all eight coded. C5 trained on Colab L4s (7 folds and the release model; V5) and scored in the tournament and on RHUH-GBM
 - [x] 1.5 / 1.6 Tournament run 2026-11-16 (`02_`, clean commit `e04c555`); the challenger is **C1** by rule 7 (`results/tournament/`)
 - [x] 1.7 Refit and hash: `03_` ran 2026-11-19 from clean commit `657dc32` (`results/release/model_hashes.json`). C5 release model trained 2026-11-18 (L4, `bcadfaa`, SHA-256 `285cd2857d2e…`); waiting for `03_` to import it
 - [ ] 1.8 Later progressions: `05_` and `06_` built. Under V3 the old smoke unit must be redone. Blocked on data not on this Mac (see Current blockers)

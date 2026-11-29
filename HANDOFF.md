@@ -1,8 +1,17 @@
 # Project Handoff
 
-_Last updated: 2026-11-28_
+_Last updated: 2026-11-29_
 
-## Latest (2026-11-28, later): reviewed and finishing on the Mac
+## Latest (2026-11-29): reveal figures done; Phase 4 complete
+- **`51_` ran on Jack's Mac** (2026-11-28, the last runbook step), each run from a clean commit, pushed:
+  - demo (the median patient, by rule): RHUH-0036, slice 72 (`731aa0d`);
+  - failure: RHUH-0040, slice 100 (`1e51563`);
+  - best: RHUH-0017, slice 59 (`52622dc`).
+  - `results/figures_reveal/` holds the three figures (`.png` and `.svg`) and `run.manifest.json`, which describes the last run (best); the demo and failure manifests are in their own commits. No `.nii.gz` was committed.
+- **Runbook fix needed:** `docs/PARTNER_NEXT.md`'s `51_` block runs all three before one commit, but `51_` refuses a dirty tree, so the second run refused. It needs a commit after each run (done that way here; the script's own message says to commit). Not edited here; for the partner.
+- **Left:** the poster and the report (Phase 6), optionally an H2 figure, and the Phase 0 items still open in `PROJECT_STATUS.md`.
+
+## Earlier (2026-11-28, later): reviewed and finishing on the Mac
 - **Review.** The partner's runs follow the rules: V10, V11 and D21 are each decided before any score of their cohort. Each of `30_`, `31_` and `32_` ran once from a clean commit (no resumed attempts).
 - **Done here:**
   - figures (`50_`, 20 files);
