@@ -42,3 +42,10 @@ def test_ignore_marker_and_plain_integers(tmp_path):
 def test_lists_of_plan_steps_are_not_results(tmp_path):
     values = _results(tmp_path)
     assert audit.check_text("Expert review (plan Steps 0.7, 6.6 and 6.7).", values) == []
+
+
+def test_check_text_survives_long_and_nonfinite_values():
+    # A JSON dump quotes 17-digit numbers; inf/nan in results must not crash.
+    vals = [0.016894876756600116, float("inf"), float("nan"), 1e30]
+    assert audit.check_text("ci_high 0.016894876756600116", vals) == []
+    assert audit.check_text("x 0.5", vals)  # still flags a number with no match

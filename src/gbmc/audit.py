@@ -23,7 +23,7 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass
-from decimal import ROUND_HALF_UP, Decimal
+from decimal import ROUND_HALF_UP, Context, Decimal, InvalidOperation
 from pathlib import Path
 
 NUMBER = re.compile(r"(?<![\w.])([-−]?\d+\.\d+)(%?)")
@@ -59,9 +59,16 @@ def result_values(results_root: str | Path) -> list[float]:
     return values
 
 
-def _round(value: float, decimals: int) -> Decimal:
+_CTX = Context(prec=80)
+
+
+def _round(value: float, decimals: int) -> Decimal | None:
+    """``value`` rounded half-up to ``decimals``; None if it cannot be (inf, nan)."""
     q = Decimal(1).scaleb(-decimals)
-    return Decimal(repr(value)).quantize(q, rounding=ROUND_HALF_UP)
+    try:
+        return Decimal(repr(value)).quantize(q, rounding=ROUND_HALF_UP, context=_CTX)
+    except InvalidOperation:
+        return None
 
 
 @dataclass(frozen=True)

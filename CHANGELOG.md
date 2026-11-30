@@ -3,6 +3,7 @@
 ## [Unreleased: Phase 1 start, not committed]
 
 ### Added
+- 2026-11-29: reviewed the partner's `51_` reveal figures; the numbers match `per_patient.json`. The Drive backup of the one-time runs' maps and logs was checked: 26 RHUH-GBM and 31 MU-Glioma-Post patient folders. The `51_` runbook block now commits after each run. **Fixed:** `gbmc.audit._round` crashed (decimal InvalidOperation) on 17-digit or non-finite values; it now uses an 80-digit context and treats inf/nan as no match (test added). `41_` passes on all deliverables, `app/public/results.json` included.
 - 2026-11-29: `51_` reveal figures drawn on Jack's Mac and pushed (demo RHUH-0036, failure RHUH-0040, best RHUH-0017; `results/figures_reveal/`), one clean commit per run because `51_` refuses a dirty tree. PROJECT_STATUS: Phase 4 done, Phase 5 row and checklist item 1.4 brought up to date.
 - 2026-11-28 (later): app checked in the browser (Node.js v26.13.1, local build). The Results screen now shows H2 (E1) for both test cohorts. The Learn screen no longer says C5 depends on a hardware gate, and it credits MU-Glioma-Post (doi:10.7937/7k9k-3c83). `51_` cannot run on the Mac: the RHUH-GBM images and `results/confirm/maps/` are only on the partner's computer. Its steps are in `docs/PARTNER_NEXT.md`.
 - 2026-11-28: finishing after the partner's runs (reviewed: V10, V11 and D21 follow the rules; every one-time run ran once, from a clean commit):

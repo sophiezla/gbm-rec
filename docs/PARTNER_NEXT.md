@@ -90,9 +90,12 @@ Only your computer has the RHUH-GBM images, the label fields and `results/confir
 ```bash
 git pull
 python scripts/51_reveal_figure.py
+git add results/figures_reveal && git commit -m "Reveal figure: demo (51_)"
 python scripts/51_reveal_figure.py --which failure
+git add results/figures_reveal && git commit -m "Reveal figure: failure (51_)"
 python scripts/51_reveal_figure.py --which best
-git add results/figures_reveal && git commit -m "Reveal figures (51_)" && git push
+git add results/figures_reveal && git commit -m "Reveal figure: best (51_)"
+git push
 ```
 
-Check that each run prints its patient and slice. Do not commit any `.nii.gz` file.
+Commit after each run: `51_` refuses a dirty tree. (Done 2026-11-28; this block was corrected afterwards.) Check that each run prints its patient and slice. Do not commit any `.nii.gz` file.

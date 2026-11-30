@@ -8,7 +8,12 @@ _Last updated: 2026-11-29_
   - failure: RHUH-0040, slice 100 (`1e51563`);
   - best: RHUH-0017, slice 59 (`52622dc`).
   - `results/figures_reveal/` holds the three figures (`.png` and `.svg`) and `run.manifest.json`, which describes the last run (best); the demo and failure manifests are in their own commits. No `.nii.gz` was committed.
-- **Runbook fix needed:** `docs/PARTNER_NEXT.md`'s `51_` block runs all three before one commit, but `51_` refuses a dirty tree, so the second run refused. It needs a commit after each run (done that way here; the script's own message says to commit). Not edited here; for the partner.
+- **Runbook fixed (2026-11-29, on the Mac):** the `51_` block in `docs/PARTNER_NEXT.md` now commits after each run.
+- **Reviewed on the Mac (2026-11-29):**
+  - The coverage numbers printed on all three reveal figures match `results/confirm/per_patient.json`.
+  - "failure" and "best" are chosen by the per-patient Δ PR-AUC (C1 − C0). On both, C0 and C1 cover 100% at the margin's volume, so their captions must give the PR-AUC difference: RHUH-0040, 0.116 vs 0.285; RHUH-0017, 0.271 vs 0.158.
+  - Drive `gbm-rec-c5/mac_backup_20261129/` holds `confirm_maps/` (26 RHUH-GBM patients), `mu_confirm_maps/` (31 MU-Glioma-Post patients) and 5 run logs.
+  - `41_` passes on the README, the pre-registration, the report, both app content files and `app/public/results.json`. The audit no longer crashes on 17-digit or non-finite values.
 - **Left:** the poster and the report (Phase 6), optionally an H2 figure, and the Phase 0 items still open in `PROJECT_STATUS.md`.
 
 ## Earlier (2026-11-28, later): reviewed and finishing on the Mac
