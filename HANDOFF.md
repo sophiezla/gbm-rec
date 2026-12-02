@@ -239,7 +239,7 @@ No study results. Validation:
 - Plan quirk, no action needed: Step 6.5 (booth kit) appears after 6.6 and 6.7 in the document.
 
 ## Uncommitted work (2026-09-24)
-- Step 0.6 drafts in `docs/literature/`. They must be committed before the PubMed search is run. The 25-paper cap rule is a proposal awaiting approval.
+- Step 0.6 done 2026-12-01 (late, V12). The scan files and the report plan are local only (`docs/literature/`, `docs/plan/local_log.md`); report, poster, plans, pre-registration and protocol never go to GitHub (user, 2026-12-01).
 - Step 0.4 weight candidates recorded in `PROJECT_STATUS.md` (not verified, not downloaded).
 
 ## Next Recommended Step

@@ -48,7 +48,7 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 - [x] 0.3 Environment: Python 3.13.14, gbm-4d lock + scikit-image + trimesh; ITK threads pinned to 1
 - [ ] 0.4 CNN gates: hardware and starting weights (facts so far below)
 - [x] 0.5 Reproducibility contract carried over (`gbmc.rng`, `gbmc.config`, `gbmc.provenance`, tests)
-- [ ] 0.6 PubMed search string and extraction form committed (drafted 2026-09-24 in `docs/literature/`, not committed; the cap rule needs approval)
+- [x] 0.6 Literature scan protocol committed before the search, scan run 2026-12-01 (late, V12). Files kept local, not in git.
 - [ ] 0.7 Expert outreach emails sent
 
 ### Step 0.4 facts (no decision yet)
@@ -99,7 +99,7 @@ A final model is built on LUMIERE only and pre-registered as H2 in the same regi
 2. This Mac: install `libomp`, then run `02_`.
 3. Copy from the Windows PC (or LUMIERE's public release) the data listed under Current blockers, item 3. Then run `15_first_progressions.py` for the 13 missing patients, and run `05_`, `07_` and `40_`.
 4. Pre-registration constants decided 2026-11-10 (D17). Still open: the round-trip threshold value, which comes from `07_ --summary`.
-5. Phase 0 leftovers, status not recorded here: 0.6 (commit the PubMed search string) and 0.7 (expert emails).
+5. Phase 0 leftover, status not recorded here: 0.7 (expert emails). 0.6 done 2026-12-01.
 
 ## Known Issues
 - Resolved 2026-11-03: the gbm-4d dependency is gone (deviation V3).

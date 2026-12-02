@@ -206,3 +206,14 @@ The plan's five-person usability check is removed. ISEF exempts testing of a stu
 
 Direction of effect:
 None on any study result. The app's usability is unmeasured, so no claim about how well others can use it is made. The Phase 5 gate becomes "runs offline on the fair laptop; engineering criteria pass".
+
+## V12: The literature scan runs after the confirmatory results
+
+Date: 2026-12-01
+Source: plan Step 0.6 (literature scan, planned for week 1); `docs/literature/search_protocol.md`
+
+Departure:
+- The scan was planned for week 1 and runs on 2026-12-01, after every confirmatory result was known.
+- Mitigation: the search string, database, Best Match order, eligibility rules, cap and extraction form are committed before the search runs and before any record is read. That commit is kept on a local branch, not on GitHub, because the scan files stay private (user, 2026-12-01). The returned PMID list is saved, and every screened record is logged with its reason.
+
+Direction of effect: the scan cannot change any result, because it feeds only the report's context. Knowing the result could still bias how borderline records are judged. The fixed order and the logged reasons let a reader check every call.

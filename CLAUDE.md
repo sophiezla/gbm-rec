@@ -40,6 +40,9 @@ Verify and run checks; update `CHANGELOG.md`, `PROJECT_STATUS.md`, `HANDOFF.md`,
 - Never silently change observations, labels, splits, outliers, preprocessing, or evaluation criteria.
 - If a request conflicts with the plan or a recorded decision, flag the conflict; do not overwrite silently.
 
+## Never on GitHub
+The report, the poster, every plan (`docs/plan/`, `docs/team_plan.md`, `docs/isef/`, the report plan doc), the literature scan (`docs/literature/`), `docs/preregistration.md` and `docs/protocol.md` stay local. They are in `.gitignore`; never force-add or push them (user, 2026-12-01). Never push the local branch `private/local-history`; push only `main`.
+
 ## Ask the user before
 Changing the question, cohorts, candidates, features, metrics, the selection or verdict rules, or the timeline; adding major dependencies; removing functionality; discarding results; large refactors; **pushing to the public remote**.
 

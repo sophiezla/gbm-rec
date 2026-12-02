@@ -32,3 +32,17 @@ app/dist/
 # Frozen model weights stay local until the user decides to publish them (2026-11-19).
 # Their SHA-256 values are committed in results/release/model_hashes.json.
 results/release/models/
+
+# Report, poster, plans, literature scan, pre-registration and protocol stay local,
+# never on GitHub (user's instruction, 2026-12-01). Removed from tracking that day;
+# older commits on GitHub still contain the earlier versions.
+docs/plan/
+docs/team_plan.md
+docs/isef/
+docs/report.md
+docs/report*/
+docs/poster*
+poster*/
+docs/literature/
+docs/preregistration.md
+docs/protocol.md
